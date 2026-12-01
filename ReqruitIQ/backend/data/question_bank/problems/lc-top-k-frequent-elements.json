@@ -1,0 +1,284 @@
+{
+ "id": "lc-top-k-frequent-elements",
+ "kind": "function",
+ "title": "Top K Frequent Elements",
+ "tag": "LeetCode 347 \u00b7 Medium",
+ "difficulty": "Medium",
+ "topics": [
+  "Array",
+  "Hash Table",
+  "Divide and Conquer",
+  "Sorting",
+  "Heap (Priority Queue)",
+  "Bucket Sort",
+  "Counting",
+  "Quickselect"
+ ],
+ "statement": "Given an integer array \nnums\n and an integer \nk\n, return \nthe\n\nk\n\nmost frequent elements\n. You may return the answer in \nany order\n.\n\nExample 1:\n\nInput:\n\nnums = [1,1,1,2,2,3], k = 2\n\nOutput:\n\n[1,2]\n\nExample 2:\n\nInput:\n\nnums = [1], k = 1\n\nOutput:\n\n[1]\n\nExample 3:\n\nInput:\n\nnums = [1,2,1,2,1,2,3,1,3,2], k = 2\n\nOutput:\n\n[1,2]\n\nConstraints:\n\n\u2022 \n1 <= nums.length <= 10\n^5\n\n\u2022 \n-10\n^4\n <= nums[i] <= 10\n^4\n\n\u2022 \nk\n is in the range \n[1, the number of unique elements in the array]\n.\n\n\u2022 \nIt is \nguaranteed\n that the answer is \nunique\n.\n\nFollow up:\n Your algorithm's time complexity must be better than \nO(n log n)\n, where n is the array's size.",
+ "func_name": "topKFrequent",
+ "params": [
+  {
+   "name": "nums",
+   "type": "integer[]"
+  },
+  {
+   "name": "k",
+   "type": "integer"
+  }
+ ],
+ "return_type": "integer[]",
+ "any_order": false,
+ "languages": [
+  "python",
+  "javascript",
+  "typescript",
+  "java",
+  "cpp",
+  "go"
+ ],
+ "starter": {
+  "cpp": "class Solution {\npublic:\n    vector<int> topKFrequent(vector<int>& nums, int k) {\n        \n    }\n};",
+  "java": "class Solution {\n    public int[] topKFrequent(int[] nums, int k) {\n        \n    }\n}",
+  "python": "class Solution:\n    def topKFrequent(self, nums: list[int], k: int) -> list[int]:\n        ",
+  "javascript": "/**\n * @param {number[]} nums\n * @param {number} k\n * @return {number[]}\n */\nvar topKFrequent = function(nums, k) {\n    \n};",
+  "typescript": "function topKFrequent(nums: number[], k: number): number[] {\n    \n};",
+  "go": "func topKFrequent(nums []int, k int) []int {\n    \n}"
+ },
+ "cases": [
+  {
+   "id": 1,
+   "name": "Example 1",
+   "visible": true,
+   "description": "nums = [1, 1, 1, 2, 2, 3], k = 2 \u2192 [1, 2]",
+   "args": [
+    [
+     1,
+     1,
+     1,
+     2,
+     2,
+     3
+    ],
+    2
+   ],
+   "expected": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": 2,
+   "name": "Example 2",
+   "visible": true,
+   "description": "nums = [1], k = 1 \u2192 [1]",
+   "args": [
+    [
+     1
+    ],
+    1
+   ],
+   "expected": [
+    1
+   ]
+  },
+  {
+   "id": 3,
+   "name": "Example 3",
+   "visible": true,
+   "description": "nums = [1, 2, 1, 2, 1, 2, 3, 1, 3, 2], k = 2 \u2192 [1, 2]",
+   "args": [
+    [
+     1,
+     2,
+     1,
+     2,
+     1,
+     2,
+     3,
+     1,
+     3,
+     2
+    ],
+    2
+   ],
+   "expected": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": 4,
+   "name": "Hidden 1",
+   "visible": false,
+   "description": "hidden",
+   "args": [
+    [
+     5
+    ],
+    1
+   ],
+   "expected": [
+    5
+   ]
+  },
+  {
+   "id": 5,
+   "name": "Hidden 2",
+   "visible": false,
+   "description": "hidden",
+   "args": [
+    [
+     -1,
+     -1,
+     2,
+     2,
+     2,
+     3
+    ],
+    2
+   ],
+   "expected": [
+    2,
+    -1
+   ]
+  },
+  {
+   "id": 6,
+   "name": "Hidden 3",
+   "visible": false,
+   "description": "hidden",
+   "args": [
+    [
+     0,
+     0,
+     0,
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    3
+   ],
+   "expected": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": 7,
+   "name": "Hidden 4",
+   "visible": false,
+   "description": "hidden",
+   "args": [
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    5
+   ],
+   "expected": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "id": 8,
+   "name": "Hidden 5",
+   "visible": false,
+   "description": "hidden",
+   "args": [
+    [
+     1,
+     1,
+     1,
+     1,
+     1,
+     2,
+     2,
+     3,
+     3,
+     3,
+     4,
+     4,
+     4,
+     4
+    ],
+    2
+   ],
+   "expected": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": 9,
+   "name": "Hidden 6",
+   "visible": false,
+   "description": "hidden",
+   "args": [
+    [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     2,
+     2,
+     2,
+     2,
+     2,
+     3,
+     3,
+     3,
+     3,
+     4,
+     4,
+     4,
+     5,
+     5,
+     6,
+     6,
+     7,
+     8
+    ],
+    3
+   ],
+   "expected": [
+    1,
+    2,
+    3
+   ]
+  }
+ ],
+ "perf": null,
+ "time_target": "O(n)",
+ "space_target": "O(n)",
+ "source": {
+  "site": "LeetCode",
+  "url": "https://leetcode.com/problems/top-k-frequent-elements/",
+  "title": "LeetCode 347. Top K Frequent Elements",
+  "found_via": {
+   "kind": "company-list",
+   "url": "https://github.com/liquidslr/leetcode-company-wise-problems/tree/main/Amazon",
+   "period": "six months",
+   "frequency": 68.5,
+   "detail": "Tagged Amazon on LeetCode (six months, frequency 68)"
+  }
+ }
+}

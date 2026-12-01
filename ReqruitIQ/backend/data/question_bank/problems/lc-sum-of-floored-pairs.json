@@ -1,0 +1,204 @@
+{
+ "id": "lc-sum-of-floored-pairs",
+ "kind": "function",
+ "title": "Sum of Floored Pairs",
+ "tag": "LeetCode 1862 \u00b7 Hard",
+ "difficulty": "Hard",
+ "topics": [
+  "Array",
+  "Math",
+  "Binary Search",
+  "Counting",
+  "Enumeration",
+  "Prefix Sum"
+ ],
+ "statement": "Given an integer array \nnums\n, return the sum of \nfloor(nums[i] / nums[j])\n for all pairs of indices \n0 <= i, j < nums.length\n in the array. Since the answer may be too large, return it \nmodulo\n\n10\n^9\n + 7\n.\n\nThe \nfloor()\n function returns the integer part of the division.\n\nExample 1:\n\nInput:\n nums = [2,5,9]\n\nOutput:\n 10\n\nExplanation:\n\nfloor(2 / 5) = floor(2 / 9) = floor(5 / 9) = 0\nfloor(2 / 2) = floor(5 / 5) = floor(9 / 9) = 1\nfloor(5 / 2) = 2\nfloor(9 / 2) = 4\nfloor(9 / 5) = 1\nWe calculate the floor of the division for every pair of indices in the array then sum them up.\n\nExample 2:\n\nInput:\n nums = [7,7,7,7,7,7,7]\n\nOutput:\n 49\n\nConstraints:\n\n\u2022 \n1 <= nums.length <= 10\n^5\n\n\u2022 \n1 <= nums[i] <= 10\n^5",
+ "func_name": "sumOfFlooredPairs",
+ "params": [
+  {
+   "name": "nums",
+   "type": "integer[]"
+  }
+ ],
+ "return_type": "integer",
+ "any_order": false,
+ "languages": [
+  "python",
+  "javascript",
+  "typescript",
+  "java",
+  "cpp",
+  "go"
+ ],
+ "starter": {
+  "cpp": "class Solution {\npublic:\n    int sumOfFlooredPairs(vector<int>& nums) {\n        \n    }\n};",
+  "java": "class Solution {\n    public int sumOfFlooredPairs(int[] nums) {\n        \n    }\n}",
+  "python": "class Solution:\n    def sumOfFlooredPairs(self, nums: list[int]) -> int:\n        ",
+  "javascript": "/**\n * @param {number[]} nums\n * @return {number}\n */\nvar sumOfFlooredPairs = function(nums) {\n    \n};",
+  "typescript": "function sumOfFlooredPairs(nums: number[]): number {\n    \n};",
+  "go": "func sumOfFlooredPairs(nums []int) int {\n    \n}"
+ },
+ "cases": [
+  {
+   "id": 1,
+   "name": "Example 1",
+   "visible": true,
+   "description": "nums = [2, 5, 9] \u2192 10",
+   "args": [
+    [
+     2,
+     5,
+     9
+    ]
+   ],
+   "expected": 10
+  },
+  {
+   "id": 2,
+   "name": "Example 2",
+   "visible": true,
+   "description": "nums = [7, 7, 7, 7, 7, 7, 7] \u2192 49",
+   "args": [
+    [
+     7,
+     7,
+     7,
+     7,
+     7,
+     7,
+     7
+    ]
+   ],
+   "expected": 49
+  },
+  {
+   "id": 3,
+   "name": "Hidden 1",
+   "visible": false,
+   "description": "hidden",
+   "args": [
+    [
+     1
+    ]
+   ],
+   "expected": 1
+  },
+  {
+   "id": 4,
+   "name": "Hidden 2",
+   "visible": false,
+   "description": "hidden",
+   "args": [
+    [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   ],
+   "expected": 27
+  },
+  {
+   "id": 5,
+   "name": "Hidden 3",
+   "visible": false,
+   "description": "hidden",
+   "args": [
+    [
+     100000,
+     100000
+    ]
+   ],
+   "expected": 4
+  },
+  {
+   "id": 6,
+   "name": "Hidden 4",
+   "visible": false,
+   "description": "hidden",
+   "args": [
+    [
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   ],
+   "expected": 25
+  },
+  {
+   "id": 7,
+   "name": "Hidden 5",
+   "visible": false,
+   "description": "hidden",
+   "args": [
+    [
+     2,
+     2,
+     3,
+     3,
+     4,
+     4,
+     5,
+     5,
+     6,
+     6,
+     7,
+     7,
+     8,
+     8,
+     9,
+     9,
+     10,
+     10,
+     11,
+     11
+    ]
+   ],
+   "expected": 360
+  },
+  {
+   "id": 8,
+   "name": "Hidden 6",
+   "visible": false,
+   "description": "hidden",
+   "args": [
+    [
+     99999,
+     50000,
+     25000,
+     12500,
+     6250,
+     3125,
+     1562,
+     781,
+     390,
+     195,
+     97,
+     48,
+     24,
+     12,
+     6,
+     3,
+     2,
+     1
+    ]
+   ],
+   "expected": 433215
+  }
+ ],
+ "perf": null,
+ "time_target": "O(M log M) where M = max(nums)",
+ "space_target": "O(M)",
+ "source": {
+  "site": "LeetCode",
+  "url": "https://leetcode.com/problems/sum-of-floored-pairs/",
+  "title": "LeetCode 1862. Sum of Floored Pairs",
+  "found_via": {
+   "kind": "role-topic",
+   "detail": "Backend / Systems topics: Array, Math, Binary Search"
+  }
+ }
+}

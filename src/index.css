@@ -1,0 +1,909 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 222.2 84% 4.9%;
+    --card: 0 0% 100%;
+    --card-foreground: 222.2 84% 4.9%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 222.2 84% 4.9%;
+    --primary: 247 46% 31%; /* #2e2a72 VantaOS Indigo */
+    --primary-foreground: 210 40% 98%;
+    --secondary: 248 83% 96%; /* #EAE9FD Soft Lavender */
+    --secondary-foreground: 247 46% 31%;
+    --muted: 210 40% 96.1%;
+    --muted-foreground: 215.4 16.3% 46.9%;
+    --accent: 210 40% 96.1%;
+    --accent-foreground: 222.2 47.4% 11.2%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 214.3 31.8% 91.4%;
+    --input: 214.3 31.8% 91.4%;
+    --ring: 247 46% 31%;
+    --radius: 0.75rem;
+  }
+
+  .dark,
+  .vanta-dark {
+    --background: 0 0% 0%; /* Pure Black */
+    --foreground: 0 0% 100%; /* Pure White for normal text */
+    --card: 240 10% 4%;
+    --card-foreground: 0 0% 100%;
+    --popover: 240 10% 4%;
+    --popover-foreground: 0 0% 100%;
+    --primary: 12 80% 84%; /* #f7c3b4 Blush Pink */
+    --primary-foreground: 0 0% 5%;
+    --secondary: 350 25% 12%;
+    --secondary-foreground: 12 80% 84%;
+    --muted: 350 15% 14%;
+    --muted-foreground: 0 0% 80%;
+    --accent: 350 25% 14%;
+    --accent-foreground: 12 80% 84%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 12 80% 84%;
+    --border: 350 20% 18%;
+    --input: 350 20% 18%;
+    --ring: 12 80% 84%;
+  }
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow-x: hidden;
+}
+
+.font-outfit {
+  font-family: "Outfit", "Space Grotesk", -apple-system, sans-serif, system-ui, sans-serif;
+}
+
+@keyframes marquee {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes marquee-reverse {
+  0% {
+    transform: translateX(-50%);
+  }
+  100% {
+    transform: translateX(0%);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee 40s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+.animate-marquee-reverse {
+  display: flex;
+  width: max-content;
+  animation: marquee-reverse 45s linear infinite;
+}
+
+.animate-marquee-reverse:hover {
+  animation-play-state: paused;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+ * VantaOS Dashboard Dark Mode
+ * Pure Black Background (#000000)
+ * White for Normal Text & Nav Bar Text (#ffffff)
+ * Pinkish (#f7c3b4 / var(--or-blush)) for Headings & Sub-headings
+ * ──────────────────────────────────────────────────────────────────────────── */
+
+.vanta-dark {
+  background-color: #000000 !important;
+  color: #ffffff !important;
+}
+
+/* ── 1. Nav Bar Text: Pure White (#ffffff) ── */
+.vanta-dark header,
+.vanta-dark nav,
+.vanta-dark .vanta-nav-bar {
+  background-color: #050505 !important;
+  border-color: rgba(255, 255, 255, 0.12) !important;
+  color: #ffffff !important;
+}
+
+.vanta-dark header a,
+.vanta-dark header button,
+.vanta-dark nav button,
+.vanta-dark nav a,
+.vanta-dark .or-rl {
+  color: #ffffff !important;
+}
+
+.vanta-dark main {
+  background-color: #000000 !important;
+  color: #ffffff !important;
+}
+
+/* ── 2. Headings & Sub-headings: Blush Pink (#f7c3b4) ── */
+.vanta-dark h1,
+.vanta-dark h2,
+.vanta-dark h3,
+.vanta-dark h4,
+.vanta-dark h5,
+.vanta-dark h6,
+.vanta-dark [role="heading"],
+.vanta-dark .vanta-heading,
+.vanta-dark .vanta-subheading {
+  color: #f7c3b4 !important;
+}
+
+/* Sub-heading Kickers, Section Titles, and Form Labels */
+.vanta-dark label,
+.vanta-dark .uppercase.tracking-wider,
+.vanta-dark .uppercase.tracking-wide,
+.vanta-dark .font-bold.text-xs.uppercase,
+.vanta-dark .font-extrabold.text-xs,
+.vanta-dark .font-black.uppercase,
+.vanta-dark .text-\[\#2e2a72\],
+.vanta-dark .text-indigo-600,
+.vanta-dark .text-indigo-700 {
+  color: #f7c3b4 !important;
+}
+
+/* Sub-heading Kicker Badges & Pills */
+.vanta-dark .bg-\[\#EAE9FD\],
+.vanta-dark .bg-indigo-50,
+.vanta-dark .bg-purple-50,
+.vanta-dark .bg-accent {
+  background-color: rgba(247, 195, 180, 0.12) !important;
+  border-color: rgba(247, 195, 180, 0.3) !important;
+  color: #f7c3b4 !important;
+}
+
+.vanta-dark .bg-\[\#EAE9FD\] *,
+.vanta-dark .bg-indigo-50 *,
+.vanta-dark .bg-purple-50 * {
+  color: #f7c3b4 !important;
+}
+
+/* ── 3. Normal Text: Pure White (#ffffff) ── */
+.vanta-dark p,
+.vanta-dark li,
+.vanta-dark td,
+.vanta-dark th,
+.vanta-dark .text-neutral-900:not(h1):not(h2):not(h3):not(h4),
+.vanta-dark .text-neutral-800:not(h1):not(h2):not(h3):not(h4),
+.vanta-dark .text-neutral-700,
+.vanta-dark .text-neutral-600,
+.vanta-dark .text-neutral-500,
+.vanta-dark .text-muted-foreground,
+.vanta-dark .text-\[\#18280E\]:not(h1):not(h2):not(h3):not(h4) {
+  color: #ffffff !important;
+}
+
+/* Soft white for subtle captions/hints */
+.vanta-dark .text-neutral-400,
+.vanta-dark .text-xs.text-neutral-400,
+.vanta-dark .text-\[11px\].text-neutral-500 {
+  color: rgba(255, 255, 255, 0.75) !important;
+}
+
+/* Cards & Panel Surfaces */
+.vanta-dark .bg-white,
+.vanta-dark .bg-\[\#fbfbfe\],
+.vanta-dark .bg-neutral-50,
+.vanta-dark .bg-slate-50 {
+  background-color: #0d0c10 !important;
+  border-color: rgba(247, 195, 180, 0.16) !important;
+}
+
+.vanta-dark .bg-neutral-100,
+.vanta-dark .bg-neutral-200\/60,
+.vanta-dark .bg-neutral-200 {
+  background-color: #17151a !important;
+  border-color: rgba(247, 195, 180, 0.16) !important;
+}
+
+/* Card Borders & Dividers */
+.vanta-dark .border-neutral-200,
+.vanta-dark .border-neutral-200\/70,
+.vanta-dark .border-neutral-200\/80,
+.vanta-dark .border-neutral-200\/60,
+.vanta-dark .border-neutral-100,
+.vanta-dark .border-neutral-300,
+.vanta-dark .divide-neutral-100 > :not([hidden]) ~ :not([hidden]),
+.vanta-dark .divide-neutral-200 > :not([hidden]) ~ :not([hidden]) {
+  border-color: rgba(247, 195, 180, 0.14) !important;
+}
+
+/* Badges, Chips & Highlights */
+.vanta-dark .bg-\[\#EAE9FD\],
+.vanta-dark .bg-indigo-50,
+.vanta-dark .bg-purple-50,
+.vanta-dark .bg-accent {
+  background-color: rgba(247, 195, 180, 0.12) !important;
+  border-color: rgba(247, 195, 180, 0.28) !important;
+  color: #f7c3b4 !important;
+}
+
+.vanta-dark .text-\[\#2e2a72\],
+.vanta-dark .text-indigo-600,
+.vanta-dark .text-indigo-700 {
+  color: #f7c3b4 !important;
+}
+
+.vanta-dark .border-\[\#2e2a72\]\/20,
+.vanta-dark .border-\[\#2e2a72\] {
+  border-color: rgba(247, 195, 180, 0.3) !important;
+}
+
+/* Status Badges in Dark Mode */
+.vanta-dark .bg-emerald-50,
+.vanta-dark .bg-emerald-100 {
+  background-color: rgba(16, 185, 129, 0.15) !important;
+  border-color: rgba(16, 185, 129, 0.35) !important;
+  color: #34d399 !important;
+}
+
+.vanta-dark .text-emerald-700,
+.vanta-dark .text-emerald-800,
+.vanta-dark .text-emerald-900 {
+  color: #34d399 !important;
+}
+
+.vanta-dark .bg-amber-50,
+.vanta-dark .bg-amber-100 {
+  background-color: rgba(245, 158, 11, 0.15) !important;
+  border-color: rgba(245, 158, 11, 0.35) !important;
+  color: #fbbf24 !important;
+}
+
+.vanta-dark .text-amber-700,
+.vanta-dark .text-amber-800,
+.vanta-dark .text-amber-900 {
+  color: #fbbf24 !important;
+}
+
+.vanta-dark .bg-rose-50,
+.vanta-dark .bg-rose-100 {
+  background-color: rgba(244, 63, 94, 0.15) !important;
+  border-color: rgba(244, 63, 94, 0.35) !important;
+  color: #fb7185 !important;
+}
+
+.vanta-dark .text-rose-700,
+.vanta-dark .text-rose-800,
+.vanta-dark .text-rose-900 {
+  color: #fb7185 !important;
+}
+
+.vanta-dark .bg-blue-50,
+.vanta-dark .bg-blue-100 {
+  background-color: rgba(59, 130, 246, 0.15) !important;
+  border-color: rgba(59, 130, 246, 0.35) !important;
+  color: #60a5fa !important;
+}
+
+.vanta-dark .text-blue-700,
+.vanta-dark .text-blue-800 {
+  color: #60a5fa !important;
+}
+
+.vanta-dark .bg-purple-50,
+.vanta-dark .bg-purple-100 {
+  background-color: rgba(168, 85, 247, 0.15) !important;
+  border-color: rgba(168, 85, 247, 0.35) !important;
+  color: #c084fc !important;
+}
+
+.vanta-dark .text-purple-700,
+.vanta-dark .text-purple-800 {
+  color: #c084fc !important;
+}
+
+/* Primary Action Buttons */
+.vanta-dark button.bg-\[\#2e2a72\],
+.vanta-dark button.hover\:bg-\[\#232057\]:hover,
+.vanta-dark a.bg-\[\#2e2a72\],
+.vanta-dark a.hover\:bg-\[\#232057\]:hover,
+.vanta-dark [role="button"].bg-\[\#2e2a72\] {
+  background-color: #f7c3b4 !important;
+  color: #0b090a !important;
+  box-shadow: 0 0 20px -3px rgba(247, 195, 180, 0.45) !important;
+}
+
+.vanta-dark button.bg-\[\#2e2a72\] *,
+.vanta-dark button.hover\:bg-\[\#232057\]:hover *,
+.vanta-dark a.bg-\[\#2e2a72\] *,
+.vanta-dark a.hover\:bg-\[\#232057\]:hover *,
+.vanta-dark [role="button"].bg-\[\#2e2a72\] * {
+  color: #0b090a !important;
+  stroke: #0b090a !important;
+}
+
+/* Form Inputs, Textareas, Selects */
+.vanta-dark input,
+.vanta-dark textarea,
+.vanta-dark select {
+  background-color: #121014 !important;
+  border-color: rgba(247, 195, 180, 0.25) !important;
+  color: #f7c3b4 !important;
+}
+
+.vanta-dark input::placeholder,
+.vanta-dark textarea::placeholder {
+  color: rgba(247, 195, 180, 0.45) !important;
+}
+
+.vanta-dark input:focus,
+.vanta-dark textarea:focus,
+.vanta-dark select:focus {
+  border-color: #f7c3b4 !important;
+  outline-color: #f7c3b4 !important;
+  box-shadow: 0 0 0 2px rgba(247, 195, 180, 0.3) !important;
+}
+
+/* Dropdowns & Popovers */
+.vanta-dark .shadow-2xs,
+.vanta-dark .shadow-xs,
+.vanta-dark .shadow-sm,
+.vanta-dark .shadow-md,
+.vanta-dark .shadow-lg,
+.vanta-dark .shadow-xl {
+  box-shadow: 0 8px 30px -4px rgba(0, 0, 0, 0.85) !important;
+}
+
+/* Interactive Timeline in dark mode */
+.vanta-dark #prep-timeline {
+  background-color: #0d0c10 !important;
+  border-color: rgba(247, 195, 180, 0.16) !important;
+}
+
+.vanta-dark #prep-timeline .border-neutral-100 {
+  border-color: rgba(247, 195, 180, 0.14) !important;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+ * Ticker Marquee Bar in Dark Mode
+ * Pure Black Background (#050505), Pure White font color for all content inside marquee (#ffffff)
+ * ──────────────────────────────────────────────────────────────────────────── */
+
+.vanta-dark .vanta-marquee,
+.vanta-dark .animate-marquee,
+.vanta-dark .animate-marquee-reverse {
+  color: #ffffff !important;
+}
+
+.vanta-dark .vanta-marquee *,
+.vanta-dark .animate-marquee *,
+.vanta-dark .animate-marquee-reverse * {
+  color: #ffffff !important;
+  stroke: #ffffff !important;
+}
+
+.vanta-dark .vanta-marquee span,
+.vanta-dark .vanta-marquee a,
+.vanta-dark .vanta-marquee div,
+.vanta-dark .animate-marquee span,
+.vanta-dark .animate-marquee a,
+.vanta-dark .animate-marquee div,
+.vanta-dark .animate-marquee-reverse span,
+.vanta-dark .animate-marquee-reverse a,
+.vanta-dark .animate-marquee-reverse div {
+  color: #ffffff !important;
+}
+
+/* Subtle separator dots and bullets inside marquee */
+.vanta-dark .vanta-marquee .text-white\/20,
+.vanta-dark .vanta-marquee .text-white\/30,
+.vanta-dark .animate-marquee .text-white\/20,
+.vanta-dark .animate-marquee .text-white\/30 {
+  color: rgba(255, 255, 255, 0.45) !important;
+}
+
+/* Category & status pills inside marquee in dark mode */
+.vanta-dark .vanta-marquee .bg-white\/10,
+.vanta-dark .animate-marquee .bg-white\/10 {
+  background-color: rgba(255, 255, 255, 0.15) !important;
+  border-color: rgba(255, 255, 255, 0.3) !important;
+  color: #ffffff !important;
+}
+
+/* Ticker marquee bar background in dark mode */
+.vanta-dark .vanta-marquee .bg-\[\#2e2a72\],
+.vanta-dark .h-10.sm\:h-11.bg-\[\#2e2a72\],
+.vanta-dark .h-10.sm\:h-11 {
+  background-color: #050505 !important;
+  border-color: rgba(255, 255, 255, 0.15) !important;
+}
+
+.vanta-dark .from-\[\#2e2a72\] {
+  --tw-gradient-from: #050505 var(--tw-gradient-from-position) !important;
+  --tw-gradient-to: rgb(5 5 5 / 0) var(--tw-gradient-to-position) !important;
+  --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to) !important;
+}
+
+.vanta-dark .to-\[\#2e2a72\] {
+  --tw-gradient-to: #050505 var(--tw-gradient-to-position) !important;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+ * Two-Box Contrast Panels (Pros/Cons, Strengths/Weaknesses, Growth, DOs/DON'Ts)
+ * Heading cover: #2E2A72 with white text
+ * Bullet color: #2E2A72
+ * Box outline: #2E2A72
+ * Text color: Black in light mode (#111827 / #000000), Pure White in dark mode (#ffffff)
+ * ──────────────────────────────────────────────────────────────────────────── */
+
+.vanta-contrast-box {
+  border: 2px solid #2E2A72 !important;
+  background-color: #ffffff !important;
+  color: #111827 !important;
+}
+
+.vanta-contrast-header {
+  background-color: #2E2A72 !important;
+  color: #ffffff !important;
+}
+
+.vanta-contrast-header h4,
+.vanta-contrast-header div,
+.vanta-contrast-header span {
+  color: #ffffff !important;
+}
+
+.vanta-contrast-bullet {
+  color: #2E2A72 !important;
+}
+
+.vanta-box-text,
+.vanta-contrast-box .vanta-box-text,
+.vanta-contrast-box p,
+.vanta-contrast-box li,
+.vanta-contrast-box ul {
+  color: #111827 !important;
+}
+
+.vanta-dark .vanta-contrast-box {
+  border: 2px solid #FAD5CA !important;
+  background-color: #0d0c10 !important;
+  color: #ffffff !important;
+}
+
+.vanta-dark .vanta-contrast-header,
+.vanta-dark .vanta-contrast-header *,
+.vanta-dark .vanta-contrast-header h4,
+.vanta-dark .vanta-contrast-header div,
+.vanta-dark .vanta-contrast-header span,
+.vanta-dark .vanta-contrast-header p,
+.vanta-dark .vanta-contrast-header .uppercase,
+.vanta-dark .vanta-contrast-header .tracking-wider,
+.vanta-dark .vanta-contrast-header .font-black {
+  background-color: #FAD5CA !important;
+  color: #0b090a !important;
+}
+
+.vanta-dark .vanta-contrast-bullet {
+  color: #FAD5CA !important;
+}
+
+.vanta-dark .vanta-box-text,
+.vanta-dark .vanta-contrast-box .vanta-box-text,
+.vanta-dark .vanta-contrast-box p,
+.vanta-dark .vanta-contrast-box li,
+.vanta-dark .vanta-contrast-box ul {
+  color: #ffffff !important;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+ * Top 6-Stage Progress Stepper Bar
+ * Light Mode: Background #2E2A72 (Purple), Cards White (#ffffff) with #2E2A72 text
+ * Dark Mode: Background #FAD5CA (Blush Peach), Cards Black (#0d0c10) with White text
+ * ──────────────────────────────────────────────────────────────────────────── */
+
+.vanta-round-stepper {
+  background-color: #2E2A72 !important;
+  border-color: #2E2A72 !important;
+}
+
+.vanta-round-stepper .vanta-round-card {
+  background-color: #ffffff !important;
+  color: #2E2A72 !important;
+}
+
+.vanta-round-stepper .vanta-round-card *,
+.vanta-round-stepper .vanta-round-card span,
+.vanta-round-stepper .vanta-round-card div,
+.vanta-round-stepper .vanta-round-card p,
+.vanta-round-stepper .vanta-round-card .uppercase,
+.vanta-round-stepper .vanta-round-card .tracking-wider {
+  color: #2E2A72 !important;
+}
+
+.vanta-round-stepper .vanta-round-card .vanta-round-badge {
+  background-color: rgba(46, 42, 114, 0.12) !important;
+  color: #2E2A72 !important;
+}
+
+.vanta-round-stepper .vanta-round-card.is-active {
+  background-color: #ffffff !important;
+  color: #2E2A72 !important;
+  border-color: #ffffff !important;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.22), 0 0 0 2px rgba(255, 255, 255, 0.9) !important;
+}
+
+.vanta-round-stepper .vanta-round-card.is-active .vanta-round-badge {
+  background-color: #2E2A72 !important;
+  color: #ffffff !important;
+}
+
+.vanta-round-stepper .vanta-round-card.is-active .vanta-round-badge * {
+  color: #ffffff !important;
+}
+
+/* Dark Mode: Stepper bar in #FAD5CA, cards black (#0d0c10 / #000000) with white font (#ffffff) */
+.vanta-dark .vanta-round-stepper {
+  background-color: #FAD5CA !important;
+  border-color: #FAD5CA !important;
+}
+
+.vanta-dark .vanta-round-stepper .vanta-round-card {
+  background-color: #0d0c10 !important;
+  color: #ffffff !important;
+  border-color: rgba(0, 0, 0, 0.35) !important;
+}
+
+.vanta-dark .vanta-round-stepper .vanta-round-card *,
+.vanta-dark .vanta-round-stepper .vanta-round-card span,
+.vanta-dark .vanta-round-stepper .vanta-round-card div,
+.vanta-dark .vanta-round-stepper .vanta-round-card p,
+.vanta-dark .vanta-round-stepper .vanta-round-card .uppercase,
+.vanta-dark .vanta-round-stepper .vanta-round-card .tracking-wider,
+.vanta-dark .vanta-round-stepper .vanta-round-card .vanta-round-num,
+.vanta-dark .vanta-round-stepper .vanta-round-card .vanta-round-label {
+  color: #ffffff !important;
+}
+
+.vanta-dark .vanta-round-stepper .vanta-round-card.is-active {
+  background-color: #000000 !important;
+  color: #ffffff !important;
+  border-color: #000000 !important;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.4), 0 0 0 2px #000000 !important;
+}
+
+.vanta-dark .vanta-round-stepper .vanta-round-card .vanta-round-badge {
+  background-color: rgba(255, 255, 255, 0.15) !important;
+  color: #ffffff !important;
+}
+
+.vanta-dark .vanta-round-stepper .vanta-round-card.is-active .vanta-round-badge {
+  background-color: #FAD5CA !important;
+  color: #0b090a !important;
+}
+
+.vanta-dark .vanta-round-stepper .vanta-round-card.is-active .vanta-round-badge * {
+  color: #0b090a !important;
+}
+
+.vanta-dark .vanta-round-stepper .vanta-round-dot {
+  background-color: #FAD5CA !important;
+}
+
+.vanta-dark .vanta-round-stepper .bg-\[\#2E2A72\] {
+  background-color: #FAD5CA !important;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+ * Window 1 Proceed Action Footer
+ * Light Mode: Soft White (#fcfcff), Dark text (#111827), Purple button (#2E2A72)
+ * Dark Mode: Pure Black (#000000), White text (#ffffff), Peach button (#FAD5CA)
+ * ──────────────────────────────────────────────────────────────────────────── */
+
+.vanta-proceed-footer {
+  background-color: #fcfcff !important;
+  border-top: 1px solid #f0f0f5 !important;
+}
+
+.vanta-proceed-footer,
+.vanta-proceed-footer div,
+.vanta-proceed-footer span {
+  color: #374151 !important;
+}
+
+.vanta-proceed-footer strong {
+  color: #111827 !important;
+}
+
+.vanta-proceed-footer button {
+  background-color: #2E2A72 !important;
+  color: #ffffff !important;
+}
+
+.vanta-proceed-footer button * {
+  color: #ffffff !important;
+}
+
+.vanta-dark .vanta-proceed-footer {
+  background-color: #000000 !important;
+  border-top: 1px solid rgba(255, 255, 255, 0.12) !important;
+}
+
+.vanta-dark .vanta-proceed-footer,
+.vanta-dark .vanta-proceed-footer div,
+.vanta-dark .vanta-proceed-footer span,
+.vanta-dark .vanta-proceed-footer strong {
+  color: #ffffff !important;
+}
+
+.vanta-dark .vanta-proceed-footer button {
+  background-color: #FAD5CA !important;
+  color: #0b090a !important;
+}
+
+.vanta-dark .vanta-proceed-footer button * {
+  color: #0b090a !important;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+ * Shadcn Animated Calendar Theming
+ * Light Mode: Theme Indigo (#2E2A72), pure white card, clean neutral borders
+ * Dark Mode: Theme Blush Peach (#FAD5CA), dark #0d0c10 card, crisp contrast
+ * ──────────────────────────────────────────────────────────────────────────── */
+
+[data-slot="calendar"] {
+  --background: #ffffff;
+  --foreground: #111827;
+  --border: #e5e7eb;
+  --muted-foreground: #6b7280;
+  --primary: #2E2A72;
+  --primary-foreground: #ffffff;
+  --primitive-surface-hover: rgba(46, 42, 114, 0.08);
+  --primitive-surface-selected: rgba(46, 42, 114, 0.15);
+  --primitive-control-solid: #2E2A72;
+  --primitive-control-solid-foreground: #ffffff;
+  --primitive-control-solid-hover: #221f57;
+  --primitive-ring: #2E2A72;
+  --primitive-info: #2E2A72;
+  background-color: #ffffff;
+  color: #111827;
+  border-color: #e5e7eb;
+}
+
+[data-slot="calendar"] button:hover {
+  color: #111827;
+}
+
+.vanta-dark [data-slot="calendar"] {
+  --background: #0d0c10;
+  --foreground: #ffffff;
+  --border: rgba(250, 213, 202, 0.22);
+  --muted-foreground: rgba(255, 255, 255, 0.55);
+  --primary: #FAD5CA;
+  --primary-foreground: #0b090a;
+  --primitive-surface-hover: rgba(250, 213, 202, 0.14);
+  --primitive-surface-selected: rgba(250, 213, 202, 0.24);
+  --primitive-control-solid: #FAD5CA;
+  --primitive-control-solid-foreground: #0b090a;
+  --primitive-control-solid-hover: #f7c3b4;
+  --primitive-ring: #FAD5CA;
+  --primitive-info: #FAD5CA;
+  background-color: #0d0c10 !important;
+  color: #ffffff !important;
+  border-color: rgba(250, 213, 202, 0.25) !important;
+}
+
+.vanta-dark [data-slot="calendar"] button {
+  color: #ffffff;
+}
+
+.vanta-dark [data-slot="calendar"] [aria-selected="true"] button,
+.vanta-dark [data-slot="calendar"] button[aria-pressed="true"],
+.vanta-dark [data-slot="calendar"] [role="gridcell"][aria-selected="true"] button {
+  background-color: #FAD5CA !important;
+  color: #0b090a !important;
+  font-weight: 800 !important;
+}
+
+.vanta-dark [data-slot="calendar"] [role="tooltip"] {
+  background-color: #FAD5CA !important;
+  color: #0b090a !important;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+ * Economic Calendar Theming
+ * Light Mode: Clean white card, neutral borders, crisp typography
+ * Dark Mode: Dark #121118 card, blush peach (#FAD5CA) accents, white text
+ * ──────────────────────────────────────────────────────────────────────────── */
+
+[data-slot="economic-calendar"] .bg-card {
+  background-color: #ffffff;
+  border-color: #e5e7eb;
+}
+
+.vanta-dark [data-slot="economic-calendar"] .bg-card {
+  background-color: #121118 !important;
+  border-color: rgba(250, 213, 202, 0.2) !important;
+}
+
+.vanta-dark [data-slot="economic-calendar"] h2,
+.vanta-dark [data-slot="economic-calendar"] h3 {
+  color: #FAD5CA !important;
+}
+
+.vanta-dark [data-slot="economic-calendar"] .text-foreground {
+  color: #ffffff !important;
+}
+
+.vanta-dark [data-slot="economic-calendar"] .text-muted-foreground {
+  color: rgba(255, 255, 255, 0.6) !important;
+}
+
+.vanta-dark [data-slot="economic-calendar"] button {
+  background-color: #1a1822 !important;
+  border-color: rgba(250, 213, 202, 0.2) !important;
+  color: #ffffff !important;
+}
+
+.vanta-dark [data-slot="economic-calendar"] button:hover {
+  background-color: #262232 !important;
+}
+
+.vanta-dark [data-slot="economic-calendar"] a {
+  color: #FAD5CA !important;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+ * Animated Countdown Theming (Rounds 2, 3, 4)
+ * Light Mode: Theme Indigo (#2E2A72), pure white card, crisp digits
+ * Dark Mode: Blush Peach (#FAD5CA), dark #0d0c10 card, soft glow
+ * ──────────────────────────────────────────────────────────────────────────── */
+[aria-label*="Countdown"] {
+  --border: #e5e7eb;
+}
+
+.vanta-dark [aria-label*="Countdown"] {
+  background-color: #0d0c10 !important;
+  border-color: rgba(250, 213, 202, 0.25) !important;
+}
+
+.vanta-dark [aria-label*="Countdown"] .text-foreground,
+.vanta-dark [aria-label*="Countdown"] [class*="text-foreground"],
+.vanta-dark [aria-label*="Countdown"] [class*="text-[#2e2a72]"] {
+  color: #ffffff !important;
+}
+
+.vanta-dark [aria-label*="Countdown"] .text-muted-foreground,
+.vanta-dark [aria-label*="Countdown"] [class*="text-muted-foreground"],
+.vanta-dark [aria-label*="Countdown"] [class*="text-neutral-500"] {
+  color: #FAD5CA !important;
+}
+
+.vanta-dark [aria-label*="Countdown"] [class*="border"] {
+  border-color: rgba(250, 213, 202, 0.2) !important;
+}
+
+.vanta-dark .vanta-cultural-row {
+  background-color: #121014 !important;
+  border-color: rgba(250, 213, 202, 0.22) !important;
+}
+
+.vanta-dark .vanta-cultural-row button {
+  background-color: #1a1820 !important;
+  border-color: rgba(250, 213, 202, 0.18) !important;
+  color: #ffffff !important;
+}
+
+.vanta-dark .vanta-cultural-row button.bg-\[\#2e2a72\] {
+  background-color: #FAD5CA !important;
+  border-color: #FAD5CA !important;
+  color: #0b090a !important;
+}
+
+.vanta-dark .vanta-cultural-row button.bg-\[\#2e2a72\] * {
+  color: #0b090a !important;
+}
+
+/* ── Final Summary Radial Score Gauge (Dark Mode) ── */
+.vanta-dark .vanta-radial-gauge {
+  background-color: #12111a !important;
+  border-color: rgba(94, 77, 230, 0.3) !important;
+}
+
+.vanta-dark .vanta-radial-gauge .vanta-gauge-score {
+  color: #ffffff !important;
+}
+
+.vanta-dark .vanta-radial-gauge .vanta-gauge-label {
+  color: #e2e0fb !important;
+}
+
+.vanta-dark .vanta-radial-gauge .vanta-gauge-band {
+  color: #c4c0ea !important;
+}
+
+/* ── Tab Switch Alert Notification (Purple in Light Mode, Pink in Dark Mode) ── */
+.vanta-tab-switch-alert {
+  background-color: #f8f7fe !important;
+  border-color: rgba(94, 77, 230, 0.35) !important;
+  color: #2e2a72 !important;
+}
+
+.vanta-tab-switch-icon {
+  background-color: #2e2a72 !important;
+  color: #ffffff !important;
+}
+
+.vanta-tab-switch-title {
+  color: #2e2a72 !important;
+}
+
+.vanta-tab-switch-desc {
+  color: #524e7a !important;
+}
+
+.vanta-tab-switch-highlight {
+  color: #2e2a72 !important;
+}
+
+.vanta-tab-switch-close {
+  color: #2e2a72 !important;
+}
+
+.vanta-tab-switch-close:hover {
+  background-color: rgba(94, 77, 230, 0.12) !important;
+}
+
+/* Dark Mode: Blush Pink / Peach (#FAD5CA) */
+.vanta-dark .vanta-tab-switch-alert {
+  background-color: #161217 !important;
+  border-color: rgba(250, 213, 202, 0.45) !important;
+  color: #FAD5CA !important;
+  box-shadow: 0 4px 20px rgba(250, 213, 202, 0.08) !important;
+}
+
+.vanta-dark .vanta-tab-switch-icon {
+  background-color: #FAD5CA !important;
+  color: #180d11 !important;
+}
+
+.vanta-dark .vanta-tab-switch-icon * {
+  color: #180d11 !important;
+}
+
+.vanta-dark .vanta-tab-switch-title {
+  color: #FAD5CA !important;
+}
+
+.vanta-dark .vanta-tab-switch-desc {
+  color: #e5e3eb !important;
+}
+
+.vanta-dark .vanta-tab-switch-highlight {
+  color: #FAD5CA !important;
+}
+
+.vanta-dark .vanta-tab-switch-close {
+  color: #FAD5CA !important;
+}
+
+.vanta-dark .vanta-tab-switch-close:hover {
+  background-color: rgba(250, 213, 202, 0.15) !important;
+}
+
+
+
+
+
+

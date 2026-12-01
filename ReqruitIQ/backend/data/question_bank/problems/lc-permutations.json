@@ -1,0 +1,134 @@
+{
+ "id": "lc-permutations",
+ "kind": "function",
+ "title": "Permutations",
+ "tag": "LeetCode 46 \u00b7 Medium",
+ "difficulty": "Medium",
+ "topics": [
+  "Array",
+  "Backtracking"
+ ],
+ "statement": "Given an array \nnums\n of distinct integers, return all the possible \npermutations\n. You can return the answer in \nany order\n.\n\nExample 1:\n\nInput:\n nums = [1,2,3]\n\nOutput:\n [[1,2,3],[1,3,2],[2,1,3],[2,3,1],[3,1,2],[3,2,1]]\n\nExample 2:\n\nInput:\n nums = [0,1]\n\nOutput:\n [[0,1],[1,0]]\n\nExample 3:\n\nInput:\n nums = [1]\n\nOutput:\n [[1]]\n\nConstraints:\n\n\u2022 \n1 <= nums.length <= 6\n\n\u2022 \n-10 <= nums[i] <= 10\n\n\u2022 \nAll the integers of \nnums\n are \nunique\n.",
+ "func_name": "permute",
+ "params": [
+  {
+   "name": "nums",
+   "type": "integer[]"
+  }
+ ],
+ "return_type": "list<list<integer>>",
+ "any_order": false,
+ "languages": [
+  "python",
+  "javascript",
+  "typescript",
+  "java",
+  "cpp",
+  "go"
+ ],
+ "starter": {
+  "cpp": "class Solution {\npublic:\n    vector<vector<int>> permute(vector<int>& nums) {\n        \n    }\n};",
+  "java": "class Solution {\n    public List<List<Integer>> permute(int[] nums) {\n        \n    }\n}",
+  "python": "class Solution:\n    def permute(self, nums: list[int]) -> list[list[int]]:\n        ",
+  "javascript": "/**\n * @param {number[]} nums\n * @return {number[][]}\n */\nvar permute = function(nums) {\n    \n};",
+  "typescript": "function permute(nums: number[]): number[][] {\n    \n};",
+  "go": "func permute(nums []int) [][]int {\n    \n}"
+ },
+ "cases": [
+  {
+   "id": 1,
+   "name": "Example 1",
+   "visible": true,
+   "description": "nums = [1, 2, 3] \u2192 [[1, 2, 3], [1, 3, 2], [2, 1, 3], [2, 3, 1], [3, 1, 2], [3, 2, 1]]",
+   "args": [
+    [
+     1,
+     2,
+     3
+    ]
+   ],
+   "expected": [
+    [
+     1,
+     2,
+     3
+    ],
+    [
+     1,
+     3,
+     2
+    ],
+    [
+     2,
+     1,
+     3
+    ],
+    [
+     2,
+     3,
+     1
+    ],
+    [
+     3,
+     1,
+     2
+    ],
+    [
+     3,
+     2,
+     1
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "name": "Example 2",
+   "visible": true,
+   "description": "nums = [0, 1] \u2192 [[0, 1], [1, 0]]",
+   "args": [
+    [
+     0,
+     1
+    ]
+   ],
+   "expected": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "id": 3,
+   "name": "Example 3",
+   "visible": true,
+   "description": "nums = [1] \u2192 [[1]]",
+   "args": [
+    [
+     1
+    ]
+   ],
+   "expected": [
+    [
+     1
+    ]
+   ]
+  }
+ ],
+ "perf": null,
+ "time_target": "",
+ "space_target": "",
+ "source": {
+  "site": "LeetCode",
+  "url": "https://leetcode.com/problems/permutations/",
+  "title": "LeetCode 46. Permutations",
+  "found_via": {
+   "kind": "role-topic",
+   "detail": "Data topics: Array, Backtracking"
+  }
+ }
+}

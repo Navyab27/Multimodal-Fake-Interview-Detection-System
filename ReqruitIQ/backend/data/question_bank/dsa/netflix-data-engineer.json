@@ -1,0 +1,317 @@
+{
+ "round": "dsa",
+ "company": "Netflix",
+ "role": "Data Engineer",
+ "profile": "Data",
+ "search_engine": "duckduckgo",
+ "problems": [
+  {
+   "id": "lc-repeated-substring-pattern",
+   "kind": "function",
+   "title": "Repeated Substring Pattern",
+   "tag": "LeetCode 459 \u00b7 Easy",
+   "difficulty": "Easy",
+   "topics": [
+    "String",
+    "String Matching",
+    "Z Algorithm",
+    "Knuth\u2013Morris\u2013Pratt Algorithm"
+   ],
+   "statement": "Given a string \ns\n, check if it can be constructed by taking a substring of it and appending multiple copies of the substring together.\n\nExample 1:\n\nInput:\n s = \"abab\"\n\nOutput:\n true\n\nExplanation:\n It is the substring \"ab\" twice.\n\nExample 2:\n\nInput:\n s = \"aba\"\n\nOutput:\n false\n\nExample 3:\n\nInput:\n s = \"abcabcabcabc\"\n\nOutput:\n true\n\nExplanation:\n It is the substring \"abc\" four times or the substring \"abcabc\" twice.\n\nConstraints:\n\n\u2022 \n1 <= s.length <= 10\n^4\n\n\u2022 \ns\n consists of lowercase English letters.",
+   "time_target": "",
+   "space_target": "",
+   "func_name": "repeatedSubstringPattern",
+   "params": [
+    {
+     "name": "s",
+     "type": "string"
+    }
+   ],
+   "return_type": "boolean",
+   "languages": [
+    "python",
+    "javascript",
+    "typescript",
+    "java",
+    "cpp",
+    "go"
+   ],
+   "starter": {
+    "cpp": "class Solution {\npublic:\n    bool repeatedSubstringPattern(string s) {\n        \n    }\n};",
+    "java": "class Solution {\n    public boolean repeatedSubstringPattern(String s) {\n        \n    }\n}",
+    "python": "class Solution:\n    def repeatedSubstringPattern(self, s: str) -> bool:\n        ",
+    "javascript": "/**\n * @param {string} s\n * @return {boolean}\n */\nvar repeatedSubstringPattern = function(s) {\n    \n};",
+    "typescript": "function repeatedSubstringPattern(s: string): boolean {\n    \n};",
+    "go": "func repeatedSubstringPattern(s string) bool {\n    \n}"
+   },
+   "samples": [
+    {
+     "id": 1,
+     "name": "Example 1",
+     "description": "s = \"abab\" \u2192 true",
+     "args": [
+      "abab"
+     ],
+     "expected": true
+    },
+    {
+     "id": 2,
+     "name": "Example 2",
+     "description": "s = \"aba\" \u2192 false",
+     "args": [
+      "aba"
+     ],
+     "expected": false
+    },
+    {
+     "id": 3,
+     "name": "Example 3",
+     "description": "s = \"abcabcabcabc\" \u2192 true",
+     "args": [
+      "abcabcabcabc"
+     ],
+     "expected": true
+    }
+   ],
+   "hidden_count": 0,
+   "perf_name": null,
+   "source": {
+    "site": "LeetCode",
+    "url": "https://leetcode.com/problems/repeated-substring-pattern/",
+    "title": "LeetCode 459. Repeated Substring Pattern",
+    "found_via": {
+     "kind": "search",
+     "engine": "duckduckgo",
+     "url": "https://leetcode.com/problems/repeated-substring-pattern/",
+     "title": "Repeated Substring Pattern - LeetCode"
+    }
+   }
+  },
+  {
+   "id": "lc-network-delay-time",
+   "kind": "function",
+   "title": "Network Delay Time",
+   "tag": "LeetCode 743 \u00b7 Medium",
+   "difficulty": "Medium",
+   "topics": [
+    "Depth-First Search",
+    "Breadth-First Search",
+    "Graph Theory",
+    "Heap (Priority Queue)",
+    "Shortest Path",
+    "Dijkstra's Algorithm"
+   ],
+   "statement": "You are given a network of \nn\n nodes, labeled from \n1\n to \nn\n. You are also given \ntimes\n, a list of travel times as directed edges \ntimes[i] = (u\ni\n, v\ni\n, w\ni\n)\n, where \nu\ni\n is the source node, \nv\ni\n is the target node, and \nw\ni\n is the time it takes for a signal to travel from source to target.\n\nWe will send a signal from a given node \nk\n. Return \nthe \nminimum\n time it takes for all the\n\nn\n\nnodes to receive the signal\n. If it is impossible for all the \nn\n nodes to receive the signal, return \n-1\n.\n\nExample 1:\n\n[figure]\n\nInput:\n times = [[2,1,1],[2,3,1],[3,4,1]], n = 4, k = 2\n\nOutput:\n 2\n\nExample 2:\n\nInput:\n times = [[1,2,1]], n = 2, k = 1\n\nOutput:\n 1\n\nExample 3:\n\nInput:\n times = [[1,2,1]], n = 2, k = 2\n\nOutput:\n -1\n\nConstraints:\n\n\u2022 \n1 <= k <= n <= 100\n\n\u2022 \n1 <= times.length <= 6000\n\n\u2022 \ntimes[i].length == 3\n\n\u2022 \n1 <= u\ni\n, v\ni\n <= n\n\n\u2022 \nu\ni\n != v\ni\n\n\u2022 \n0 <= w\ni\n <= 100\n\n\u2022 \nAll the pairs \n(u\ni\n, v\ni\n)\n are \nunique\n. (i.e., no multiple edges.)",
+   "time_target": "",
+   "space_target": "",
+   "func_name": "networkDelayTime",
+   "params": [
+    {
+     "name": "times",
+     "type": "integer[][]"
+    },
+    {
+     "name": "n",
+     "type": "integer"
+    },
+    {
+     "name": "k",
+     "type": "integer"
+    }
+   ],
+   "return_type": "integer",
+   "languages": [
+    "python",
+    "javascript",
+    "typescript",
+    "java",
+    "cpp",
+    "go"
+   ],
+   "starter": {
+    "cpp": "class Solution {\npublic:\n    int networkDelayTime(vector<vector<int>>& times, int n, int k) {\n        \n    }\n};",
+    "java": "class Solution {\n    public int networkDelayTime(int[][] times, int n, int k) {\n        \n    }\n}",
+    "python": "class Solution:\n    def networkDelayTime(self, times: list[list[int]], n: int, k: int) -> int:\n        ",
+    "javascript": "/**\n * @param {number[][]} times\n * @param {number} n\n * @param {number} k\n * @return {number}\n */\nvar networkDelayTime = function(times, n, k) {\n    \n};",
+    "typescript": "function networkDelayTime(times: number[][], n: number, k: number): number {\n\n};",
+    "go": "func networkDelayTime(times [][]int, n int, k int) int {\n    \n}"
+   },
+   "samples": [
+    {
+     "id": 1,
+     "name": "Example 1",
+     "description": "times = [[2, 1, 1], [2, 3, 1], [3, 4, 1]], n = 4, k = 2 \u2192 2",
+     "args": [
+      [
+       [
+        2,
+        1,
+        1
+       ],
+       [
+        2,
+        3,
+        1
+       ],
+       [
+        3,
+        4,
+        1
+       ]
+      ],
+      4,
+      2
+     ],
+     "expected": 2
+    },
+    {
+     "id": 2,
+     "name": "Example 2",
+     "description": "times = [[1, 2, 1]], n = 2, k = 1 \u2192 1",
+     "args": [
+      [
+       [
+        1,
+        2,
+        1
+       ]
+      ],
+      2,
+      1
+     ],
+     "expected": 1
+    },
+    {
+     "id": 3,
+     "name": "Example 3",
+     "description": "times = [[1, 2, 1]], n = 2, k = 2 \u2192 -1",
+     "args": [
+      [
+       [
+        1,
+        2,
+        1
+       ]
+      ],
+      2,
+      2
+     ],
+     "expected": -1
+    }
+   ],
+   "hidden_count": 0,
+   "perf_name": null,
+   "source": {
+    "site": "LeetCode",
+    "url": "https://leetcode.com/problems/network-delay-time/",
+    "title": "LeetCode 743. Network Delay Time",
+    "found_via": {
+     "kind": "search",
+     "engine": "duckduckgo",
+     "url": "https://interviewsolver.com/interview-questions/netflix",
+     "title": "Netflix LeetCode & Coding Interview Questions | Interview Solver"
+    }
+   }
+  },
+  {
+   "id": "lc-contains-duplicate-iii",
+   "kind": "function",
+   "title": "Contains Duplicate III",
+   "tag": "LeetCode 220 \u00b7 Hard",
+   "difficulty": "Hard",
+   "topics": [
+    "Array",
+    "Sliding Window",
+    "Sorting",
+    "Bucket Sort",
+    "Ordered Set"
+   ],
+   "statement": "You are given an integer array \nnums\n and two integers \nindexDiff\n and \nvalueDiff\n.\n\nFind a pair of indices \n(i, j)\n such that:\n\n\u2022 \ni != j\n,\n\n\u2022 \nabs(i - j) <= indexDiff\n.\n\n\u2022 \nabs(nums[i] - nums[j]) <= valueDiff\n, and\n\nReturn \ntrue\n if such pair exists or \nfalse\n otherwise\n.\n\nExample 1:\n\nInput:\n nums = [1,2,3,1], indexDiff = 3, valueDiff = 0\n\nOutput:\n true\n\nExplanation:\n We can choose (i, j) = (0, 3).\nWe satisfy the three conditions:\ni != j --> 0 != 3\nabs(i - j) <= indexDiff --> abs(0 - 3) <= 3\nabs(nums[i] - nums[j]) <= valueDiff --> abs(1 - 1) <= 0\n\nExample 2:\n\nInput:\n nums = [1,5,9,1,5,9], indexDiff = 2, valueDiff = 3\n\nOutput:\n false\n\nExplanation:\n After trying all the possible pairs (i, j), we cannot satisfy the three conditions, so we return false.\n\nConstraints:\n\n\u2022 \n2 <= nums.length <= 10\n^5\n\n\u2022 \n-10\n^9\n <= nums[i] <= 10\n^9\n\n\u2022 \n1 <= indexDiff <= nums.length\n\n\u2022 \n0 <= valueDiff <= 10\n^9",
+   "time_target": "O(n)",
+   "space_target": "O(min(n, indexDiff))",
+   "func_name": "containsNearbyAlmostDuplicate",
+   "params": [
+    {
+     "name": "nums",
+     "type": "integer[]"
+    },
+    {
+     "name": "indexDiff",
+     "type": "integer"
+    },
+    {
+     "name": "valueDiff",
+     "type": "integer"
+    }
+   ],
+   "return_type": "boolean",
+   "languages": [
+    "python",
+    "javascript",
+    "typescript",
+    "java",
+    "cpp",
+    "go"
+   ],
+   "starter": {
+    "cpp": "class Solution {\npublic:\n    bool containsNearbyAlmostDuplicate(vector<int>& nums, int indexDiff, int valueDiff) {\n        \n    }\n};",
+    "java": "class Solution {\n    public boolean containsNearbyAlmostDuplicate(int[] nums, int indexDiff, int valueDiff) {\n        \n    }\n}",
+    "python": "class Solution:\n    def containsNearbyAlmostDuplicate(self, nums: list[int], indexDiff: int, valueDiff: int) -> bool:\n        ",
+    "javascript": "/**\n * @param {number[]} nums\n * @param {number} indexDiff\n * @param {number} valueDiff\n * @return {boolean}\n */\nvar containsNearbyAlmostDuplicate = function(nums, indexDiff, valueDiff) {\n    \n};",
+    "typescript": "function containsNearbyAlmostDuplicate(nums: number[], indexDiff: number, valueDiff: number): boolean {\n    \n};",
+    "go": "func containsNearbyAlmostDuplicate(nums []int, indexDiff int, valueDiff int) bool {\n    \n}"
+   },
+   "samples": [
+    {
+     "id": 1,
+     "name": "Example 1",
+     "description": "nums = [1, 2, 3, 1], indexDiff = 3, valueDiff = 0 \u2192 true",
+     "args": [
+      [
+       1,
+       2,
+       3,
+       1
+      ],
+      3,
+      0
+     ],
+     "expected": true
+    },
+    {
+     "id": 2,
+     "name": "Example 2",
+     "description": "nums = [1, 5, 9, 1, 5, 9], indexDiff = 2, valueDiff = 3 \u2192 false",
+     "args": [
+      [
+       1,
+       5,
+       9,
+       1,
+       5,
+       9
+      ],
+      2,
+      3
+     ],
+     "expected": false
+    }
+   ],
+   "hidden_count": 6,
+   "perf_name": null,
+   "source": {
+    "site": "LeetCode",
+    "url": "https://leetcode.com/problems/contains-duplicate-iii/",
+    "title": "LeetCode 220. Contains Duplicate III",
+    "found_via": {
+     "kind": "search",
+     "engine": "duckduckgo",
+     "url": "https://interviewsolver.com/interview-questions/netflix",
+     "title": "Netflix LeetCode & Coding Interview Questions | Interview Solver"
+    }
+   }
+  }
+ ],
+ "count": 3,
+ "fetched_at": 1795156478
+}

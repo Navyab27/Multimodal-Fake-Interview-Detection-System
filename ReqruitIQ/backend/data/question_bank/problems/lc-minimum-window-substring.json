@@ -1,0 +1,158 @@
+{
+ "id": "lc-minimum-window-substring",
+ "kind": "function",
+ "title": "Minimum Window Substring",
+ "tag": "LeetCode 76 \u00b7 Hard",
+ "difficulty": "Hard",
+ "topics": [
+  "Hash Table",
+  "String",
+  "Sliding Window"
+ ],
+ "statement": "Given two strings \ns\n and \nt\n of lengths \nm\n and \nn\n respectively, return \nthe \nminimum window\n\nsubstring\n of \ns\n such that every character in \nt\n (\nincluding duplicates\n) is included in the window\n. If there is no such substring, return \nthe empty string \n\"\"\n.\n\nThe testcases will be generated such that the answer is \nunique\n.\n\nExample 1:\n\nInput:\n s = \"ADOBECODEBANC\", t = \"ABC\"\n\nOutput:\n \"BANC\"\n\nExplanation:\n The minimum window substring \"BANC\" includes 'A', 'B', and 'C' from string t.\n\nExample 2:\n\nInput:\n s = \"a\", t = \"a\"\n\nOutput:\n \"a\"\n\nExplanation:\n The entire string s is the minimum window.\n\nExample 3:\n\nInput:\n s = \"a\", t = \"aa\"\n\nOutput:\n \"\"\n\nExplanation:\n Both 'a's from t must be included in the window.\nSince the largest window of s only has one 'a', return empty string.\n\nConstraints:\n\n\u2022 \nm == s.length\n\n\u2022 \nn == t.length\n\n\u2022 \n1 <= m, n <= 10\n^5\n\n\u2022 \ns\n and \nt\n consist of uppercase and lowercase English letters.\n\nFollow up:\n Could you find an algorithm that runs in \nO(m + n)\n time?",
+ "func_name": "minWindow",
+ "params": [
+  {
+   "name": "s",
+   "type": "string"
+  },
+  {
+   "name": "t",
+   "type": "string"
+  }
+ ],
+ "return_type": "string",
+ "any_order": false,
+ "languages": [
+  "python",
+  "javascript",
+  "typescript",
+  "java",
+  "cpp",
+  "go"
+ ],
+ "starter": {
+  "cpp": "class Solution {\npublic:\n    string minWindow(string s, string t) {\n        \n    }\n};",
+  "java": "class Solution {\n    public String minWindow(String s, String t) {\n        \n    }\n}",
+  "python": "class Solution:\n    def minWindow(self, s: str, t: str) -> str:\n        ",
+  "javascript": "/**\n * @param {string} s\n * @param {string} t\n * @return {string}\n */\nvar minWindow = function(s, t) {\n    \n};",
+  "typescript": "function minWindow(s: string, t: string): string {\n    \n};",
+  "go": "func minWindow(s string, t string) string {\n    \n}"
+ },
+ "cases": [
+  {
+   "id": 1,
+   "name": "Example 1",
+   "visible": true,
+   "description": "s = \"ADOBECODEBANC\", t = \"ABC\" \u2192 \"BANC\"",
+   "args": [
+    "ADOBECODEBANC",
+    "ABC"
+   ],
+   "expected": "BANC"
+  },
+  {
+   "id": 2,
+   "name": "Example 2",
+   "visible": true,
+   "description": "s = \"a\", t = \"a\" \u2192 \"a\"",
+   "args": [
+    "a",
+    "a"
+   ],
+   "expected": "a"
+  },
+  {
+   "id": 3,
+   "name": "Example 3",
+   "visible": true,
+   "description": "s = \"a\", t = \"aa\" \u2192 \"\"",
+   "args": [
+    "a",
+    "aa"
+   ],
+   "expected": ""
+  },
+  {
+   "id": 4,
+   "name": "Hidden 1",
+   "visible": false,
+   "description": "hidden",
+   "args": [
+    "a",
+    "a"
+   ],
+   "expected": "a"
+  },
+  {
+   "id": 5,
+   "name": "Hidden 2",
+   "visible": false,
+   "description": "hidden",
+   "args": [
+    "ab",
+    "b"
+   ],
+   "expected": "b"
+  },
+  {
+   "id": 6,
+   "name": "Hidden 3",
+   "visible": false,
+   "description": "hidden",
+   "args": [
+    "aabbcc",
+    "abc"
+   ],
+   "expected": "abbc"
+  },
+  {
+   "id": 7,
+   "name": "Hidden 4",
+   "visible": false,
+   "description": "hidden",
+   "args": [
+    "ADOBECODEBANC",
+    "AABC"
+   ],
+   "expected": "ADOBECODEBA"
+  },
+  {
+   "id": 8,
+   "name": "Hidden 5",
+   "visible": false,
+   "description": "hidden",
+   "args": [
+    "aaaaaaaaaaaaaaaaaaaa",
+    "aaa"
+   ],
+   "expected": "aaa"
+  },
+  {
+   "id": 9,
+   "name": "Hidden 6",
+   "visible": false,
+   "description": "hidden",
+   "args": [
+    "ababababababababababababababab",
+    "aaabbb"
+   ],
+   "expected": "ababab"
+  }
+ ],
+ "perf": null,
+ "time_target": "O(m + n)",
+ "space_target": "O(1) (since the alphabet size is bounded",
+ "source": {
+  "site": "LeetCode",
+  "url": "https://leetcode.com/problems/minimum-window-substring/",
+  "title": "LeetCode 76. Minimum Window Substring",
+  "found_via": {
+   "kind": "company-list",
+   "url": "https://github.com/liquidslr/leetcode-company-wise-problems/tree/main/Amazon",
+   "period": "six months",
+   "frequency": 62.4,
+   "detail": "Tagged Amazon on LeetCode (six months, frequency 62)"
+  }
+ }
+}

@@ -1,0 +1,323 @@
+{
+ "round": "dsa",
+ "company": "Amazon",
+ "role": "Machine Learning Engineer",
+ "profile": "ML / AI",
+ "search_engine": "none",
+ "problems": [
+  {
+   "id": "lc-majority-element",
+   "kind": "function",
+   "title": "Majority Element",
+   "tag": "LeetCode 169 \u00b7 Easy",
+   "difficulty": "Easy",
+   "topics": [
+    "Array",
+    "Hash Table",
+    "Divide and Conquer",
+    "Sorting",
+    "Counting",
+    "Boyer\u2013Moore Majority Vote Algorithm"
+   ],
+   "statement": "Given an array \nnums\n of size \nn\n, return \nthe majority element\n.\n\nThe majority element is the element that appears more than \n\u230an / 2\u230b\n times. You may assume that the majority element always exists in the array.\n\nExample 1:\n\nInput:\n nums = [3,2,3]\n\nOutput:\n 3\n\nExample 2:\n\nInput:\n nums = [2,2,1,1,1,2,2]\n\nOutput:\n 2\n\nConstraints:\n\n\u2022 \nn == nums.length\n\n\u2022 \n1 <= n <= 5 * 10\n^4\n\n\u2022 \n-10\n^9\n <= nums[i] <= 10\n^9\n\n\u2022 \nThe input is generated such that a majority element will exist in the array.\n\nFollow-up:\n Could you solve the problem in linear time and in \nO(1)\n space?",
+   "time_target": "",
+   "space_target": "",
+   "func_name": "majorityElement",
+   "params": [
+    {
+     "name": "nums",
+     "type": "integer[]"
+    }
+   ],
+   "return_type": "integer",
+   "languages": [
+    "python",
+    "javascript",
+    "typescript",
+    "java",
+    "cpp",
+    "go"
+   ],
+   "starter": {
+    "cpp": "class Solution {\npublic:\n    int majorityElement(vector<int>& nums) {\n        \n    }\n};",
+    "java": "class Solution {\n    public int majorityElement(int[] nums) {\n        \n    }\n}",
+    "python": "class Solution:\n    def majorityElement(self, nums: list[int]) -> int:\n        ",
+    "javascript": "/**\n * @param {number[]} nums\n * @return {number}\n */\nvar majorityElement = function(nums) {\n    \n};",
+    "typescript": "function majorityElement(nums: number[]): number {\n    \n};",
+    "go": "func majorityElement(nums []int) int {\n    \n}"
+   },
+   "samples": [
+    {
+     "id": 1,
+     "name": "Example 1",
+     "description": "nums = [3, 2, 3] \u2192 3",
+     "args": [
+      [
+       3,
+       2,
+       3
+      ]
+     ],
+     "expected": 3
+    },
+    {
+     "id": 2,
+     "name": "Example 2",
+     "description": "nums = [2, 2, 1, 1, 1, 2, 2] \u2192 2",
+     "args": [
+      [
+       2,
+       2,
+       1,
+       1,
+       1,
+       2,
+       2
+      ]
+     ],
+     "expected": 2
+    }
+   ],
+   "hidden_count": 0,
+   "perf_name": null,
+   "source": {
+    "site": "LeetCode",
+    "url": "https://leetcode.com/problems/majority-element/",
+    "title": "LeetCode 169. Majority Element",
+    "found_via": {
+     "kind": "company-list",
+     "url": "https://github.com/liquidslr/leetcode-company-wise-problems/tree/main/Amazon",
+     "period": "six months",
+     "frequency": 65.0,
+     "detail": "Tagged Amazon on LeetCode (six months, frequency 65)"
+    }
+   }
+  },
+  {
+   "id": "lc-top-k-frequent-elements",
+   "kind": "function",
+   "title": "Top K Frequent Elements",
+   "tag": "LeetCode 347 \u00b7 Medium",
+   "difficulty": "Medium",
+   "topics": [
+    "Array",
+    "Hash Table",
+    "Divide and Conquer",
+    "Sorting",
+    "Heap (Priority Queue)",
+    "Bucket Sort",
+    "Counting",
+    "Quickselect"
+   ],
+   "statement": "Given an integer array \nnums\n and an integer \nk\n, return \nthe\n\nk\n\nmost frequent elements\n. You may return the answer in \nany order\n.\n\nExample 1:\n\nInput:\n\nnums = [1,1,1,2,2,3], k = 2\n\nOutput:\n\n[1,2]\n\nExample 2:\n\nInput:\n\nnums = [1], k = 1\n\nOutput:\n\n[1]\n\nExample 3:\n\nInput:\n\nnums = [1,2,1,2,1,2,3,1,3,2], k = 2\n\nOutput:\n\n[1,2]\n\nConstraints:\n\n\u2022 \n1 <= nums.length <= 10\n^5\n\n\u2022 \n-10\n^4\n <= nums[i] <= 10\n^4\n\n\u2022 \nk\n is in the range \n[1, the number of unique elements in the array]\n.\n\n\u2022 \nIt is \nguaranteed\n that the answer is \nunique\n.\n\nFollow up:\n Your algorithm's time complexity must be better than \nO(n log n)\n, where n is the array's size.",
+   "time_target": "O(n)",
+   "space_target": "O(n)",
+   "func_name": "topKFrequent",
+   "params": [
+    {
+     "name": "nums",
+     "type": "integer[]"
+    },
+    {
+     "name": "k",
+     "type": "integer"
+    }
+   ],
+   "return_type": "integer[]",
+   "languages": [
+    "python",
+    "javascript",
+    "typescript",
+    "java",
+    "cpp",
+    "go"
+   ],
+   "starter": {
+    "cpp": "class Solution {\npublic:\n    vector<int> topKFrequent(vector<int>& nums, int k) {\n        \n    }\n};",
+    "java": "class Solution {\n    public int[] topKFrequent(int[] nums, int k) {\n        \n    }\n}",
+    "python": "class Solution:\n    def topKFrequent(self, nums: list[int], k: int) -> list[int]:\n        ",
+    "javascript": "/**\n * @param {number[]} nums\n * @param {number} k\n * @return {number[]}\n */\nvar topKFrequent = function(nums, k) {\n    \n};",
+    "typescript": "function topKFrequent(nums: number[], k: number): number[] {\n    \n};",
+    "go": "func topKFrequent(nums []int, k int) []int {\n    \n}"
+   },
+   "samples": [
+    {
+     "id": 1,
+     "name": "Example 1",
+     "description": "nums = [1, 1, 1, 2, 2, 3], k = 2 \u2192 [1, 2]",
+     "args": [
+      [
+       1,
+       1,
+       1,
+       2,
+       2,
+       3
+      ],
+      2
+     ],
+     "expected": [
+      1,
+      2
+     ]
+    },
+    {
+     "id": 2,
+     "name": "Example 2",
+     "description": "nums = [1], k = 1 \u2192 [1]",
+     "args": [
+      [
+       1
+      ],
+      1
+     ],
+     "expected": [
+      1
+     ]
+    },
+    {
+     "id": 3,
+     "name": "Example 3",
+     "description": "nums = [1, 2, 1, 2, 1, 2, 3, 1, 3, 2], k = 2 \u2192 [1, 2]",
+     "args": [
+      [
+       1,
+       2,
+       1,
+       2,
+       1,
+       2,
+       3,
+       1,
+       3,
+       2
+      ],
+      2
+     ],
+     "expected": [
+      1,
+      2
+     ]
+    }
+   ],
+   "hidden_count": 6,
+   "perf_name": null,
+   "source": {
+    "site": "LeetCode",
+    "url": "https://leetcode.com/problems/top-k-frequent-elements/",
+    "title": "LeetCode 347. Top K Frequent Elements",
+    "found_via": {
+     "kind": "company-list",
+     "url": "https://github.com/liquidslr/leetcode-company-wise-problems/tree/main/Amazon",
+     "period": "six months",
+     "frequency": 68.5,
+     "detail": "Tagged Amazon on LeetCode (six months, frequency 68)"
+    }
+   }
+  },
+  {
+   "id": "lc-sliding-window-maximum",
+   "kind": "function",
+   "title": "Sliding Window Maximum",
+   "tag": "LeetCode 239 \u00b7 Hard",
+   "difficulty": "Hard",
+   "topics": [
+    "Array",
+    "Queue",
+    "Sliding Window",
+    "Heap (Priority Queue)",
+    "Monotonic Queue",
+    "Range Minimum/Maximum Query"
+   ],
+   "statement": "You are given an array of integers \nnums\n, there is a sliding window of size \nk\n which is moving from the very left of the array to the very right. You can only see the \nk\n numbers in the window. Each time the sliding window moves right by one position.\n\nReturn \nthe max sliding window\n.\n\nExample 1:\n\nInput:\n nums = [1,3,-1,-3,5,3,6,7], k = 3\n\nOutput:\n [3,3,5,5,6,7]\n\nExplanation:\n\nWindow position Max\n--------------- -----\n[1 3 -1] -3 5 3 6 7 \n3\n\n 1 [3 -1 -3] 5 3 6 7 \n3\n\n 1 3 [-1 -3 5] 3 6 7 \n 5\n\n 1 3 -1 [-3 5 3] 6 7 \n5\n\n 1 3 -1 -3 [5 3 6] 7 \n6\n\n 1 3 -1 -3 5 [3 6 7] \n7\n\nExample 2:\n\nInput:\n nums = [1], k = 1\n\nOutput:\n [1]\n\nConstraints:\n\n\u2022 \n1 <= nums.length <= 10\n^5\n\n\u2022 \n-10\n^4\n <= nums[i] <= 10\n^4\n\n\u2022 \n1 <= k <= nums.length",
+   "time_target": "O(n)",
+   "space_target": "O(k)",
+   "func_name": "maxSlidingWindow",
+   "params": [
+    {
+     "name": "nums",
+     "type": "integer[]"
+    },
+    {
+     "name": "k",
+     "type": "integer"
+    }
+   ],
+   "return_type": "integer[]",
+   "languages": [
+    "python",
+    "javascript",
+    "typescript",
+    "java",
+    "cpp",
+    "go"
+   ],
+   "starter": {
+    "cpp": "class Solution {\npublic:\n    vector<int> maxSlidingWindow(vector<int>& nums, int k) {\n        \n    }\n};",
+    "java": "class Solution {\n    public int[] maxSlidingWindow(int[] nums, int k) {\n        \n    }\n}",
+    "python": "class Solution:\n    def maxSlidingWindow(self, nums: list[int], k: int) -> list[int]:\n        ",
+    "javascript": "/**\n * @param {number[]} nums\n * @param {number} k\n * @return {number[]}\n */\nvar maxSlidingWindow = function(nums, k) {\n    \n};",
+    "typescript": "function maxSlidingWindow(nums: number[], k: number): number[] {\n    \n};",
+    "go": "func maxSlidingWindow(nums []int, k int) []int {\n    \n}"
+   },
+   "samples": [
+    {
+     "id": 1,
+     "name": "Example 1",
+     "description": "nums = [1, 3, -1, -3, 5, 3, 6, 7], k = 3 \u2192 [3, 3, 5, 5, 6, 7]",
+     "args": [
+      [
+       1,
+       3,
+       -1,
+       -3,
+       5,
+       3,
+       6,
+       7
+      ],
+      3
+     ],
+     "expected": [
+      3,
+      3,
+      5,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "id": 2,
+     "name": "Example 2",
+     "description": "nums = [1], k = 1 \u2192 [1]",
+     "args": [
+      [
+       1
+      ],
+      1
+     ],
+     "expected": [
+      1
+     ]
+    }
+   ],
+   "hidden_count": 6,
+   "perf_name": null,
+   "source": {
+    "site": "LeetCode",
+    "url": "https://leetcode.com/problems/sliding-window-maximum/",
+    "title": "LeetCode 239. Sliding Window Maximum",
+    "found_via": {
+     "kind": "company-list",
+     "url": "https://github.com/liquidslr/leetcode-company-wise-problems/tree/main/Amazon",
+     "period": "six months",
+     "frequency": 58.4,
+     "detail": "Tagged Amazon on LeetCode (six months, frequency 58)"
+    }
+   }
+  }
+ ],
+ "count": 3,
+ "fetched_at": 1795081953
+}

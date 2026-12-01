@@ -1,0 +1,47 @@
+# Virtual environments & heavy models
+.venv/
+venv/
+.venv_win/
+ReqruitIQ/backend/uploads/
+ReqruitIQ/backend/voice_models/
+.claude/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Environment variables
+.env
+.env.production
+.env.local
+.env.*.local
+
+# Google OAuth secrets / session
+ReqruitIQ/backend/token.json
+ReqruitIQ/backend/credentials.json
+ReqruitIQ/backend/google_profile.json
+
+# Build caches
+*.tsbuildinfo
+__pycache__/

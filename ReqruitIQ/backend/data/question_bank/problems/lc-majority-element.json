@@ -1,0 +1,90 @@
+{
+ "id": "lc-majority-element",
+ "kind": "function",
+ "title": "Majority Element",
+ "tag": "LeetCode 169 \u00b7 Easy",
+ "difficulty": "Easy",
+ "topics": [
+  "Array",
+  "Hash Table",
+  "Divide and Conquer",
+  "Sorting",
+  "Counting",
+  "Boyer\u2013Moore Majority Vote Algorithm"
+ ],
+ "statement": "Given an array \nnums\n of size \nn\n, return \nthe majority element\n.\n\nThe majority element is the element that appears more than \n\u230an / 2\u230b\n times. You may assume that the majority element always exists in the array.\n\nExample 1:\n\nInput:\n nums = [3,2,3]\n\nOutput:\n 3\n\nExample 2:\n\nInput:\n nums = [2,2,1,1,1,2,2]\n\nOutput:\n 2\n\nConstraints:\n\n\u2022 \nn == nums.length\n\n\u2022 \n1 <= n <= 5 * 10\n^4\n\n\u2022 \n-10\n^9\n <= nums[i] <= 10\n^9\n\n\u2022 \nThe input is generated such that a majority element will exist in the array.\n\nFollow-up:\n Could you solve the problem in linear time and in \nO(1)\n space?",
+ "func_name": "majorityElement",
+ "params": [
+  {
+   "name": "nums",
+   "type": "integer[]"
+  }
+ ],
+ "return_type": "integer",
+ "any_order": false,
+ "languages": [
+  "python",
+  "javascript",
+  "typescript",
+  "java",
+  "cpp",
+  "go"
+ ],
+ "starter": {
+  "cpp": "class Solution {\npublic:\n    int majorityElement(vector<int>& nums) {\n        \n    }\n};",
+  "java": "class Solution {\n    public int majorityElement(int[] nums) {\n        \n    }\n}",
+  "python": "class Solution:\n    def majorityElement(self, nums: list[int]) -> int:\n        ",
+  "javascript": "/**\n * @param {number[]} nums\n * @return {number}\n */\nvar majorityElement = function(nums) {\n    \n};",
+  "typescript": "function majorityElement(nums: number[]): number {\n    \n};",
+  "go": "func majorityElement(nums []int) int {\n    \n}"
+ },
+ "cases": [
+  {
+   "id": 1,
+   "name": "Example 1",
+   "visible": true,
+   "description": "nums = [3, 2, 3] \u2192 3",
+   "args": [
+    [
+     3,
+     2,
+     3
+    ]
+   ],
+   "expected": 3
+  },
+  {
+   "id": 2,
+   "name": "Example 2",
+   "visible": true,
+   "description": "nums = [2, 2, 1, 1, 1, 2, 2] \u2192 2",
+   "args": [
+    [
+     2,
+     2,
+     1,
+     1,
+     1,
+     2,
+     2
+    ]
+   ],
+   "expected": 2
+  }
+ ],
+ "perf": null,
+ "time_target": "",
+ "space_target": "",
+ "source": {
+  "site": "LeetCode",
+  "url": "https://leetcode.com/problems/majority-element/",
+  "title": "LeetCode 169. Majority Element",
+  "found_via": {
+   "kind": "company-list",
+   "url": "https://github.com/liquidslr/leetcode-company-wise-problems/tree/main/Amazon",
+   "period": "six months",
+   "frequency": 65.0,
+   "detail": "Tagged Amazon on LeetCode (six months, frequency 65)"
+  }
+ }
+}

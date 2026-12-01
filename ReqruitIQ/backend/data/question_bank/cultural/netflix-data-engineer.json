@@ -1,0 +1,137 @@
+{
+ "round": "cultural",
+ "company": "Netflix",
+ "role": "Data Engineer",
+ "values": [
+  {
+   "name": "The Dream Team",
+   "description": "Work with high\u2011performing colleagues who excel individually and collaborate exceptionally."
+  },
+  {
+   "name": "People Over Process",
+   "description": "Use the information and freedom you have to make decisions without relying on heavy procedures."
+  },
+  {
+   "name": "Uncomfortably Exciting",
+   "description": "Embrace bold, risky, and uncomfortable challenges to drive innovation."
+  },
+  {
+   "name": "Great and Always Better",
+   "description": "Continuously seek self\u2011awareness and improvement, aiming to be better tomorrow than today."
+  },
+  {
+   "name": "Selflessness",
+   "description": "Prioritize Netflix\u2019s best ideas over personal or team interests and help others succeed."
+  },
+  {
+   "name": "Judgment",
+   "description": "Make wise, long\u2011term decisions using data and intuition, even amid ambiguity."
+  },
+  {
+   "name": "Candor",
+   "description": "Give and receive open, honest feedback and share learnings transparently."
+  },
+  {
+   "name": "Creativity",
+   "description": "Welcome new ideas and pursue innovative solutions with passion."
+  },
+  {
+   "name": "Courage",
+   "description": "Take risks, challenge the status quo, and be vulnerable in pursuit of excellence."
+  },
+  {
+   "name": "Inclusion",
+   "description": "Recognize personal biases and foster an environment where everyone can do their best work."
+  }
+ ],
+ "values_url": "https://jobs.netflix.com/culture",
+ "search_engine": "none",
+ "questions": [
+  {
+   "id": "cult-live-1-a0df8d",
+   "title": "Decisions with Incomplete Data",
+   "category": "Judgment",
+   "prompt": "Tell me about a time when you had to make a decision without all the information you needed.",
+   "value": {
+    "name": "Judgment",
+    "description": "Make wise, long\u2011term decisions using data and intuition, even amid ambiguity.",
+    "source_url": "https://jobs.netflix.com/culture"
+   },
+   "look_for": [
+    "Assesses risk and trade\u2011offs despite missing information",
+    "Leverages data where available plus intuition to choose a path",
+    "Considers long\u2011term impact and communicates rationale clearly"
+   ],
+   "sampleAnswer": {
+    "situation": "In my last role as a software developer at an e-commerce company, we were in the middle of a critical project to overhaul our online payment system. The deadline was tight due to upcoming regulatory changes. Midway through the project, we encountered a major challenge with one of our payment gateway integrations. The gateway provider was delayed in providing us with the necessary API documentation due to their internal issues.",
+    "task": "My task was to ensure the integration was completed on time, despite the lack of complete information from the gateway provider. We needed to move forward but had to do so cautiously to avoid any security or compliance issues.",
+    "action": "I first evaluated the partial information we had received to determine what could be reliably inferred about the missing parts. I then consulted with a senior colleague who had previous experience with similar integrations to gather insights based on their past projects. Based on this, I developed a hypothesis about how the missing parts of the API might function. To test this safely, I created a sandbox environment and developed a mock version of the API based on our best guesses. I also reached out to another payment gateway provider we had good relations with, to gain insights into industry-standard practices. Throughout this process, I kept our project manager and the rest of the team informed about the steps I was taking and the risks involved. We agreed to proceed cautiously, with the understanding that we might need to revise our approach once the full information was available.",
+    "result": "The mock integration worked well in our tests, and when we finally received the complete API documentation from the original provider, we found that our hypothesis was largely correct. We made some minor adjustments based on the full information and successfully completed the integration on time. This experience taught me the value of resourcefulness and careful risk assessment when making decisions with incomplete information. It also highlighted the importance of collaboration and leveraging available resources to navigate challenging situations."
+   },
+   "sample_source": "github",
+   "source": {
+    "site": "GitHub \u00b7 awesome-behavioral-interviews",
+    "url": "https://github.com/ashishps1/awesome-behavioral-interviews",
+    "title": "Behavioral interview question bank"
+   }
+  },
+  {
+   "id": "cult-live-2-b46978",
+   "title": "Receiving Tough Feedback",
+   "category": "Candor",
+   "prompt": "Describe a time you received tough or critical feedback",
+   "value": {
+    "name": "Candor",
+    "description": "Give and receive open, honest feedback and share learnings transparently.",
+    "source_url": "https://jobs.netflix.com/culture"
+   },
+   "look_for": [
+    "Listens openly without becoming defensive",
+    "Extracts actionable insights and commits to concrete improvements",
+    "Shares learnings transparently with peers, showing humility and growth"
+   ],
+   "sampleAnswer": {
+    "situation": "In my role as a software developer at a tech company, we had just completed a major phase of a project where I was responsible for developing a key component of the application. During our review meeting, my manager provided critical feedback on my work.",
+    "task": "The feedback was regarding the performance inefficiencies in the code I had written. My task was not only to address the specific issue but also to demonstrate my ability to respond constructively to critical feedback.",
+    "action": "Initially, I was surprised as I had put significant effort into the project. However, I recognized the importance of embracing constructive criticism to improve. I requested more details to understand the specific concerns. I then took time to thoroughly review my code and identified areas where performance could be optimized. I also reached out to a more experienced colleague for advice on best practices in performance optimization. Over the next week, I worked on revising the code, implementing more efficient algorithms, and reducing unnecessary complexity. Additionally, I volunteered to attend a workshop on advanced performance optimization techniques to further enhance my skills.",
+    "result": "The revised code significantly improved the application's performance, receiving positive feedback from both my manager and the client. This experience taught me the value of constructive feedback as a tool for professional growth. It also highlighted the importance of continuous learning and collaboration in software development. Responding positively to this tough feedback not only improved the project outcome but also helped me develop as a more skilled and adaptable developer."
+   },
+   "sample_source": "github",
+   "source": {
+    "site": "GitHub \u00b7 awesome-behavioral-interviews",
+    "url": "https://github.com/ashishps1/awesome-behavioral-interviews",
+    "title": "Behavioral interview question bank"
+   }
+  },
+  {
+   "id": "cult-live-3-319c90",
+   "title": "Stepping Outside Comfort Zone",
+   "category": "Uncomfortably Exciting",
+   "prompt": "Describe a time when you went out of your comfort zone. Why did you do it? What lessons did you learn from the experience?",
+   "value": {
+    "name": "Uncomfortably Exciting",
+    "description": "Embrace bold, risky, and uncomfortable challenges to drive innovation.",
+    "source_url": "https://jobs.netflix.com/culture"
+   },
+   "look_for": [
+    "Takes on a bold, risky challenge beyond usual scope",
+    "Demonstrates resilience, learns from setbacks, and iterates quickly",
+    "Applies lessons to become better and inspires others to innovate"
+   ],
+   "sampleAnswer": {
+    "situation": "At my previous job as a software developer, I primarily worked on backend development with languages like Java and Python. However, a new project came up that required extensive front-end work, specifically using a modern JavaScript framework that I was not very familiar with at the time.",
+    "task": "Despite my lack of experience in this area, I volunteered to take on the front-end responsibilities for the project. My goal was to broaden my skill set and contribute more comprehensively to the project\u2019s success.",
+    "action": "To prepare myself, I started taking online courses and tutorials on the specific JavaScript framework in my own time. I reached out to a colleague who was experienced in front-end development for mentorship and regularly reviewed code with them to ensure I was on the right track. Despite the initial challenges and a steep learning curve, I dedicated extra hours to practice and gradually became more proficient. I actively sought feedback on my work to continuously improve and ensure the quality of the front-end components I was developing.",
+    "result": "By the end of the project, I had successfully implemented several key front-end features. The experience not only enhanced my technical skills but also gave me a better understanding of the full spectrum of software development. This significantly boosted my confidence in taking on diverse tasks. I learned the importance of adaptability in the tech industry and the value of stepping out of your comfort zone to foster personal and professional growth. This experience has since encouraged me to embrace new challenges and continuously expand my skill set."
+   },
+   "sample_source": "github",
+   "source": {
+    "site": "GitHub \u00b7 awesome-behavioral-interviews",
+    "url": "https://github.com/ashishps1/awesome-behavioral-interviews",
+    "title": "Behavioral interview question bank"
+   }
+  }
+ ],
+ "count": 3,
+ "fetched_at": 1795156991
+}

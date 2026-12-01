@@ -1,0 +1,84 @@
+{
+ "round": "cultural",
+ "company": "Anthropic",
+ "role": "Data Engineer",
+ "values": [],
+ "values_url": null,
+ "search_engine": "none",
+ "questions": [
+  {
+   "id": "cult-live-1-f8292d",
+   "title": "Debugging Complex Issue",
+   "category": "Technical Problem Solving",
+   "prompt": "Give an example of a time you had to debug a challenging technical issue.",
+   "value": null,
+   "look_for": [
+    "Systematic approach to isolate root cause",
+    "Use of appropriate tools and metrics",
+    "Learning from the incident to improve future reliability"
+   ],
+   "sampleAnswer": {
+    "situation": "While working as a software developer at a digital media company, our team faced a critical issue where our content management system (CMS) would sporadically crash, significantly disrupting the workflow of the content team.",
+    "task": "My task was to identify and resolve the root cause of these crashes. The challenge was heightened by the sporadic nature of the issue, which made it difficult to replicate and diagnose.",
+    "action": "I began by meticulously analyzing the system logs and error reports from each incident. Although this didn\u2019t immediately reveal the cause, it allowed me to rule out several potential issues. I then developed a hypothesis that the problem might be related to memory leaks in our application. To test this, I used a combination of profiling tools to monitor the application's memory usage over time and under various loads. After extensive testing, I discovered that under certain high-load conditions, our application was indeed running out of memory, causing the CMS to crash. I traced this back to a specific module in our code where objects were not being properly disposed of, leading to the memory leak. I refactored the problematic code to ensure proper memory management and conducted further tests to confirm the issue was resolved.",
+    "result": "After deploying the fix, we observed a significant drop in system crashes, and over the following weeks, the issue was completely resolved. This led to improved reliability of our CMS and a better workflow for the content team. From this experience, I learned the importance of systematic problem-solving and persistence in debugging, especially when faced with intermittent issues. It also highlighted the value of thorough testing and the effective use of diagnostic tools in software development."
+   },
+   "sample_source": "github",
+   "source": {
+    "site": "GitHub \u00b7 awesome-behavioral-interviews",
+    "url": "https://github.com/ashishps1/awesome-behavioral-interviews",
+    "title": "Behavioral interview question bank"
+   }
+  },
+  {
+   "id": "cult-live-2-75fb6e",
+   "title": "Navigating Team Conflict",
+   "category": "Collaboration & Conflict Management",
+   "prompt": "Tell me about a time when you had a hard time working with someone in your team. How did you handle it?",
+   "value": null,
+   "look_for": [
+    "Active listening and empathy toward the teammate",
+    "Clear, respectful communication of concerns",
+    "Concrete actions taken to resolve the issue and prevent recurrence"
+   ],
+   "sampleAnswer": {
+    "situation": "",
+    "task": "",
+    "action": "",
+    "result": ""
+   },
+   "sample_source": "github",
+   "source": {
+    "site": "GitHub \u00b7 awesome-behavioral-interviews",
+    "url": "https://github.com/ashishps1/awesome-behavioral-interviews",
+    "title": "Behavioral interview question bank"
+   }
+  },
+  {
+   "id": "cult-live-3-8c3f7c",
+   "title": "Balancing Urgent & Long\u2011Term Work",
+   "category": "Prioritization & Ownership",
+   "prompt": "Describe a time when you had to work simultaneously on both high-priority urgent projects as well as long-term projects. How did you go about handling both?",
+   "value": null,
+   "look_for": [
+    "Ability to quickly assess impact and urgency",
+    "Transparent communication of trade\u2011offs to stakeholders",
+    "Execution plan that protects long\u2011term goals while meeting immediate deadlines"
+   ],
+   "sampleAnswer": {
+    "situation": "",
+    "task": "",
+    "action": "",
+    "result": ""
+   },
+   "sample_source": "github",
+   "source": {
+    "site": "GitHub \u00b7 awesome-behavioral-interviews",
+    "url": "https://github.com/ashishps1/awesome-behavioral-interviews",
+    "title": "Behavioral interview question bank"
+   }
+  }
+ ],
+ "count": 3,
+ "fetched_at": 1795086106
+}

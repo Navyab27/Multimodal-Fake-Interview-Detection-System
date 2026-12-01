@@ -1,0 +1,391 @@
+{
+ "round": "aptitude",
+ "company": "OpenAI",
+ "role": "Machine Learning Engineer",
+ "profile": "ML / AI",
+ "search_engine": "none",
+ "search_queries": [
+  "OpenAI Machine Learning Engineer aptitude test questions with answers",
+  "OpenAI placement paper aptitude questions indiabix"
+ ],
+ "questions": [
+  {
+   "id": "ib-1050",
+   "category": "Python \u00b7 Decorators",
+   "question": "How can you create a decorator that takes arguments?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Using the @staticmethod decorator"
+    },
+    {
+     "key": "B",
+     "text": "Using the @functools.wraps decorator"
+    },
+    {
+     "key": "C",
+     "text": "By defining a higher-order function that returns the actual decorator"
+    },
+    {
+     "key": "D",
+     "text": "By using the @classmethod decorator"
+    }
+   ],
+   "correctKey": "C",
+   "explanation": "To create a decorator that takes arguments, you can define a higher-order function that returns the actual decorator based on the provided arguments.",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/python-programming/decorators/discussion-1050",
+    "title": "IndiaBix \u2014 Python \u00b7 Decorators"
+   }
+  },
+  {
+   "id": "ib-818",
+   "category": "DBMS \u00b7 Advanced SQL",
+   "question": "The following SQL is which type of join: SELECT CUSTOMER_T. CUSTOMER_ID, ORDER_T. CUSTOMER_ID, NAME, ORDER_ID FROM CUSTOMER_T,ORDER_T ;",
+   "options": [
+    {
+     "key": "A",
+     "text": "Equi-join"
+    },
+    {
+     "key": "B",
+     "text": "Natural join"
+    },
+    {
+     "key": "C",
+     "text": "Outer join"
+    },
+    {
+     "key": "D",
+     "text": "Cartesian join"
+    }
+   ],
+   "correctKey": "D",
+   "explanation": "No answer description is available. Let's discuss.",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/database/advanced-sql/discussion-818",
+    "title": "IndiaBix \u2014 DBMS \u00b7 Advanced SQL"
+   }
+  },
+  {
+   "id": "ib-2681",
+   "category": "ML / AI \u00b7 Artificial Intelligence",
+   "question": "Which approach to speech recognition avoids the problem caused by the variation in speech patterns among different speakers?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Continuous speech recognition"
+    },
+    {
+     "key": "B",
+     "text": "Isolated word recognition"
+    },
+    {
+     "key": "C",
+     "text": "Connected word recognition"
+    },
+    {
+     "key": "D",
+     "text": "Speaker-dependent recognition"
+    },
+    {
+     "key": "E",
+     "text": "None of the above"
+    }
+   ],
+   "correctKey": "D",
+   "explanation": "No answer description is available. Let's discuss.",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/computer-science/artificial-intelligence/discussion-2681",
+    "title": "IndiaBix \u2014 ML / AI \u00b7 Artificial Intelligence"
+   }
+  },
+  {
+   "id": "ib-693",
+   "category": "Quantitative Aptitude \u00b7 Probability",
+   "question": "In a lottery, there are 10 prizes and 25 blanks. A lottery is drawn at random. What is the probability of getting a prize?",
+   "options": [
+    {
+     "key": "A",
+     "text": "1/10"
+    },
+    {
+     "key": "B",
+     "text": "2/5"
+    },
+    {
+     "key": "C",
+     "text": "2/7"
+    },
+    {
+     "key": "D",
+     "text": "5/7"
+    }
+   ],
+   "correctKey": "C",
+   "explanation": "P (getting a prize) = 10 = 10 = 2 . (10 + 25) 35 7",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/aptitude/probability/discussion-693",
+    "title": "IndiaBix \u2014 Quantitative Aptitude \u00b7 Probability"
+   }
+  },
+  {
+   "id": "ib-688",
+   "category": "Quantitative Aptitude \u00b7 Permutation & Combination",
+   "question": "Out of 7 consonants and 4 vowels, how many words of 3 consonants and 2 vowels can be formed?",
+   "options": [
+    {
+     "key": "A",
+     "text": "210"
+    },
+    {
+     "key": "B",
+     "text": "1050"
+    },
+    {
+     "key": "C",
+     "text": "25200"
+    },
+    {
+     "key": "D",
+     "text": "21400"
+    },
+    {
+     "key": "E",
+     "text": "None of these"
+    }
+   ],
+   "correctKey": "C",
+   "explanation": "Number of ways of selecting (3 consonants out of 7) and (2 vowels out of 4) = ( 7 C 3 x 4 C 2 ) = 7 x 6 x 5 x 4 x 3 3 x 2 x 1 2 x 1 = 210. Number of groups, each having 3 consonants and 2 vowels = 210. Each group contains 5 letters. Number of ways of arranging 5 letters among themselves = 5! = 5 x 4 x 3 x 2 x 1 = 120. Required number of ways = (210 x 120) = 25200. Video Explanation: https://youtu.be/dm-8T8Si5lg",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/aptitude/permutation-and-combination/discussion-688",
+    "title": "IndiaBix \u2014 Quantitative Aptitude \u00b7 Permutation & Combination"
+   }
+  },
+  {
+   "id": "ib-162",
+   "category": "Data Interpretation \u00b7 Table Charts",
+   "question": "What is the average candidates who appeared from State Q during the given years?",
+   "options": [
+    {
+     "key": "A",
+     "text": "8700"
+    },
+    {
+     "key": "B",
+     "text": "8760"
+    },
+    {
+     "key": "C",
+     "text": "8990"
+    },
+    {
+     "key": "D",
+     "text": "8920"
+    }
+   ],
+   "correctKey": "C",
+   "explanation": "Required average = 8100 + 9500 + 8700 + 9700 + 8950 5 = 44950 5 = 8990.",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/data-interpretation/table-charts/discussion-162",
+    "title": "IndiaBix \u2014 Data Interpretation \u00b7 Table Charts"
+   }
+  },
+  {
+   "id": "ib-72",
+   "category": "Logical Reasoning \u00b7 Number Series",
+   "question": "Look at this series: F2, __, D8, C16, B32, ... What number should fill the blank?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A16"
+    },
+    {
+     "key": "B",
+     "text": "G4"
+    },
+    {
+     "key": "C",
+     "text": "E4"
+    },
+    {
+     "key": "D",
+     "text": "E3"
+    }
+   ],
+   "correctKey": "C",
+   "explanation": "The letters decrease by 1; the numbers are multiplied by 2.",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/logical-reasoning/number-series/discussion-72",
+    "title": "IndiaBix \u2014 Logical Reasoning \u00b7 Number Series"
+   }
+  },
+  {
+   "id": "ib-415",
+   "category": "Quantitative Aptitude \u00b7 Time & Work",
+   "question": "8 men and 14 women are working together in a field. After working for 3 days, 5 men and 8 women leave the work. How many more days will be required to complete the work? I. 19 men and 12 women together can complete the work in 18 days. II. 16 men can complete two-third of the work in 16 days. III. In 1 day, the work done by three men in equal to the work done by four women.",
+   "options": [
+    {
+     "key": "A",
+     "text": "I only"
+    },
+    {
+     "key": "B",
+     "text": "II only"
+    },
+    {
+     "key": "C",
+     "text": "III only"
+    },
+    {
+     "key": "D",
+     "text": "I or II or III"
+    },
+    {
+     "key": "E",
+     "text": "II or III only"
+    }
+   ],
+   "correctKey": "D",
+   "explanation": "Clearly, I only gives the answer. Similarly, II only gives the answer. And, III only gives the answer. Correct answer is (D).",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/aptitude/time-and-work/discussion-415",
+    "title": "IndiaBix \u2014 Quantitative Aptitude \u00b7 Time & Work"
+   }
+  },
+  {
+   "id": "ib-1049",
+   "category": "Python \u00b7 Decorators",
+   "question": "Which decorator is used to ensure that a function is only executed after a certain condition is met?",
+   "options": [
+    {
+     "key": "A",
+     "text": "@functools.lru_cache"
+    },
+    {
+     "key": "B",
+     "text": "@functools.wraps"
+    },
+    {
+     "key": "C",
+     "text": "@functools.singledispatch"
+    },
+    {
+     "key": "D",
+     "text": "@functools.singledispatchmethod"
+    }
+   ],
+   "correctKey": "D",
+   "explanation": "There is no built-in @functools.singledispatchmethod decorator in Python, but a custom decorator can be created to execute a function based on a specified condition.",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/python-programming/decorators/discussion-1049",
+    "title": "IndiaBix \u2014 Python \u00b7 Decorators"
+   }
+  },
+  {
+   "id": "ib-822",
+   "category": "DBMS \u00b7 Advanced SQL",
+   "question": "Which of the following is a correlated subquery?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Uses the result of an inner query to determine the processing of an outer query."
+    },
+    {
+     "key": "B",
+     "text": "Uses the result of an outer query to determine the processing of an inner query."
+    },
+    {
+     "key": "C",
+     "text": "Uses the result of an inner query to determine the processing of an inner query."
+    },
+    {
+     "key": "D",
+     "text": "Uses the result of an outer query to determine the processing of an outer query."
+    }
+   ],
+   "correctKey": "B",
+   "explanation": "Correlated subquery references a column in the outer query and executes the subquery once for every row in the outer query while Uncorrelated subquery executes the subquery first and passes the value to the outer query.",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/database/advanced-sql/discussion-822",
+    "title": "IndiaBix \u2014 DBMS \u00b7 Advanced SQL"
+   }
+  },
+  {
+   "id": "ib-2569",
+   "category": "ML / AI \u00b7 Artificial Intelligence",
+   "question": "A.M. turing developed a technique for determining whether a computer could or could not demonstrate the artificial Intelligence,, Presently, this technique is called",
+   "options": [
+    {
+     "key": "A",
+     "text": "Turing Test"
+    },
+    {
+     "key": "B",
+     "text": "Algorithm"
+    },
+    {
+     "key": "C",
+     "text": "Boolean Algebra"
+    },
+    {
+     "key": "D",
+     "text": "Logarithm"
+    },
+    {
+     "key": "E",
+     "text": "None of the above"
+    }
+   ],
+   "correctKey": "A",
+   "explanation": "No answer description is available. Let's discuss.",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/computer-science/artificial-intelligence/discussion-2569",
+    "title": "IndiaBix \u2014 ML / AI \u00b7 Artificial Intelligence"
+   }
+  },
+  {
+   "id": "ib-702",
+   "category": "Quantitative Aptitude \u00b7 Probability",
+   "question": "In a class, there are 15 boys and 10 girls. Three students are selected at random. The probability that 1 girl and 2 boys are selected, is:",
+   "options": [
+    {
+     "key": "A",
+     "text": "21/46"
+    },
+    {
+     "key": "B",
+     "text": "25/117"
+    },
+    {
+     "key": "C",
+     "text": "1/50"
+    },
+    {
+     "key": "D",
+     "text": "3/25"
+    }
+   ],
+   "correctKey": "A",
+   "explanation": "Let S be the sample space and E be the event of selecting 1 girl and 2 boys. (25 x 24 x 23)/(3 x 2 x 1) (15 x 14)/(2 x 1) P(E) = n (E) = 1050 = 21 . n (S) 2300 46",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/aptitude/probability/discussion-702",
+    "title": "IndiaBix \u2014 Quantitative Aptitude \u00b7 Probability"
+   }
+  }
+ ],
+ "count": 12,
+ "fetched_at": 1795084965
+}

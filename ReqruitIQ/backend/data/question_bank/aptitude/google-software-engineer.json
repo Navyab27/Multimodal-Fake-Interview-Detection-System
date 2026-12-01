@@ -1,0 +1,387 @@
+{
+ "round": "aptitude",
+ "company": "Google",
+ "role": "Software Engineer",
+ "profile": "Software Engineering",
+ "search_engine": "none",
+ "search_queries": [
+  "Google Software Engineer aptitude test questions with answers",
+  "Google placement paper aptitude questions indiabix"
+ ],
+ "questions": [
+  {
+   "id": "ib-134",
+   "category": "DBMS \u00b7 Normalization",
+   "question": "For a number of reasons, normalizations is not often an advantage for a(n) ________ database.",
+   "options": [
+    {
+     "key": "A",
+     "text": "read-only"
+    },
+    {
+     "key": "B",
+     "text": "updateable"
+    },
+    {
+     "key": "C",
+     "text": "either a read-only or an updateable"
+    },
+    {
+     "key": "D",
+     "text": "None of the above is correct."
+    }
+   ],
+   "correctKey": "A",
+   "explanation": "No answer description is available. Let's discuss.",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/database/database-design-using-normalization/discussion-134",
+    "title": "IndiaBix \u2014 DBMS \u00b7 Normalization"
+   }
+  },
+  {
+   "id": "ib-71",
+   "category": "Networking \u00b7 TCP/IP",
+   "question": "What is the address range of a Class B network address in binary?",
+   "options": [
+    {
+     "key": "A",
+     "text": "01xxxxxx"
+    },
+    {
+     "key": "B",
+     "text": "0xxxxxxx"
+    },
+    {
+     "key": "C",
+     "text": "10xxxxxx"
+    },
+    {
+     "key": "D",
+     "text": "110xxxxx"
+    }
+   ],
+   "correctKey": "C",
+   "explanation": "The range of a Class B network address is 128-191 . This makes our binary range 10xxxxxx .",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/networking/tcp-ip/discussion-71",
+    "title": "IndiaBix \u2014 Networking \u00b7 TCP/IP"
+   }
+  },
+  {
+   "id": "ib-193",
+   "category": "OOP \u00b7 Objects & Classes",
+   "question": "Which of the following statement is correct about the program given below? #include<iostream.h> class IndiaBix { static int x; public: static void SetData(int xx) { x = xx; } static void Display() { cout<< x ; } }; int IndiaBix::x = 0; int main() { IndiaBix::SetData(44); IndiaBix::Display(); return 0; }",
+   "options": [
+    {
+     "key": "A",
+     "text": "The program will print the output 0."
+    },
+    {
+     "key": "B",
+     "text": "The program will print the output 44."
+    },
+    {
+     "key": "C",
+     "text": "The program will print the output Garbage."
+    },
+    {
+     "key": "D",
+     "text": "The program will report compile time error."
+    }
+   ],
+   "correctKey": "B",
+   "explanation": "No answer description is available. Let's discuss.",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/cpp-programming/objects-and-classes/discussion-193",
+    "title": "IndiaBix \u2014 OOP \u00b7 Objects & Classes"
+   }
+  },
+  {
+   "id": "ib-579",
+   "category": "CS Fundamentals \u00b7 Operating Systems",
+   "question": "In analyzing the compilation of PL/I program, the term \"Machine independent optimization\" is associated with",
+   "options": [
+    {
+     "key": "A",
+     "text": "recognition of basic syntactic constructs through reductions."
+    },
+    {
+     "key": "B",
+     "text": "recognition of basic elements and creation of uniform symbols."
+    },
+    {
+     "key": "C",
+     "text": "creation of more optional matrix."
+    },
+    {
+     "key": "D",
+     "text": "use of macro processor to produce more optimal assembly code"
+    },
+    {
+     "key": "E",
+     "text": "None of the above"
+    }
+   ],
+   "correctKey": "C",
+   "explanation": "No answer description is available. Let's discuss.",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/computer-science/operating-systems-concepts/discussion-579",
+    "title": "IndiaBix \u2014 CS Fundamentals \u00b7 Operating Systems"
+   }
+  },
+  {
+   "id": "ib-681",
+   "category": "Quantitative Aptitude \u00b7 Permutation & Combination",
+   "question": "In how many ways can a group of 5 men and 2 women be made out of a total of 7 men and 3 women?",
+   "options": [
+    {
+     "key": "A",
+     "text": "63"
+    },
+    {
+     "key": "B",
+     "text": "90"
+    },
+    {
+     "key": "C",
+     "text": "126"
+    },
+    {
+     "key": "D",
+     "text": "45"
+    },
+    {
+     "key": "E",
+     "text": "135"
+    }
+   ],
+   "correctKey": "A",
+   "explanation": "7 x 6/2 x 1",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/aptitude/permutation-and-combination/discussion-681",
+    "title": "IndiaBix \u2014 Quantitative Aptitude \u00b7 Permutation & Combination"
+   }
+  },
+  {
+   "id": "ib-405",
+   "category": "Quantitative Aptitude \u00b7 Time & Work",
+   "question": "A alone can do a piece of work in 6 days and B alone in 8 days. A and B undertook to do it for Rs. 3200. With the help of C, they completed the work in 3 days. How much is to be paid to C?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Rs. 375"
+    },
+    {
+     "key": "B",
+     "text": "Rs. 400"
+    },
+    {
+     "key": "C",
+     "text": "Rs. 600"
+    },
+    {
+     "key": "D",
+     "text": "Rs. 800"
+    }
+   ],
+   "correctKey": "B",
+   "explanation": "C's 1 day's work = 1 - 1 + 1 = 1 - 7 = 1 . 3 6 8 3 24 24 A's wages : B's wages : C's wages = 1 : 1 : 1 = 4 : 3 : 1. 6 8 24 1/24",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/aptitude/time-and-work/discussion-405",
+    "title": "IndiaBix \u2014 Quantitative Aptitude \u00b7 Time & Work"
+   }
+  },
+  {
+   "id": "ib-462",
+   "category": "Quantitative Aptitude \u00b7 Problems on Trains",
+   "question": "Two trains are moving in opposite directions @ 60 km/hr and 90 km/hr. Their lengths are 1.10 km and 0.9 km respectively. The time taken by the slower train to cross the faster train in seconds is:",
+   "options": [
+    {
+     "key": "A",
+     "text": "36"
+    },
+    {
+     "key": "B",
+     "text": "45"
+    },
+    {
+     "key": "C",
+     "text": "48"
+    },
+    {
+     "key": "D",
+     "text": "49"
+    }
+   ],
+   "correctKey": "C",
+   "explanation": "Relative speed = (60+ 90) km/hr 5/18 125/3 Distance covered = (1.10 + 0.9) km = 2 km = 2000 m. 3/125",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/aptitude/problems-on-trains/discussion-462",
+    "title": "IndiaBix \u2014 Quantitative Aptitude \u00b7 Problems on Trains"
+   }
+  },
+  {
+   "id": "ib-20",
+   "category": "Logical Reasoning \u00b7 Number Series",
+   "question": "Look at this series: 2, 1, (1/2), (1/4), ... What number should come next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "(1/3)"
+    },
+    {
+     "key": "B",
+     "text": "(1/8)"
+    },
+    {
+     "key": "C",
+     "text": "(2/8)"
+    },
+    {
+     "key": "D",
+     "text": "(1/16)"
+    }
+   ],
+   "correctKey": "B",
+   "explanation": "This is a simple division series; each number is one-half of the previous number. In other terms to say, the number is divided by 2 successively to get the next result. 4/2 = 2 2/2 = 1 1/2 = 1/2 (1/2)/2 = 1/4 (1/4)/2 = 1/8 and so on.",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/logical-reasoning/number-series/discussion-20",
+    "title": "IndiaBix \u2014 Logical Reasoning \u00b7 Number Series"
+   }
+  },
+  {
+   "id": "ib-703",
+   "category": "Quantitative Aptitude \u00b7 Probability",
+   "question": "Two dice are tossed. The probability that the total score is a prime number is:",
+   "options": [
+    {
+     "key": "A",
+     "text": "1/6"
+    },
+    {
+     "key": "B",
+     "text": "5/12"
+    },
+    {
+     "key": "C",
+     "text": "1/2"
+    },
+    {
+     "key": "D",
+     "text": "7/9"
+    }
+   ],
+   "correctKey": "B",
+   "explanation": "Clearly, n (S) = (6 x 6) = 36. Let E = Event that the sum is a prime number. Then E = { (1, 1), (1, 2), (1, 4), (1, 6), (2, 1), (2, 3), (2, 5), (3, 2), (3, 4), (4, 1), (4, 3), (5, 2), (5, 6), (6, 1), (6, 5) } n (E) = 15. P(E) = n (E) = 15 = 5 . n (S) 36 12",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/aptitude/probability/discussion-703",
+    "title": "IndiaBix \u2014 Quantitative Aptitude \u00b7 Probability"
+   }
+  },
+  {
+   "id": "ib-141",
+   "category": "DBMS \u00b7 Normalization",
+   "question": "Each answer below shows example data from a table. Which answer is an example of the general-purpose remarks column problem?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Three columns have the values 534-2435, 534-7867, and 546-2356 in the same row."
+    },
+    {
+     "key": "B",
+     "text": "Three rows have the values Brown Small Chair, Small Chair Brown, and Small Brown Chair in the same column."
+    },
+    {
+     "key": "C",
+     "text": "Three rows have the values Brown, NULL, and Blue in the same column."
+    },
+    {
+     "key": "D",
+     "text": "One row has the value \"He is interested in a Silver Porsche from the years 1978-1988\" in a column."
+    }
+   ],
+   "correctKey": "D",
+   "explanation": "No answer description is available. Let's discuss.",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/database/database-design-using-normalization/discussion-141",
+    "title": "IndiaBix \u2014 DBMS \u00b7 Normalization"
+   }
+  },
+  {
+   "id": "ib-72",
+   "category": "Networking \u00b7 TCP/IP",
+   "question": "Which of the following protocols uses both TCP and UDP?",
+   "options": [
+    {
+     "key": "A",
+     "text": "FTP"
+    },
+    {
+     "key": "B",
+     "text": "SMTP"
+    },
+    {
+     "key": "C",
+     "text": "Telnet"
+    },
+    {
+     "key": "D",
+     "text": "DNS"
+    }
+   ],
+   "correctKey": "D",
+   "explanation": "DNS uses TCP for zone exchanges between servers and UDP when a client is trying to resolve a hostname to an IP address.",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/networking/tcp-ip/discussion-72",
+    "title": "IndiaBix \u2014 Networking \u00b7 TCP/IP"
+   }
+  },
+  {
+   "id": "ib-740",
+   "category": "CS Fundamentals \u00b7 Operating Systems",
+   "question": "A self-relocating program is one which",
+   "options": [
+    {
+     "key": "A",
+     "text": "cannot be made to execute in any area of storage other than the one designated for it at the time of its coding or translation."
+    },
+    {
+     "key": "B",
+     "text": "consists of a program and relevant information for its relocation."
+    },
+    {
+     "key": "C",
+     "text": "can itself performs the relocation of its address-sensitive portions."
+    },
+    {
+     "key": "D",
+     "text": "All of the above"
+    },
+    {
+     "key": "E",
+     "text": "None of the above"
+    }
+   ],
+   "correctKey": "C",
+   "explanation": "No answer description is available. Let's discuss.",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/computer-science/operating-systems-concepts/discussion-740",
+    "title": "IndiaBix \u2014 CS Fundamentals \u00b7 Operating Systems"
+   }
+  }
+ ],
+ "count": 12,
+ "fetched_at": 1795099818
+}

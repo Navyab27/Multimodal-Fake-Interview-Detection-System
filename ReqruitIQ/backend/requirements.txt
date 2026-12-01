@@ -1,0 +1,53 @@
+# ── Core web framework ────────────────────────────────────────────────────────
+fastapi>=0.111.0
+uvicorn[standard]>=0.29.0
+pydantic>=2.7.0
+python-dotenv>=1.0.1
+
+# ── HTTP client — used for Groq API AND Gmail REST API calls ─────────────────
+# (No google-api-python-client needed — Firebase Auth token is used directly)
+httpx>=0.27.0
+# Makes Python trust the OS certificate store (needed on machines where a
+# corporate/antivirus TLS-inspecting proxy re-signs certs outside certifi's bundle)
+pip-system-certs>=4.0
+google-auth-oauthlib>=1.2.0
+google-auth>=2.29.0
+
+# ── Firebase Admin SDK (Firestore persistence) ────────────────────────────────
+# Falls back to in-memory store if firebase_credentials.json is not present
+firebase-admin>=6.5.0
+
+# ── Module 4: Resume upload & PDF parsing ────────────────────────────────────
+# python-multipart is required by FastAPI to handle multipart/form-data uploads
+python-multipart>=0.0.9
+# PyMuPDF: primary PDF text extractor (fast, no external dependencies)
+pymupdf>=1.24.0
+# pdfplumber: fallback PDF text extractor (graceful degradation if PyMuPDF absent)
+pdfplumber>=0.11.0
+
+# ── Module 2: Voice Mock Interview System ─────────────────────────────────────
+# HTML scraping for interview question harvesting
+beautifulsoup4>=4.12.3
+
+# ── Module 4-B: Resume-Based Auto Apply Engine ────────────────────────────────
+# DOCX resume file parsing (replaces mammoth from the original Node backend_4)
+python-docx>=1.1.0
+google-api-python-client==2.196.0
+groq==1.2.0
+playwright>=1.42.0
+
+# ── Alex live voice + voice biometrics (free, open-source, runs locally) ──────
+# Models: run `python setup_voice_models.py` once (≈760 MB into voice_models/)
+torch>=2.4
+torchaudio>=2.4
+speechbrain>=1.0.3        # ECAPA-TDNN speaker verification (anti-impersonation)
+faster-whisper>=1.1       # speech-to-text
+kokoro-onnx>=0.4          # Kokoro-82M text-to-speech
+silero-vad>=5.1           # voice activity detection / barge-in
+soundfile>=0.12
+
+# ── Face verification (anti-impersonation) — YuNet + SFace via OpenCV DNN ─────
+opencv-python-headless>=4.9
+
+# ── Supabase schema setup (scripts/setup_supabase.py) ─────────────────────────
+psycopg[binary]>=3.2

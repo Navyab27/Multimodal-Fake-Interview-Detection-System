@@ -1,0 +1,133 @@
+{
+ "round": "cultural",
+ "company": "Google",
+ "role": "Software Engineer",
+ "values": [
+  {
+   "name": "Focus on the user and all else will follow",
+   "description": "Prioritize user experience above all else"
+  },
+  {
+   "name": "It\u2019s best to do one thing really, really well",
+   "description": "Concentrate on mastering core products and continuously improve them"
+  },
+  {
+   "name": "Fast is better than slow",
+   "description": "Strive for speed and efficiency in everything built"
+  },
+  {
+   "name": "Democracy on the web works",
+   "description": "Value open collaboration, collective input, and open\u2011source contributions"
+  },
+  {
+   "name": "You don\u2019t need to be at your desk to need an answer",
+   "description": "Design for mobile accessibility and think beyond the desktop"
+  },
+  {
+   "name": "You can make money without doing evil",
+   "description": "Uphold ethical advertising practices and protect user trust"
+  },
+  {
+   "name": "There\u2019s always more information out there",
+   "description": "Continuously seek new data sources and expand knowledge coverage"
+  },
+  {
+   "name": "The need for information crosses all borders",
+   "description": "Aim for global reach, multilingual support, and inclusive access"
+  },
+  {
+   "name": "You can be serious without a suit",
+   "description": "Maintain a casual, fun, creative work environment while being ambitious"
+  },
+  {
+   "name": "Great just isn\u2019t good enough",
+   "description": "Continuously push beyond current achievements and innovate"
+  }
+ ],
+ "values_url": "https://about.google/philosophy/",
+ "search_engine": "none",
+ "questions": [
+  {
+   "id": "cult-live-1-1f7004",
+   "title": "Design inclusive product",
+   "category": "You can design/test a product to make sure its diverse/inclusive to all users",
+   "prompt": "How would you design/test a product to make sure its diverse/inclusive to all users?",
+   "value": null,
+   "look_for": [
+    "Shows deep empathy for diverse user needs and prioritizes accessibility",
+    "Uses data or user research to validate inclusive design decisions",
+    "Implements systematic testing (e.g., accessibility audits, multilingual checks) and iterates quickly"
+   ],
+   "sampleAnswer": {
+    "situation": "In my previous role at a software development company, we were creating a new health and fitness app. Early in the design phase, it became apparent that our initial user interface and content did not adequately address the diverse needs and experiences of all potential users, including those with disabilities and from various cultural backgrounds.",
+    "task": "My task was to lead the effort in redesigning and testing the app to ensure it was inclusive and accessible to a broad user base, including people with different abilities and from diverse cultural backgrounds.",
+    "action": "To address this, I initiated a comprehensive review of our design and development process. I advocated for and implemented the following actions: User Research: Conducted extensive user research to understand the needs and preferences of a diverse user group. This included surveys, interviews, and focus groups with participants of varied ages, abilities, and cultural backgrounds.",
+    "result": "The revised app received positive feedback for its inclusivity and user-friendly design. Users particularly appreciated features such as adjustable text sizes, high-contrast color schemes, and culturally diverse content. This approach not only broadened our market reach but also positively impacted our brand image. The project taught me the importance of empathy in design, the value of diverse perspectives in developing products, and the need for ongoing user engagement to create truly inclusive software solutions."
+   },
+   "sample_source": "github",
+   "source": {
+    "site": "GitHub \u00b7 awesome-behavioral-interviews",
+    "url": "https://github.com/ashishps1/awesome-behavioral-interviews",
+    "title": "Behavioral interview question bank"
+   }
+  },
+  {
+   "id": "cult-live-2-1cb172",
+   "title": "Deliver under tight deadline",
+   "category": "Fast is better than slow",
+   "prompt": "Describe a time when you delivered a project under a tight deadline.",
+   "value": {
+    "name": "Fast is better than slow",
+    "description": "Strive for speed and efficiency in everything built",
+    "source_url": "https://about.google/philosophy/"
+   },
+   "look_for": [
+    "Demonstrates rapid prioritization and scope\u2011cutting to ship quickly",
+    "Balances speed with quality, avoiding shortcuts that hurt users",
+    "Shows ownership of end\u2011to\u2011end delivery and post\u2011release monitoring"
+   ],
+   "sampleAnswer": {
+    "situation": "In my previous role as a software developer at a fintech company, we were tasked with developing a new feature for our mobile banking app. This feature was crucial for an upcoming regulatory compliance deadline, and we had a very tight timeframe to get it live.",
+    "task": "My responsibility was to lead the development of this feature, ensuring it met all regulatory requirements and was delivered on time. The deadline was critical, and there was no room for extension due to the regulatory nature of the project.",
+    "action": "To manage this challenge, I first conducted a thorough planning session with my team to outline the scope and break down the project into smaller, manageable tasks. I then prioritized these tasks based on their importance and dependencies. Recognizing the tight deadline, I implemented agile development practices, with daily stand-up meetings to track progress and identify any blockers early. I also coordinated closely with the compliance and testing teams to ensure that the feature met all necessary regulations and quality standards. To maximize productivity, I encouraged the team to focus on core functionality first and tackle nice-to-have features only if time permitted.",
+    "result": "Through diligent work and effective team coordination, we completed the development ahead of schedule, which gave us extra time for thorough testing and quality assurance. The feature was successfully launched within the deadline and met all the regulatory requirements. The successful delivery under a tight deadline was well-received by the management and appreciated by the compliance team. This experience reinforced the importance of strategic planning, agile methodologies, and clear communication in successfully managing and delivering projects under tight deadlines."
+   },
+   "sample_source": "github",
+   "source": {
+    "site": "GitHub \u00b7 awesome-behavioral-interviews",
+    "url": "https://github.com/ashishps1/awesome-behavioral-interviews",
+    "title": "Behavioral interview question bank"
+   }
+  },
+  {
+   "id": "cult-live-3-9c0cfb",
+   "title": "Cross\u2011department collaboration",
+   "category": "Democracy on the web works",
+   "prompt": "Give an example of a time you had to collaborate effectively with a team from a different department.",
+   "value": {
+    "name": "Democracy on the web works",
+    "description": "Value open collaboration, collective input, and open\u2011source contributions",
+    "source_url": "https://about.google/philosophy/"
+   },
+   "look_for": [
+    "Seeks input from all stakeholders and builds consensus",
+    "Communicates transparently, sharing context and rationale openly",
+    "Facilitates shared ownership, ensuring solutions reflect collective expertise"
+   ],
+   "sampleAnswer": {
+    "situation": "In my last role as a software developer at a digital marketing firm, our development team was tasked with creating a new analytics tool. This tool was intended to provide in-depth customer engagement metrics. To ensure its effectiveness, we needed to collaborate closely with the marketing department, who were the end-users of this tool.",
+    "task": "My responsibility was not only to contribute to the development of the tool but also to ensure that it met the specific needs and expectations of the marketing team.",
+    "action": "To facilitate this collaboration, I initiated a series of joint meetings between the development and marketing teams. During these meetings, we discussed the marketing team's requirements and expectations in detail. I made sure to ask clarifying questions to fully understand their needs and to explain technical constraints and possibilities in a way that was accessible to non-technical team members. We decided to adopt an agile development approach, allowing for iterative feedback and adjustments. I also set up a shared communication channel for continuous dialogue and updates. My focus was on maintaining clear and open communication throughout the development process, ensuring that both teams were aligned on the goals and progress of the project.",
+    "result": "This collaborative approach proved highly effective. The marketing team's insights were invaluable in shaping the tool\u2019s functionality, and our iterative process allowed us to fine-tune features and interfaces in response to their feedback. The final product was well-received by the marketing team, significantly enhancing their workflow and data analysis capabilities. This experience underscored the importance of cross-departmental collaboration in developing software that truly meets user needs. It also honed my skills in translating technical concepts to non-technical audiences and reinforced the value of clear, continuous communication in collaborative projects."
+   },
+   "sample_source": "github",
+   "source": {
+    "site": "GitHub \u00b7 awesome-behavioral-interviews",
+    "url": "https://github.com/ashishps1/awesome-behavioral-interviews",
+    "title": "Behavioral interview question bank"
+   }
+  }
+ ],
+ "count": 3,
+ "fetched_at": 1795099858
+}

@@ -1,0 +1,391 @@
+{
+ "round": "aptitude",
+ "company": "Netflix",
+ "role": "Data Engineer",
+ "profile": "Data",
+ "search_engine": "duckduckgo",
+ "search_queries": [
+  "Netflix Data Engineer aptitude test questions with answers",
+  "Netflix placement paper aptitude questions indiabix"
+ ],
+ "questions": [
+  {
+   "id": "ib-1938",
+   "category": "Python \u00b7 Tricky Questions",
+   "question": "What will be the output of the following Python code? def power(x, n=2): return x ** n result1 = power(2) result2 = power(2, 3) print(result1 + result2)",
+   "options": [
+    {
+     "key": "A",
+     "text": "10"
+    },
+    {
+     "key": "B",
+     "text": "16"
+    },
+    {
+     "key": "C",
+     "text": "12"
+    },
+    {
+     "key": "D",
+     "text": "64"
+    }
+   ],
+   "correctKey": "C",
+   "explanation": "The code defines a function called power that calculates the power of a number using the ** operator. In the code, result1 is the result of calling power(2) , which calculates 2 raised to the power of 2, resulting in 4. Similarly, result2 is the result of calling power(2, 3) , which calculates 2 raised to the power of 3, resulting in 8. The expression result1 + result2 calculates the sum of result1 and result2, resulting in 4 + 8 = 12. Finally, 12 is printed to the console as the output of the code.",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/python-programming/tricky-questions/discussion-1938",
+    "title": "IndiaBix \u2014 Python \u00b7 Tricky Questions"
+   }
+  },
+  {
+   "id": "ib-824",
+   "category": "DBMS \u00b7 Advanced SQL",
+   "question": "Which of the following is true concerning triggers?",
+   "options": [
+    {
+     "key": "A",
+     "text": "You do not create them with SQL."
+    },
+    {
+     "key": "B",
+     "text": "They execute against only some applications that access a database."
+    },
+    {
+     "key": "C",
+     "text": "They have an event, condition, and action."
+    },
+    {
+     "key": "D",
+     "text": "They cannot cascade (cause another trigger to fire)."
+    }
+   ],
+   "correctKey": "C",
+   "explanation": "No answer description is available. Let's discuss.",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/database/advanced-sql/discussion-824",
+    "title": "IndiaBix \u2014 DBMS \u00b7 Advanced SQL"
+   }
+  },
+  {
+   "id": "ib-686",
+   "category": "CS Fundamentals \u00b7 Operating Systems",
+   "question": "The Storage-to-Storage instructions",
+   "options": [
+    {
+     "key": "A",
+     "text": "have both their operands in the main store."
+    },
+    {
+     "key": "B",
+     "text": "which perform an operation on a register operand and an operand which is located in the main store, generally leaving the result in the register, expect in the case of store operation when it is also written into the specified storage location."
+    },
+    {
+     "key": "C",
+     "text": "which perform indicated operations on two fast registers of the machine and have the result in one of the registers"
+    },
+    {
+     "key": "D",
+     "text": "all of the above"
+    },
+    {
+     "key": "E",
+     "text": "None of the above"
+    }
+   ],
+   "correctKey": "A",
+   "explanation": "No answer description is available. Let's discuss.",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/computer-science/operating-systems-concepts/discussion-686",
+    "title": "IndiaBix \u2014 CS Fundamentals \u00b7 Operating Systems"
+   }
+  },
+  {
+   "id": "ib-684",
+   "category": "Quantitative Aptitude \u00b7 Permutation & Combination",
+   "question": "In a group of 6 boys and 4 girls, four children are to be selected. In how many different ways can they be selected such that at least one boy should be there?",
+   "options": [
+    {
+     "key": "A",
+     "text": "159"
+    },
+    {
+     "key": "B",
+     "text": "194"
+    },
+    {
+     "key": "C",
+     "text": "205"
+    },
+    {
+     "key": "D",
+     "text": "209"
+    },
+    {
+     "key": "E",
+     "text": "None of these"
+    }
+   ],
+   "correctKey": "D",
+   "explanation": "We may have (1 boy and 3 girls) or (2 boys and 2 girls) or (3 boys and 1 girl) or (4 boys). Required number of ways = ( 6 C 1 x 4 C 3 ) + ( 6 C 2 x 4 C 2 ) + ( 6 C 3 x 4 C 1 ) + ( 6 C 4 ) = ( 6 C 1 x 4 C 1 ) + ( 6 C 2 x 4 C 2 ) + ( 6 C 3 x 4 C 1 ) + ( 6 C 2 ) = (6 x 4) + 6 x 5 x 4 x 3 + 6 x 5 x 4 x 4 + 6 x 5 2 x 1 2 x 1 3 x 2 x 1 2 x 1 = (24 + 90 + 80 + 15) = 209.",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/aptitude/permutation-and-combination/discussion-684",
+    "title": "IndiaBix \u2014 Quantitative Aptitude \u00b7 Permutation & Combination"
+   }
+  },
+  {
+   "id": "ib-172",
+   "category": "Data Interpretation \u00b7 Table Charts",
+   "question": "What is the different between the number of students passed with 30 as cut-off marks in Chemistry and those passed with 30 as cut-off marks in aggregate?",
+   "options": [
+    {
+     "key": "A",
+     "text": "3"
+    },
+    {
+     "key": "B",
+     "text": "4"
+    },
+    {
+     "key": "C",
+     "text": "5"
+    },
+    {
+     "key": "D",
+     "text": "6"
+    }
+   ],
+   "correctKey": "D",
+   "explanation": "Required difference = (No. of students scoring 30 and above marks in Chemistry) - (Number of students scoring 30 and above marks in aggregate) = 27 - 21 = 6.",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/data-interpretation/table-charts/discussion-172",
+    "title": "IndiaBix \u2014 Data Interpretation \u00b7 Table Charts"
+   }
+  },
+  {
+   "id": "ib-320",
+   "category": "Quantitative Aptitude \u00b7 Percentage",
+   "question": "In a certain school, 20% of students are below 8 years of age. The number of students above 8 years of age is of the number of students of 8 years of age which is 48. What is the total number of students in the school?",
+   "options": [
+    {
+     "key": "A",
+     "text": "72"
+    },
+    {
+     "key": "B",
+     "text": "80"
+    },
+    {
+     "key": "C",
+     "text": "120"
+    },
+    {
+     "key": "D",
+     "text": "150"
+    },
+    {
+     "key": "E",
+     "text": "100"
+    }
+   ],
+   "correctKey": "E",
+   "explanation": "Let the number of students be x . Then, Number of students above 8 years of age = (100 - 20)% of x = 80% of x . 2/3 80/100 x = 100. Video Explanation: https://youtu.be/yPfocU6DA2M",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/aptitude/percentage/discussion-320",
+    "title": "IndiaBix \u2014 Quantitative Aptitude \u00b7 Percentage"
+   }
+  },
+  {
+   "id": "ib-694",
+   "category": "Quantitative Aptitude \u00b7 Probability",
+   "question": "One card is drawn at random from a pack of 52 cards. What is the probability that the card drawn is a face card (Jack, Queen and King only)?",
+   "options": [
+    {
+     "key": "A",
+     "text": "1/13"
+    },
+    {
+     "key": "B",
+     "text": "3/13"
+    },
+    {
+     "key": "C",
+     "text": "1/4"
+    },
+    {
+     "key": "D",
+     "text": "9/52"
+    }
+   ],
+   "correctKey": "B",
+   "explanation": "Clearly, there are 52 cards, out of which there are 12 face cards. P (getting a face card) = 12 = 3 . 52 13",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/aptitude/probability/discussion-694",
+    "title": "IndiaBix \u2014 Quantitative Aptitude \u00b7 Probability"
+   }
+  },
+  {
+   "id": "ib-331",
+   "category": "Quantitative Aptitude \u00b7 Profit & Loss",
+   "question": "If selling price is doubled, the profit triples. Find the profit percent.",
+   "options": [
+    {
+     "key": "A",
+     "text": "2/3"
+    },
+    {
+     "key": "B",
+     "text": "100"
+    },
+    {
+     "key": "C",
+     "text": "1/3"
+    },
+    {
+     "key": "D",
+     "text": "120"
+    }
+   ],
+   "correctKey": "B",
+   "explanation": "Let C.P. be Rs. x and S.P. be Rs. y . Then, 3( y - x ) = (2 y - x ) y = 2 x . Profit = Rs. ( y - x ) = Rs. (2 x - x ) = Rs. x . x/x Video Explanation: https://youtu.be/dPzF10mGsWE",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/aptitude/profit-and-loss/discussion-331",
+    "title": "IndiaBix \u2014 Quantitative Aptitude \u00b7 Profit & Loss"
+   }
+  },
+  {
+   "id": "ib-1940",
+   "category": "Python \u00b7 Tricky Questions",
+   "question": "Consider the following Python code: class CustomError(Exception): def __init__(self, message): super().__init__(message) raise CustomError(\"An example custom error.\") What will happen when this code is executed?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The code will run without any errors."
+    },
+    {
+     "key": "B",
+     "text": "The code will result in a TypeError ."
+    },
+    {
+     "key": "C",
+     "text": "The code will result in a NameError ."
+    },
+    {
+     "key": "D",
+     "text": "The code will raise a custom error of type CustomError ."
+    }
+   ],
+   "correctKey": "D",
+   "explanation": "The code raises a custom error of type CustomError with the specified message.",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/python-programming/tricky-questions/discussion-1940",
+    "title": "IndiaBix \u2014 Python \u00b7 Tricky Questions"
+   }
+  },
+  {
+   "id": "ib-818",
+   "category": "DBMS \u00b7 Advanced SQL",
+   "question": "The following SQL is which type of join: SELECT CUSTOMER_T. CUSTOMER_ID, ORDER_T. CUSTOMER_ID, NAME, ORDER_ID FROM CUSTOMER_T,ORDER_T ;",
+   "options": [
+    {
+     "key": "A",
+     "text": "Equi-join"
+    },
+    {
+     "key": "B",
+     "text": "Natural join"
+    },
+    {
+     "key": "C",
+     "text": "Outer join"
+    },
+    {
+     "key": "D",
+     "text": "Cartesian join"
+    }
+   ],
+   "correctKey": "D",
+   "explanation": "No answer description is available. Let's discuss.",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/database/advanced-sql/discussion-818",
+    "title": "IndiaBix \u2014 DBMS \u00b7 Advanced SQL"
+   }
+  },
+  {
+   "id": "ib-674",
+   "category": "CS Fundamentals \u00b7 Operating Systems",
+   "question": "The strategy of allowing processes that are logically runnable to be temporarily suspended is called",
+   "options": [
+    {
+     "key": "A",
+     "text": "preemptive scheduling"
+    },
+    {
+     "key": "B",
+     "text": "non preemptive scheduling"
+    },
+    {
+     "key": "C",
+     "text": "shortest job first"
+    },
+    {
+     "key": "D",
+     "text": "first come first served"
+    },
+    {
+     "key": "E",
+     "text": "None of the above"
+    }
+   ],
+   "correctKey": "A",
+   "explanation": "No answer description is available. Let's discuss.",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/computer-science/operating-systems-concepts/discussion-674",
+    "title": "IndiaBix \u2014 CS Fundamentals \u00b7 Operating Systems"
+   }
+  },
+  {
+   "id": "ib-686",
+   "category": "Quantitative Aptitude \u00b7 Permutation & Combination",
+   "question": "How many 3-digit numbers can be formed from the digits 2, 3, 5, 6, 7 and 9, which are divisible by 5 and none of the digits is repeated?",
+   "options": [
+    {
+     "key": "A",
+     "text": "5"
+    },
+    {
+     "key": "B",
+     "text": "10"
+    },
+    {
+     "key": "C",
+     "text": "15"
+    },
+    {
+     "key": "D",
+     "text": "20"
+    }
+   ],
+   "correctKey": "D",
+   "explanation": "Since each desired number is divisible by 5, so we must have 5 at the unit place. So, there is 1 way of doing it. The tens place can now be filled by any of the remaining 5 digits (2, 3, 6, 7, 9). So, there are 5 ways of filling the tens place. The hundreds place can now be filled by any of the remaining 4 digits. So, there are 4 ways of filling it. Required number of numbers = (1 x 5 x 4) = 20.",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/aptitude/permutation-and-combination/discussion-686",
+    "title": "IndiaBix \u2014 Quantitative Aptitude \u00b7 Permutation & Combination"
+   }
+  }
+ ],
+ "count": 12,
+ "fetched_at": 1795156435
+}

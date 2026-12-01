@@ -1,0 +1,222 @@
+{
+ "id": "lc-contains-duplicate-iii",
+ "kind": "function",
+ "title": "Contains Duplicate III",
+ "tag": "LeetCode 220 \u00b7 Hard",
+ "difficulty": "Hard",
+ "topics": [
+  "Array",
+  "Sliding Window",
+  "Sorting",
+  "Bucket Sort",
+  "Ordered Set"
+ ],
+ "statement": "You are given an integer array \nnums\n and two integers \nindexDiff\n and \nvalueDiff\n.\n\nFind a pair of indices \n(i, j)\n such that:\n\n\u2022 \ni != j\n,\n\n\u2022 \nabs(i - j) <= indexDiff\n.\n\n\u2022 \nabs(nums[i] - nums[j]) <= valueDiff\n, and\n\nReturn \ntrue\n if such pair exists or \nfalse\n otherwise\n.\n\nExample 1:\n\nInput:\n nums = [1,2,3,1], indexDiff = 3, valueDiff = 0\n\nOutput:\n true\n\nExplanation:\n We can choose (i, j) = (0, 3).\nWe satisfy the three conditions:\ni != j --> 0 != 3\nabs(i - j) <= indexDiff --> abs(0 - 3) <= 3\nabs(nums[i] - nums[j]) <= valueDiff --> abs(1 - 1) <= 0\n\nExample 2:\n\nInput:\n nums = [1,5,9,1,5,9], indexDiff = 2, valueDiff = 3\n\nOutput:\n false\n\nExplanation:\n After trying all the possible pairs (i, j), we cannot satisfy the three conditions, so we return false.\n\nConstraints:\n\n\u2022 \n2 <= nums.length <= 10\n^5\n\n\u2022 \n-10\n^9\n <= nums[i] <= 10\n^9\n\n\u2022 \n1 <= indexDiff <= nums.length\n\n\u2022 \n0 <= valueDiff <= 10\n^9",
+ "func_name": "containsNearbyAlmostDuplicate",
+ "params": [
+  {
+   "name": "nums",
+   "type": "integer[]"
+  },
+  {
+   "name": "indexDiff",
+   "type": "integer"
+  },
+  {
+   "name": "valueDiff",
+   "type": "integer"
+  }
+ ],
+ "return_type": "boolean",
+ "any_order": false,
+ "languages": [
+  "python",
+  "javascript",
+  "typescript",
+  "java",
+  "cpp",
+  "go"
+ ],
+ "starter": {
+  "cpp": "class Solution {\npublic:\n    bool containsNearbyAlmostDuplicate(vector<int>& nums, int indexDiff, int valueDiff) {\n        \n    }\n};",
+  "java": "class Solution {\n    public boolean containsNearbyAlmostDuplicate(int[] nums, int indexDiff, int valueDiff) {\n        \n    }\n}",
+  "python": "class Solution:\n    def containsNearbyAlmostDuplicate(self, nums: list[int], indexDiff: int, valueDiff: int) -> bool:\n        ",
+  "javascript": "/**\n * @param {number[]} nums\n * @param {number} indexDiff\n * @param {number} valueDiff\n * @return {boolean}\n */\nvar containsNearbyAlmostDuplicate = function(nums, indexDiff, valueDiff) {\n    \n};",
+  "typescript": "function containsNearbyAlmostDuplicate(nums: number[], indexDiff: number, valueDiff: number): boolean {\n    \n};",
+  "go": "func containsNearbyAlmostDuplicate(nums []int, indexDiff int, valueDiff int) bool {\n    \n}"
+ },
+ "cases": [
+  {
+   "id": 1,
+   "name": "Example 1",
+   "visible": true,
+   "description": "nums = [1, 2, 3, 1], indexDiff = 3, valueDiff = 0 \u2192 true",
+   "args": [
+    [
+     1,
+     2,
+     3,
+     1
+    ],
+    3,
+    0
+   ],
+   "expected": true
+  },
+  {
+   "id": 2,
+   "name": "Example 2",
+   "visible": true,
+   "description": "nums = [1, 5, 9, 1, 5, 9], indexDiff = 2, valueDiff = 3 \u2192 false",
+   "args": [
+    [
+     1,
+     5,
+     9,
+     1,
+     5,
+     9
+    ],
+    2,
+    3
+   ],
+   "expected": false
+  },
+  {
+   "id": 3,
+   "name": "Hidden 1",
+   "visible": false,
+   "description": "hidden",
+   "args": [
+    [
+     1,
+     1
+    ],
+    1,
+    0
+   ],
+   "expected": true
+  },
+  {
+   "id": 4,
+   "name": "Hidden 2",
+   "visible": false,
+   "description": "hidden",
+   "args": [
+    [
+     1,
+     2
+    ],
+    1,
+    1
+   ],
+   "expected": true
+  },
+  {
+   "id": 5,
+   "name": "Hidden 3",
+   "visible": false,
+   "description": "hidden",
+   "args": [
+    [
+     -5,
+     -5
+    ],
+    1,
+    0
+   ],
+   "expected": true
+  },
+  {
+   "id": 6,
+   "name": "Hidden 4",
+   "visible": false,
+   "description": "hidden",
+   "args": [
+    [
+     1,
+     -1,
+     3,
+     -3
+    ],
+    2,
+    1
+   ],
+   "expected": false
+  },
+  {
+   "id": 7,
+   "name": "Hidden 5",
+   "visible": false,
+   "description": "hidden",
+   "args": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     0,
+     1,
+     2,
+     3,
+     4,
+     0,
+     1,
+     2,
+     3,
+     4,
+     0,
+     1,
+     2,
+     3,
+     4,
+     0,
+     1,
+     2,
+     3,
+     4,
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    5,
+    0
+   ],
+   "expected": true
+  },
+  {
+   "id": 8,
+   "name": "Hidden 6",
+   "visible": false,
+   "description": "hidden",
+   "args": [
+    [
+     10,
+     20,
+     30,
+     40
+    ],
+    1,
+    100
+   ],
+   "expected": true
+  }
+ ],
+ "perf": null,
+ "time_target": "O(n)",
+ "space_target": "O(min(n, indexDiff))",
+ "source": {
+  "site": "LeetCode",
+  "url": "https://leetcode.com/problems/contains-duplicate-iii/",
+  "title": "LeetCode 220. Contains Duplicate III",
+  "found_via": {
+   "kind": "search",
+   "engine": "duckduckgo",
+   "url": "https://interviewsolver.com/interview-questions/netflix",
+   "title": "Netflix LeetCode & Coding Interview Questions | Interview Solver"
+  }
+ }
+}

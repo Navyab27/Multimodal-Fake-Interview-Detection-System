@@ -1,0 +1,255 @@
+{
+ "id": "lc-rotting-oranges",
+ "kind": "function",
+ "title": "Rotting Oranges",
+ "tag": "LeetCode 994 \u00b7 Medium",
+ "difficulty": "Medium",
+ "topics": [
+  "Array",
+  "Breadth-First Search",
+  "Matrix"
+ ],
+ "statement": "You are given an \nm x n\n\ngrid\n where each cell can have one of three values:\n\n\u2022 \n0\n representing an empty cell,\n\n\u2022 \n1\n representing a fresh orange, or\n\n\u2022 \n2\n representing a rotten orange.\n\nEvery minute, any fresh orange that is \n4-directionally adjacent\n to a rotten orange becomes rotten.\n\nReturn \nthe minimum number of minutes that must elapse until no cell has a fresh orange\n. If \nthis is impossible, return\n\n-1\n.\n\nExample 1:\n\n[figure]\n\nInput:\n grid = [[2,1,1],[1,1,0],[0,1,1]]\n\nOutput:\n 4\n\nExample 2:\n\nInput:\n grid = [[2,1,1],[0,1,1],[1,0,1]]\n\nOutput:\n -1\n\nExplanation:\n The orange in the bottom left corner (row 2, column 0) is never rotten, because rotting only happens 4-directionally.\n\nExample 3:\n\nInput:\n grid = [[0,2]]\n\nOutput:\n 0\n\nExplanation:\n Since there are already no fresh oranges at minute 0, the answer is just 0.\n\nConstraints:\n\n\u2022 \nm == grid.length\n\n\u2022 \nn == grid[i].length\n\n\u2022 \n1 <= m, n <= 10\n\n\u2022 \ngrid[i][j]\n is \n0\n, \n1\n, or \n2\n.",
+ "func_name": "orangesRotting",
+ "params": [
+  {
+   "name": "grid",
+   "type": "integer[][]"
+  }
+ ],
+ "return_type": "integer",
+ "any_order": false,
+ "languages": [
+  "python",
+  "javascript",
+  "typescript",
+  "java",
+  "cpp",
+  "go"
+ ],
+ "starter": {
+  "cpp": "class Solution {\npublic:\n    int orangesRotting(vector<vector<int>>& grid) {\n        \n    }\n};",
+  "java": "class Solution {\n    public int orangesRotting(int[][] grid) {\n        \n    }\n}",
+  "python": "class Solution:\n    def orangesRotting(self, grid: list[list[int]]) -> int:\n        ",
+  "javascript": "/**\n * @param {number[][]} grid\n * @return {number}\n */\nvar orangesRotting = function(grid) {\n    \n};",
+  "typescript": "function orangesRotting(grid: number[][]): number {\n    \n};",
+  "go": "func orangesRotting(grid [][]int) int {\n    \n}"
+ },
+ "cases": [
+  {
+   "id": 1,
+   "name": "Example 1",
+   "visible": true,
+   "description": "grid = [[2, 1, 1], [1, 1, 0], [0, 1, 1]] \u2192 4",
+   "args": [
+    [
+     [
+      2,
+      1,
+      1
+     ],
+     [
+      1,
+      1,
+      0
+     ],
+     [
+      0,
+      1,
+      1
+     ]
+    ]
+   ],
+   "expected": 4
+  },
+  {
+   "id": 2,
+   "name": "Example 2",
+   "visible": true,
+   "description": "grid = [[2, 1, 1], [0, 1, 1], [1, 0, 1]] \u2192 -1",
+   "args": [
+    [
+     [
+      2,
+      1,
+      1
+     ],
+     [
+      0,
+      1,
+      1
+     ],
+     [
+      1,
+      0,
+      1
+     ]
+    ]
+   ],
+   "expected": -1
+  },
+  {
+   "id": 3,
+   "name": "Example 3",
+   "visible": true,
+   "description": "grid = [[0, 2]] \u2192 0",
+   "args": [
+    [
+     [
+      0,
+      2
+     ]
+    ]
+   ],
+   "expected": 0
+  },
+  {
+   "id": 4,
+   "name": "Hidden 1",
+   "visible": false,
+   "description": "hidden",
+   "args": [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ]
+    ]
+   ],
+   "expected": 0
+  },
+  {
+   "id": 5,
+   "name": "Hidden 2",
+   "visible": false,
+   "description": "hidden",
+   "args": [
+    [
+     [
+      1,
+      1,
+      1
+     ],
+     [
+      1,
+      1,
+      1
+     ]
+    ]
+   ],
+   "expected": -1
+  },
+  {
+   "id": 6,
+   "name": "Hidden 3",
+   "visible": false,
+   "description": "hidden",
+   "args": [
+    [
+     [
+      2,
+      2
+     ],
+     [
+      2,
+      2
+     ]
+    ]
+   ],
+   "expected": 0
+  },
+  {
+   "id": 7,
+   "name": "Hidden 4",
+   "visible": false,
+   "description": "hidden",
+   "args": [
+    [
+     [
+      1
+     ]
+    ]
+   ],
+   "expected": -1
+  },
+  {
+   "id": 8,
+   "name": "Hidden 5",
+   "visible": false,
+   "description": "hidden",
+   "args": [
+    [
+     [
+      2
+     ]
+    ]
+   ],
+   "expected": 0
+  },
+  {
+   "id": 9,
+   "name": "Hidden 6",
+   "visible": false,
+   "description": "hidden",
+   "args": [
+    [
+     [
+      2,
+      1,
+      0,
+      1,
+      1
+     ],
+     [
+      1,
+      1,
+      1,
+      0,
+      1
+     ],
+     [
+      0,
+      0,
+      1,
+      1,
+      1
+     ],
+     [
+      1,
+      0,
+      2,
+      1,
+      0
+     ],
+     [
+      1,
+      1,
+      1,
+      0,
+      1
+     ]
+    ]
+   ],
+   "expected": -1
+  }
+ ],
+ "perf": null,
+ "time_target": "O(m*n)",
+ "space_target": "O(m*n)",
+ "source": {
+  "site": "LeetCode",
+  "url": "https://leetcode.com/problems/rotting-oranges/",
+  "title": "LeetCode 994. Rotting Oranges",
+  "found_via": {
+   "kind": "company-list",
+   "url": "https://github.com/liquidslr/leetcode-company-wise-problems/tree/main/OpenAI",
+   "period": "all",
+   "frequency": 81.4,
+   "detail": "Tagged OpenAI on LeetCode (all, frequency 81)"
+  }
+ }
+}

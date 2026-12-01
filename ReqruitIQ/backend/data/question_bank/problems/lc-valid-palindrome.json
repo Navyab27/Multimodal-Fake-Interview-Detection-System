@@ -1,0 +1,141 @@
+{
+ "id": "lc-valid-palindrome",
+ "kind": "function",
+ "title": "Valid Palindrome",
+ "tag": "LeetCode 125 \u00b7 Easy",
+ "difficulty": "Easy",
+ "topics": [
+  "Two Pointers",
+  "String"
+ ],
+ "statement": "A phrase is a \npalindrome\n if, after converting all uppercase letters into lowercase letters and removing all non-alphanumeric characters, it reads the same forward and backward. Alphanumeric characters include letters and numbers.\n\nGiven a string \ns\n, return \ntrue\n if it is a \npalindrome\n, or \nfalse\n otherwise\n.\n\nExample 1:\n\nInput:\n s = \"A man, a plan, a canal: Panama\"\n\nOutput:\n true\n\nExplanation:\n \"amanaplanacanalpanama\" is a palindrome.\n\nExample 2:\n\nInput:\n s = \"race a car\"\n\nOutput:\n false\n\nExplanation:\n \"raceacar\" is not a palindrome.\n\nExample 3:\n\nInput:\n s = \" \"\n\nOutput:\n true\n\nExplanation:\n s is an empty string \"\" after removing non-alphanumeric characters.\nSince an empty string reads the same forward and backward, it is a palindrome.\n\nConstraints:\n\n\u2022 \n1 <= s.length <= 2 * 10\n^5\n\n\u2022 \ns\n consists only of printable ASCII characters.",
+ "func_name": "isPalindrome",
+ "params": [
+  {
+   "name": "s",
+   "type": "string"
+  }
+ ],
+ "return_type": "boolean",
+ "any_order": false,
+ "languages": [
+  "python",
+  "javascript",
+  "typescript",
+  "java",
+  "cpp",
+  "go"
+ ],
+ "starter": {
+  "cpp": "class Solution {\npublic:\n    bool isPalindrome(string s) {\n        \n    }\n};",
+  "java": "class Solution {\n    public boolean isPalindrome(String s) {\n        \n    }\n}",
+  "python": "class Solution:\n    def isPalindrome(self, s: str) -> bool:\n        ",
+  "javascript": "/**\n * @param {string} s\n * @return {boolean}\n */\nvar isPalindrome = function(s) {\n    \n};",
+  "typescript": "function isPalindrome(s: string): boolean {\n    \n};",
+  "go": "func isPalindrome(s string) bool {\n    \n}"
+ },
+ "cases": [
+  {
+   "id": 1,
+   "name": "Example 1",
+   "visible": true,
+   "description": "s = \"A man, a plan, a canal: Panama\" \u2192 true",
+   "args": [
+    "A man, a plan, a canal: Panama"
+   ],
+   "expected": true
+  },
+  {
+   "id": 2,
+   "name": "Example 2",
+   "visible": true,
+   "description": "s = \"race a car\" \u2192 false",
+   "args": [
+    "race a car"
+   ],
+   "expected": false
+  },
+  {
+   "id": 3,
+   "name": "Example 3",
+   "visible": true,
+   "description": "s = \" \" \u2192 true",
+   "args": [
+    " "
+   ],
+   "expected": true
+  },
+  {
+   "id": 4,
+   "name": "Hidden 1",
+   "visible": false,
+   "description": "hidden",
+   "args": [
+    "!!!"
+   ],
+   "expected": true
+  },
+  {
+   "id": 5,
+   "name": "Hidden 2",
+   "visible": false,
+   "description": "hidden",
+   "args": [
+    "a"
+   ],
+   "expected": true
+  },
+  {
+   "id": 6,
+   "name": "Hidden 3",
+   "visible": false,
+   "description": "hidden",
+   "args": [
+    "0P"
+   ],
+   "expected": false
+  },
+  {
+   "id": 7,
+   "name": "Hidden 4",
+   "visible": false,
+   "description": "hidden",
+   "args": [
+    "12321"
+   ],
+   "expected": true
+  },
+  {
+   "id": 8,
+   "name": "Hidden 5",
+   "visible": false,
+   "description": "hidden",
+   "args": [
+    "AbcCba"
+   ],
+   "expected": true
+  },
+  {
+   "id": 9,
+   "name": "Hidden 6",
+   "visible": false,
+   "description": "hidden",
+   "args": [
+    "Able was I ere I saw Elba"
+   ],
+   "expected": true
+  }
+ ],
+ "perf": null,
+ "time_target": "O(n)",
+ "space_target": "O(1)",
+ "source": {
+  "site": "LeetCode",
+  "url": "https://leetcode.com/problems/valid-palindrome/",
+  "title": "LeetCode 125. Valid Palindrome",
+  "found_via": {
+   "kind": "role-topic",
+   "detail": "Data topics: Two Pointers, String"
+  }
+ }
+}

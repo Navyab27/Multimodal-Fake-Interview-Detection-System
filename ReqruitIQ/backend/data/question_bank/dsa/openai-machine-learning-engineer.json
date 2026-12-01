@@ -1,0 +1,383 @@
+{
+ "round": "dsa",
+ "company": "OpenAI",
+ "role": "Machine Learning Engineer",
+ "profile": "ML / AI",
+ "search_engine": "none",
+ "problems": [
+  {
+   "id": "lc-largest-local-values-in-a-matrix",
+   "kind": "function",
+   "title": "Largest Local Values in a Matrix",
+   "tag": "LeetCode 2373 \u00b7 Easy",
+   "difficulty": "Easy",
+   "topics": [
+    "Array",
+    "Matrix"
+   ],
+   "statement": "You are given an \nn x n\n integer matrix \ngrid\n.\n\nGenerate an integer matrix \nmaxLocal\n of size \n(n - 2) x (n - 2)\n such that:\n\n\u2022 \nmaxLocal[i][j]\n is equal to the \nlargest\n value of the \n3 x 3\n matrix in \ngrid\n centered around row \ni + 1\n and column \nj + 1\n.\n\nIn other words, we want to find the largest value in every contiguous \n3 x 3\n matrix in \ngrid\n.\n\nReturn \nthe generated matrix\n.\n\nExample 1:\n\n[figure]\n\nInput:\n grid = [[9,9,8,1],[5,6,2,6],[8,2,6,4],[6,2,2,2]]\n\nOutput:\n [[9,9],[8,6]]\n\nExplanation:\n The diagram above shows the original matrix and the generated matrix.\nNotice that each value in the generated matrix corresponds to the largest value of a contiguous 3 x 3 matrix in grid.\n\nExample 2:\n\n[figure]\n\nInput:\n grid = [[1,1,1,1,1],[1,1,1,1,1],[1,1,2,1,1],[1,1,1,1,1],[1,1,1,1,1]]\n\nOutput:\n [[2,2,2],[2,2,2],[2,2,2]]\n\nExplanation:\n Notice that the 2 is contained within every contiguous 3 x 3 matrix in grid.\n\nConstraints:\n\n\u2022 \nn == grid.length == grid[i].length\n\n\u2022 \n3 <= n <= 100\n\n\u2022 \n1 <= grid[i][j] <= 100",
+   "time_target": "",
+   "space_target": "",
+   "func_name": "largestLocal",
+   "params": [
+    {
+     "name": "grid",
+     "type": "integer[][]"
+    }
+   ],
+   "return_type": "integer[][]",
+   "languages": [
+    "python",
+    "javascript",
+    "typescript",
+    "java",
+    "cpp",
+    "go"
+   ],
+   "starter": {
+    "cpp": "class Solution {\npublic:\n    vector<vector<int>> largestLocal(vector<vector<int>>& grid) {\n        \n    }\n};",
+    "java": "class Solution {\n    public int[][] largestLocal(int[][] grid) {\n        \n    }\n}",
+    "python": "class Solution:\n    def largestLocal(self, grid: list[list[int]]) -> list[list[int]]:\n        ",
+    "javascript": "/**\n * @param {number[][]} grid\n * @return {number[][]}\n */\nvar largestLocal = function(grid) {\n    \n};",
+    "typescript": "function largestLocal(grid: number[][]): number[][] {\n    \n};",
+    "go": "func largestLocal(grid [][]int) [][]int {\n    \n}"
+   },
+   "samples": [
+    {
+     "id": 1,
+     "name": "Example 1",
+     "description": "grid = [[9, 9, 8, 1], [5, 6, 2, 6], [8, 2, 6, 4], [6, 2, 2, 2]] \u2192 [[9, 9], [8, 6]]",
+     "args": [
+      [
+       [
+        9,
+        9,
+        8,
+        1
+       ],
+       [
+        5,
+        6,
+        2,
+        6
+       ],
+       [
+        8,
+        2,
+        6,
+        4
+       ],
+       [
+        6,
+        2,
+        2,
+        2
+       ]
+      ]
+     ],
+     "expected": [
+      [
+       9,
+       9
+      ],
+      [
+       8,
+       6
+      ]
+     ]
+    },
+    {
+     "id": 2,
+     "name": "Example 2",
+     "description": "grid = [[1, 1, 1, 1, 1], [1, 1, 1, 1, 1], [1, 1, 2, 1, 1], [1, 1, 1, 1, 1], \u2026 \u2192 [[2, 2, 2], [2, 2, 2], [2, 2, 2]]",
+     "args": [
+      [
+       [
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       [
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       [
+        1,
+        1,
+        2,
+        1,
+        1
+       ],
+       [
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       [
+        1,
+        1,
+        1,
+        1,
+        1
+       ]
+      ]
+     ],
+     "expected": [
+      [
+       2,
+       2,
+       2
+      ],
+      [
+       2,
+       2,
+       2
+      ],
+      [
+       2,
+       2,
+       2
+      ]
+     ]
+    }
+   ],
+   "hidden_count": 0,
+   "perf_name": null,
+   "source": {
+    "site": "LeetCode",
+    "url": "https://leetcode.com/problems/largest-local-values-in-a-matrix/",
+    "title": "LeetCode 2373. Largest Local Values in a Matrix",
+    "found_via": {
+     "kind": "company-list",
+     "url": "https://github.com/liquidslr/leetcode-company-wise-problems/tree/main/OpenAI",
+     "period": "all",
+     "frequency": 56.9,
+     "detail": "Tagged OpenAI on LeetCode (all, frequency 57)"
+    }
+   }
+  },
+  {
+   "id": "lc-rotting-oranges",
+   "kind": "function",
+   "title": "Rotting Oranges",
+   "tag": "LeetCode 994 \u00b7 Medium",
+   "difficulty": "Medium",
+   "topics": [
+    "Array",
+    "Breadth-First Search",
+    "Matrix"
+   ],
+   "statement": "You are given an \nm x n\n\ngrid\n where each cell can have one of three values:\n\n\u2022 \n0\n representing an empty cell,\n\n\u2022 \n1\n representing a fresh orange, or\n\n\u2022 \n2\n representing a rotten orange.\n\nEvery minute, any fresh orange that is \n4-directionally adjacent\n to a rotten orange becomes rotten.\n\nReturn \nthe minimum number of minutes that must elapse until no cell has a fresh orange\n. If \nthis is impossible, return\n\n-1\n.\n\nExample 1:\n\n[figure]\n\nInput:\n grid = [[2,1,1],[1,1,0],[0,1,1]]\n\nOutput:\n 4\n\nExample 2:\n\nInput:\n grid = [[2,1,1],[0,1,1],[1,0,1]]\n\nOutput:\n -1\n\nExplanation:\n The orange in the bottom left corner (row 2, column 0) is never rotten, because rotting only happens 4-directionally.\n\nExample 3:\n\nInput:\n grid = [[0,2]]\n\nOutput:\n 0\n\nExplanation:\n Since there are already no fresh oranges at minute 0, the answer is just 0.\n\nConstraints:\n\n\u2022 \nm == grid.length\n\n\u2022 \nn == grid[i].length\n\n\u2022 \n1 <= m, n <= 10\n\n\u2022 \ngrid[i][j]\n is \n0\n, \n1\n, or \n2\n.",
+   "time_target": "O(m*n)",
+   "space_target": "O(m*n)",
+   "func_name": "orangesRotting",
+   "params": [
+    {
+     "name": "grid",
+     "type": "integer[][]"
+    }
+   ],
+   "return_type": "integer",
+   "languages": [
+    "python",
+    "javascript",
+    "typescript",
+    "java",
+    "cpp",
+    "go"
+   ],
+   "starter": {
+    "cpp": "class Solution {\npublic:\n    int orangesRotting(vector<vector<int>>& grid) {\n        \n    }\n};",
+    "java": "class Solution {\n    public int orangesRotting(int[][] grid) {\n        \n    }\n}",
+    "python": "class Solution:\n    def orangesRotting(self, grid: list[list[int]]) -> int:\n        ",
+    "javascript": "/**\n * @param {number[][]} grid\n * @return {number}\n */\nvar orangesRotting = function(grid) {\n    \n};",
+    "typescript": "function orangesRotting(grid: number[][]): number {\n    \n};",
+    "go": "func orangesRotting(grid [][]int) int {\n    \n}"
+   },
+   "samples": [
+    {
+     "id": 1,
+     "name": "Example 1",
+     "description": "grid = [[2, 1, 1], [1, 1, 0], [0, 1, 1]] \u2192 4",
+     "args": [
+      [
+       [
+        2,
+        1,
+        1
+       ],
+       [
+        1,
+        1,
+        0
+       ],
+       [
+        0,
+        1,
+        1
+       ]
+      ]
+     ],
+     "expected": 4
+    },
+    {
+     "id": 2,
+     "name": "Example 2",
+     "description": "grid = [[2, 1, 1], [0, 1, 1], [1, 0, 1]] \u2192 -1",
+     "args": [
+      [
+       [
+        2,
+        1,
+        1
+       ],
+       [
+        0,
+        1,
+        1
+       ],
+       [
+        1,
+        0,
+        1
+       ]
+      ]
+     ],
+     "expected": -1
+    },
+    {
+     "id": 3,
+     "name": "Example 3",
+     "description": "grid = [[0, 2]] \u2192 0",
+     "args": [
+      [
+       [
+        0,
+        2
+       ]
+      ]
+     ],
+     "expected": 0
+    }
+   ],
+   "hidden_count": 6,
+   "perf_name": null,
+   "source": {
+    "site": "LeetCode",
+    "url": "https://leetcode.com/problems/rotting-oranges/",
+    "title": "LeetCode 994. Rotting Oranges",
+    "found_via": {
+     "kind": "company-list",
+     "url": "https://github.com/liquidslr/leetcode-company-wise-problems/tree/main/OpenAI",
+     "period": "all",
+     "frequency": 81.4,
+     "detail": "Tagged OpenAI on LeetCode (all, frequency 81)"
+    }
+   }
+  },
+  {
+   "id": "lc-trapping-rain-water",
+   "kind": "function",
+   "title": "Trapping Rain Water",
+   "tag": "LeetCode 42 \u00b7 Hard",
+   "difficulty": "Hard",
+   "topics": [
+    "Array",
+    "Two Pointers",
+    "Dynamic Programming",
+    "Stack",
+    "Monotonic Stack"
+   ],
+   "statement": "Given \nn\n non-negative integers representing an elevation map where the width of each bar is \n1\n, compute how much water it can trap after raining.\n\nExample 1:\n\n[figure]\n\nInput:\n height = [0,1,0,2,1,0,1,3,2,1,2,1]\n\nOutput:\n 6\n\nExplanation:\n The above elevation map (black section) is represented by array [0,1,0,2,1,0,1,3,2,1,2,1]. In this case, 6 units of rain water (blue section) are being trapped.\n\nExample 2:\n\nInput:\n height = [4,2,0,3,2,5]\n\nOutput:\n 9\n\nConstraints:\n\n\u2022 \nn == height.length\n\n\u2022 \n1 <= n <= 2 * 10\n^4\n\n\u2022 \n0 <= height[i] <= 10\n^5",
+   "time_target": "",
+   "space_target": "",
+   "func_name": "trap",
+   "params": [
+    {
+     "name": "height",
+     "type": "integer[]"
+    }
+   ],
+   "return_type": "integer",
+   "languages": [
+    "python",
+    "javascript",
+    "typescript",
+    "java",
+    "cpp",
+    "go"
+   ],
+   "starter": {
+    "cpp": "class Solution {\npublic:\n    int trap(vector<int>& height) {\n        \n    }\n};",
+    "java": "class Solution {\n    public int trap(int[] height) {\n        \n    }\n}",
+    "python": "class Solution:\n    def trap(self, height: list[int]) -> int:\n        ",
+    "javascript": "/**\n * @param {number[]} height\n * @return {number}\n */\nvar trap = function(height) {\n    \n};",
+    "typescript": "function trap(height: number[]): number {\n    \n};",
+    "go": "func trap(height []int) int {\n    \n}"
+   },
+   "samples": [
+    {
+     "id": 1,
+     "name": "Example 1",
+     "description": "height = [0, 1, 0, 2, 1, 0, 1, 3, 2, 1, 2, 1] \u2192 6",
+     "args": [
+      [
+       0,
+       1,
+       0,
+       2,
+       1,
+       0,
+       1,
+       3,
+       2,
+       1,
+       2,
+       1
+      ]
+     ],
+     "expected": 6
+    },
+    {
+     "id": 2,
+     "name": "Example 2",
+     "description": "height = [4, 2, 0, 3, 2, 5] \u2192 9",
+     "args": [
+      [
+       4,
+       2,
+       0,
+       3,
+       2,
+       5
+      ]
+     ],
+     "expected": 9
+    }
+   ],
+   "hidden_count": 0,
+   "perf_name": null,
+   "source": {
+    "site": "LeetCode",
+    "url": "https://leetcode.com/problems/trapping-rain-water/",
+    "title": "LeetCode 42. Trapping Rain Water",
+    "found_via": {
+     "kind": "company-list",
+     "url": "https://github.com/liquidslr/leetcode-company-wise-problems/tree/main/OpenAI",
+     "period": "all",
+     "frequency": 48.7,
+     "detail": "Tagged OpenAI on LeetCode (all, frequency 49)"
+    }
+   }
+  }
+ ],
+ "count": 3,
+ "fetched_at": 1795084999
+}

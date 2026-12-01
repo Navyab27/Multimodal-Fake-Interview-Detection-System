@@ -1,0 +1,74 @@
+{
+ "round": "cultural",
+ "company": "Nykaa",
+ "role": "Project Manager",
+ "values": [],
+ "values_url": null,
+ "search_engine": "duckduckgo",
+ "questions": [
+  {
+   "id": "cult-live-1-43dbfb",
+   "title": "How would you handle a difficult custome",
+   "category": "Behavioral",
+   "prompt": "How would you handle a difficult customer or a disagreement with a team member?",
+   "value": null,
+   "look_for": [],
+   "sampleAnswer": {
+    "situation": "During a software rollout for a major client, the client\u2019s operations director repeatedly questioned the project timeline, causing tension in weekly status meetings. The team felt pressure to meet deadlines while the client grew increasingly skeptical.",
+    "task": "As the project manager I needed to rebuild trust with the client while keeping the team focused on delivering the agreed\u2011upon milestones. I also had to ensure internal alignment so the disagreement didn\u2019t derail progress.",
+    "action": "I scheduled a one\u2011on\u2011one with the director to listen to his concerns, presented a revised risk\u2011adjusted schedule with clear mitigation steps, and facilitated a joint workshop with the client\u2019s technical lead and my development lead to align expectations and agree on priority features.",
+    "result": "The client approved the updated plan, the relationship improved, and we delivered the core release two weeks ahead of the revised schedule, resulting in a $150K bonus and a positive reference for future work. Internally, morale rose and the team reported higher confidence in handling stakeholder challenges."
+   },
+   "sample_source": "ai",
+   "source": {
+    "site": "ambitionbox.com",
+    "url": "https://www.ambitionbox.com/interviews/nykaa-e-retail-interview-questions?rid=4169641",
+    "title": "300+ Nykaa Interview Questions & Answers 2025 | AmbitionBox",
+    "found_via": "duckduckgo"
+   }
+  },
+  {
+   "id": "cult-live-2-4d80d5",
+   "title": "What was the last thing you did on the p",
+   "category": "Behavioral",
+   "prompt": "What was the last thing you did on the product ?",
+   "value": null,
+   "look_for": [],
+   "sampleAnswer": {
+    "situation": "We were in the final release phase of our SaaS analytics platform, facing a tight deadline and a backlog of critical bugs reported by beta users.",
+    "task": "As the project manager, I needed to coordinate final testing, prioritize bug fixes, and ensure the product met all release criteria before the scheduled launch date.",
+    "action": "I set up a cross\u2011functional war\u2011room, introduced a Kanban board to visualize work, held daily stand\u2011ups to track progress, and negotiated with stakeholders to defer low\u2011impact features, while personally overseeing integration testing and sign\u2011off procedures.",
+    "result": "The product was delivered two days ahead of schedule with a 95% defect\u2011free rate, leading to a 20% increase in early\u2011adopter sign\u2011ups and commendation from senior leadership for flawless execution."
+   },
+   "sample_source": "ai",
+   "source": {
+    "site": "ambitionbox.com",
+    "url": "https://www.ambitionbox.com/interviews/nykaa-e-retail-interview-questions?rid=4169641",
+    "title": "300+ Nykaa Interview Questions & Answers 2025 | AmbitionBox",
+    "found_via": "duckduckgo"
+   }
+  },
+  {
+   "id": "cult-live-3-15b830",
+   "title": "Tell me about a complex technical projec",
+   "category": "Behavioral",
+   "prompt": "Tell me about a complex technical project you've worked on.",
+   "value": null,
+   "look_for": [],
+   "sampleAnswer": {
+    "situation": "In my previous role as a software developer at a data analytics company, we embarked on a project to develop a large-scale data processing and analysis platform. The platform was designed to handle vast amounts of data from various sources and provide real-time analytics.",
+    "task": "My task was to lead the backend development team responsible for creating the data processing engine. This engine needed to be highly efficient, scalable, and capable of processing terabytes of data in real-time.",
+    "action": "To tackle this challenge, I started by conducting thorough research to choose the right technology stack that could meet our performance requirements. We decided on using a combination of high-performance computing techniques and distributed processing frameworks. I led my team in designing a microservices architecture to ensure scalability and maintainability. We employed advanced algorithms for data processing and used distributed computing frameworks like Apache Spark for handling large-scale data. Throughout the development process, I ensured that we followed best practices in code reviews, testing, and documentation. I also worked closely with the front-end team and data scientists to ensure seamless integration and alignment with the user interface and data analysis needs.",
+    "result": "After several months of development, the platform was successfully launched. It was able to process and analyze data at a scale and speed that significantly exceeded our initial benchmarks. Our clients were able to gain insights from their data much faster than before, greatly enhancing their decision-making processes. This project was not only a technical achievement for our team but also a commercial success for the company. It taught me the importance of thoughtful architecture design, the power of teamwork, and the value of rigorous testing and optimization in building robust, high-performance software solutions."
+   },
+   "sample_source": "github",
+   "source": {
+    "site": "GitHub \u00b7 awesome-behavioral-interviews",
+    "url": "https://github.com/ashishps1/awesome-behavioral-interviews",
+    "title": "Behavioral interview question bank"
+   }
+  }
+ ],
+ "count": 3,
+ "fetched_at": 1795226733
+}

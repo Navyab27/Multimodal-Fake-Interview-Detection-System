@@ -1,0 +1,371 @@
+{
+ "round": "aptitude",
+ "company": "Amazon",
+ "role": "Machine Learning Engineer",
+ "profile": "ML / AI",
+ "search_engine": "duckduckgo",
+ "search_queries": [
+  "Amazon Machine Learning Engineer aptitude test questions with answers",
+  "Amazon placement paper aptitude questions indiabix"
+ ],
+ "questions": [
+  {
+   "id": "ib-2680",
+   "category": "ML / AI \u00b7 Artificial Intelligence",
+   "question": "A natural language generation program must decide:",
+   "options": [
+    {
+     "key": "A",
+     "text": "what to say"
+    },
+    {
+     "key": "B",
+     "text": "when to say something"
+    },
+    {
+     "key": "C",
+     "text": "why it is being used"
+    },
+    {
+     "key": "D",
+     "text": "both (a) and (b)"
+    },
+    {
+     "key": "E",
+     "text": "None of the above"
+    }
+   ],
+   "correctKey": "D",
+   "explanation": "No answer description is available. Let's discuss.",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/computer-science/artificial-intelligence/discussion-2680",
+    "title": "IndiaBix \u2014 ML / AI \u00b7 Artificial Intelligence"
+   }
+  },
+  {
+   "id": "ib-1189",
+   "category": "Python \u00b7 Generators",
+   "question": "How does the itertools.count() function behave when used with a specified step value?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It raises a TypeError"
+    },
+    {
+     "key": "B",
+     "text": "It creates an infinite sequence of integers with the specified step value"
+    },
+    {
+     "key": "C",
+     "text": "It stops after reaching the specified step value"
+    },
+    {
+     "key": "D",
+     "text": "It raises a ValueError"
+    }
+   ],
+   "correctKey": "B",
+   "explanation": "itertools.count() creates an infinite sequence of integers, and if a step value is specified, it increments each subsequent element by that step value. import itertools count_by_twos = itertools.count(start=0, step=2) result = [next(count_by_twos) for _ in range(5)] print(result) # Output: [0, 2, 4, 6, 8]",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/python-programming/generators/discussion-1189",
+    "title": "IndiaBix \u2014 Python \u00b7 Generators"
+   }
+  },
+  {
+   "id": "ib-154",
+   "category": "DBMS \u00b7 Normalization",
+   "question": "We have normalized a table into BCNF if all candidate keys are determinants.",
+   "options": [
+    {
+     "key": "A",
+     "text": "True"
+    },
+    {
+     "key": "B",
+     "text": "False"
+    }
+   ],
+   "correctKey": "B",
+   "explanation": "No answer description is available. Let's discuss.",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/database/database-design-using-normalization/discussion-154",
+    "title": "IndiaBix \u2014 DBMS \u00b7 Normalization"
+   }
+  },
+  {
+   "id": "ib-157",
+   "category": "Data Interpretation \u00b7 Table Charts",
+   "question": "Total expenditure on all these items in 1998 was approximately what percent of the total expenditure in 2002?",
+   "options": [
+    {
+     "key": "A",
+     "text": "62%"
+    },
+    {
+     "key": "B",
+     "text": "66%"
+    },
+    {
+     "key": "C",
+     "text": "69%"
+    },
+    {
+     "key": "D",
+     "text": "71%"
+    }
+   ],
+   "correctKey": "C",
+   "explanation": "Required percentage = (288 + 98 + 3.00 + 23.4 + 83) x 100 % (420 + 142 + 3.96 + 49.4 + 98) = 495.4 x 100 % 713.36 69.45%.",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/data-interpretation/table-charts/discussion-157",
+    "title": "IndiaBix \u2014 Data Interpretation \u00b7 Table Charts"
+   }
+  },
+  {
+   "id": "ib-821",
+   "category": "Quantitative Aptitude \u00b7 Time & Work",
+   "question": "A can do a work in 15 days and B in 20 days. If they work on it together for 4 days, then the fraction of the work that is left is :",
+   "options": [
+    {
+     "key": "A",
+     "text": "1/4"
+    },
+    {
+     "key": "B",
+     "text": "1/10"
+    },
+    {
+     "key": "C",
+     "text": "7/15"
+    },
+    {
+     "key": "D",
+     "text": "8/15"
+    }
+   ],
+   "correctKey": "D",
+   "explanation": "1/15 1/20 (A + B)'s 1 day's work = 1 + 1 = 7 . 15 20 60 (A + B)'s 4 day's work = 7 x 4 = 7 . 60 15 Therefore, Remaining work = 1 - 7 = 8 . 15 15",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/aptitude/time-and-work/discussion-821",
+    "title": "IndiaBix \u2014 Quantitative Aptitude \u00b7 Time & Work"
+   }
+  },
+  {
+   "id": "ib-698",
+   "category": "Quantitative Aptitude \u00b7 Probability",
+   "question": "A bag contains 6 black and 8 white balls. One ball is drawn at random. What is the probability that the ball drawn is white?",
+   "options": [
+    {
+     "key": "A",
+     "text": "3/4"
+    },
+    {
+     "key": "B",
+     "text": "4/7"
+    },
+    {
+     "key": "C",
+     "text": "1/8"
+    },
+    {
+     "key": "D",
+     "text": "3/7"
+    }
+   ],
+   "correctKey": "B",
+   "explanation": "Let number of balls = (6 + 8) = 14. Number of white balls = 8. P (drawing a white ball) = 8 = 4 . 14 7",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/aptitude/probability/discussion-698",
+    "title": "IndiaBix \u2014 Quantitative Aptitude \u00b7 Probability"
+   }
+  },
+  {
+   "id": "ib-685",
+   "category": "Quantitative Aptitude \u00b7 Permutation & Combination",
+   "question": "A box contains 2 white balls, 3 black balls and 4 red balls. In how many ways can 3 balls be drawn from the box, if at least one black ball is to be included in the draw?",
+   "options": [
+    {
+     "key": "A",
+     "text": "32"
+    },
+    {
+     "key": "B",
+     "text": "48"
+    },
+    {
+     "key": "C",
+     "text": "64"
+    },
+    {
+     "key": "D",
+     "text": "96"
+    },
+    {
+     "key": "E",
+     "text": "None of these"
+    }
+   ],
+   "correctKey": "C",
+   "explanation": "We may have(1 black and 2 non-black) or (2 black and 1 non-black) or (3 black). Required number of ways = ( 3 C 1 x 6 C 2 ) + ( 3 C 2 x 6 C 1 ) + ( 3 C 3 ) = 3 x 6 x 5 + 3 x 2 x 6 + 1 2 x 1 2 x 1 = (45 + 18 + 1) = 64.",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/aptitude/permutation-and-combination/discussion-685",
+    "title": "IndiaBix \u2014 Quantitative Aptitude \u00b7 Permutation & Combination"
+   }
+  },
+  {
+   "id": "ib-314",
+   "category": "Quantitative Aptitude \u00b7 Percentage",
+   "question": "A student multiplied a number by 3 instead of 5 . 5 3 What is the percentage error in the calculation?",
+   "options": [
+    {
+     "key": "A",
+     "text": "34%"
+    },
+    {
+     "key": "B",
+     "text": "44%"
+    },
+    {
+     "key": "C",
+     "text": "54%"
+    },
+    {
+     "key": "D",
+     "text": "64%"
+    }
+   ],
+   "correctKey": "D",
+   "explanation": "Let the number be x . Then, error = 5 x - 3 x = 16 x . 3 5 15 Error% = 16 x x 3 x 100 % = 64%. 15 5 x",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/aptitude/percentage/discussion-314",
+    "title": "IndiaBix \u2014 Quantitative Aptitude \u00b7 Percentage"
+   }
+  },
+  {
+   "id": "ib-2562",
+   "category": "ML / AI \u00b7 Artificial Intelligence",
+   "question": "A network with named nodes and labeled arcs that can be used to represent certain natural language grammars to facilitate parsing.",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tree Network"
+    },
+    {
+     "key": "B",
+     "text": "Star Network"
+    },
+    {
+     "key": "C",
+     "text": "Transition Network"
+    },
+    {
+     "key": "D",
+     "text": "Complete Network"
+    },
+    {
+     "key": "E",
+     "text": "None of the above"
+    }
+   ],
+   "correctKey": "C",
+   "explanation": "No answer description is available. Let's discuss.",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/computer-science/artificial-intelligence/discussion-2562",
+    "title": "IndiaBix \u2014 ML / AI \u00b7 Artificial Intelligence"
+   }
+  },
+  {
+   "id": "ib-1191",
+   "category": "Python \u00b7 Generators",
+   "question": "What does the yield from statement do when used in a generator?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It yields a single value from the generator"
+    },
+    {
+     "key": "B",
+     "text": "It raises a TypeError"
+    },
+    {
+     "key": "C",
+     "text": "It delegates part of the generator's operation to another generator or iterable"
+    },
+    {
+     "key": "D",
+     "text": "It stops the generator and raises a StopIteration exception"
+    }
+   ],
+   "correctKey": "C",
+   "explanation": "yield from is used to delegate part of the generator's operation to another generator or iterable. It simplifies the syntax for generators that yield from another iterable. def generator_delegator(): yield from range(3) yield from 'abc' result = list(generator_delegator()) print(result) # Output: [0, 1, 2, 'a', 'b', 'c']",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/python-programming/generators/discussion-1191",
+    "title": "IndiaBix \u2014 Python \u00b7 Generators"
+   }
+  },
+  {
+   "id": "ib-145",
+   "category": "DBMS \u00b7 Normalization",
+   "question": "We use the SQL construct COLUMNS(*) to determine the number and type of columns in a table.",
+   "options": [
+    {
+     "key": "A",
+     "text": "True"
+    },
+    {
+     "key": "B",
+     "text": "False"
+    }
+   ],
+   "correctKey": "B",
+   "explanation": "No answer description is available. Let's discuss.",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/database/database-design-using-normalization/discussion-145",
+    "title": "IndiaBix \u2014 DBMS \u00b7 Normalization"
+   }
+  },
+  {
+   "id": "ib-156",
+   "category": "Data Interpretation \u00b7 Table Charts",
+   "question": "What is the average amount of interest per year which the company had to pay during this period?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Rs. 32.43 lakhs"
+    },
+    {
+     "key": "B",
+     "text": "Rs. 33.72 lakhs"
+    },
+    {
+     "key": "C",
+     "text": "Rs. 34.18 lakhs"
+    },
+    {
+     "key": "D",
+     "text": "Rs. 36.66 lakhs"
+    }
+   ],
+   "correctKey": "D",
+   "explanation": "Average amount of interest paid by the Company during the given period = Rs. 23.4 + 32.5 + 41.6 + 36.4 + 49.4 lakhs 5 = Rs. 183.3 lakhs 5 = Rs. 36.66 lakhs.",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/data-interpretation/table-charts/discussion-156",
+    "title": "IndiaBix \u2014 Data Interpretation \u00b7 Table Charts"
+   }
+  }
+ ],
+ "count": 12,
+ "fetched_at": 1795114772
+}

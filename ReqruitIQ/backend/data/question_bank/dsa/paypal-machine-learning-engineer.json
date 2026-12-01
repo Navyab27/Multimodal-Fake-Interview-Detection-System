@@ -1,0 +1,349 @@
+{
+ "round": "dsa",
+ "company": "PayPal",
+ "role": "Machine Learning Engineer",
+ "profile": "ML / AI",
+ "search_engine": "bing",
+ "problems": [
+  {
+   "id": "lc-minimum-absolute-difference",
+   "kind": "function",
+   "title": "Minimum Absolute Difference",
+   "tag": "LeetCode 1200 \u00b7 Easy",
+   "difficulty": "Easy",
+   "topics": [
+    "Array",
+    "Sorting"
+   ],
+   "statement": "Given an array of \ndistinct\n integers \narr\n, find all pairs of elements with the minimum absolute difference of any two elements.\n\nReturn a list of pairs in ascending order(with respect to pairs), each pair \n[a, b]\n follows\n\n\u2022 \na, b\n are from \narr\n\n\u2022 \na < b\n\n\u2022 \nb - a\n equals to the minimum absolute difference of any two elements in \narr\n\nExample 1:\n\nInput:\n arr = [4,2,1,3]\n\nOutput:\n [[1,2],[2,3],[3,4]]\n\nExplanation: \nThe minimum absolute difference is 1. List all pairs with difference equal to 1 in ascending order.\n\nExample 2:\n\nInput:\n arr = [1,3,6,10,15]\n\nOutput:\n [[1,3]]\n\nExample 3:\n\nInput:\n arr = [3,8,-10,23,19,-4,-14,27]\n\nOutput:\n [[-14,-10],[19,23],[23,27]]\n\nConstraints:\n\n\u2022 \n2 <= arr.length <= 10\n^5\n\n\u2022 \n-10\n^6\n <= arr[i] <= 10\n^6",
+   "time_target": "",
+   "space_target": "",
+   "func_name": "minimumAbsDifference",
+   "params": [
+    {
+     "name": "arr",
+     "type": "integer[]"
+    }
+   ],
+   "return_type": "list<list<integer>>",
+   "languages": [
+    "python",
+    "javascript",
+    "typescript",
+    "java",
+    "cpp",
+    "go"
+   ],
+   "starter": {
+    "cpp": "class Solution {\npublic:\n    vector<vector<int>> minimumAbsDifference(vector<int>& arr) {\n        \n    }\n};",
+    "java": "class Solution {\n    public List<List<Integer>> minimumAbsDifference(int[] arr) {\n        \n    }\n}",
+    "python": "class Solution:\n    def minimumAbsDifference(self, arr: list[int]) -> list[list[int]]:\n        ",
+    "javascript": "/**\n * @param {number[]} arr\n * @return {number[][]}\n */\nvar minimumAbsDifference = function(arr) {\n    \n};",
+    "typescript": "function minimumAbsDifference(arr: number[]): number[][] {\n    \n};",
+    "go": "func minimumAbsDifference(arr []int) [][]int {\n    \n}"
+   },
+   "samples": [
+    {
+     "id": 1,
+     "name": "Example 1",
+     "description": "arr = [4, 2, 1, 3] \u2192 [[1, 2], [2, 3], [3, 4]]",
+     "args": [
+      [
+       4,
+       2,
+       1,
+       3
+      ]
+     ],
+     "expected": [
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       4
+      ]
+     ]
+    },
+    {
+     "id": 2,
+     "name": "Example 2",
+     "description": "arr = [1, 3, 6, 10, 15] \u2192 [[1, 3]]",
+     "args": [
+      [
+       1,
+       3,
+       6,
+       10,
+       15
+      ]
+     ],
+     "expected": [
+      [
+       1,
+       3
+      ]
+     ]
+    },
+    {
+     "id": 3,
+     "name": "Example 3",
+     "description": "arr = [3, 8, -10, 23, 19, -4, -14, 27] \u2192 [[-14, -10], [19, 23], [23, 27]]",
+     "args": [
+      [
+       3,
+       8,
+       -10,
+       23,
+       19,
+       -4,
+       -14,
+       27
+      ]
+     ],
+     "expected": [
+      [
+       -14,
+       -10
+      ],
+      [
+       19,
+       23
+      ],
+      [
+       23,
+       27
+      ]
+     ]
+    }
+   ],
+   "hidden_count": 0,
+   "perf_name": null,
+   "source": {
+    "site": "LeetCode",
+    "url": "https://leetcode.com/problems/minimum-absolute-difference/",
+    "title": "LeetCode 1200. Minimum Absolute Difference",
+    "found_via": {
+     "kind": "company-list",
+     "url": "https://github.com/liquidslr/leetcode-company-wise-problems/tree/main/PayPal",
+     "period": "all",
+     "frequency": 93.2,
+     "detail": "Tagged PayPal on LeetCode (all, frequency 93)"
+    }
+   }
+  },
+  {
+   "id": "lc-maximum-number-of-integers-to-choose-from-a-range-i",
+   "kind": "function",
+   "title": "Maximum Number of Integers to Choose From a Range I",
+   "tag": "LeetCode 2554 \u00b7 Medium",
+   "difficulty": "Medium",
+   "topics": [
+    "Array",
+    "Hash Table",
+    "Binary Search",
+    "Greedy",
+    "Sorting"
+   ],
+   "statement": "You are given an integer array \nbanned\n and two integers \nn\n and \nmaxSum\n. You are choosing some number of integers following the below rules:\n\n\u2022 \nThe chosen integers have to be in the range \n[1, n]\n.\n\n\u2022 \nEach integer can be chosen \nat most once\n.\n\n\u2022 \nThe chosen integers should not be in the array \nbanned\n.\n\n\u2022 \nThe sum of the chosen integers should not exceed \nmaxSum\n.\n\nReturn \nthe \nmaximum\n number of integers you can choose following the mentioned rules\n.\n\nExample 1:\n\nInput:\n banned = [1,6,5], n = 5, maxSum = 6\n\nOutput:\n 2\n\nExplanation:\n You can choose the integers 2 and 4.\n2 and 4 are from the range [1, 5], both did not appear in banned, and their sum is 6, which did not exceed maxSum.\n\nExample 2:\n\nInput:\n banned = [1,2,3,4,5,6,7], n = 8, maxSum = 1\n\nOutput:\n 0\n\nExplanation:\n You cannot choose any integer while following the mentioned conditions.\n\nExample 3:\n\nInput:\n banned = [11], n = 7, maxSum = 50\n\nOutput:\n 7\n\nExplanation:\n You can choose the integers 1, 2, 3, 4, 5, 6, and 7.\nThey are from the range [1, 7], all did not appear in banned, and their sum is 28, which did not exceed maxSum.\n\nConstraints:\n\n\u2022 \n1 <= banned.length <= 10\n^4\n\n\u2022 \n1 <= banned[i], n <= 10\n^4\n\n\u2022 \n1 <= maxSum <= 10\n^9",
+   "time_target": "",
+   "space_target": "",
+   "func_name": "maxCount",
+   "params": [
+    {
+     "name": "banned",
+     "type": "integer[]"
+    },
+    {
+     "name": "n",
+     "type": "integer"
+    },
+    {
+     "name": "maxSum",
+     "type": "integer"
+    }
+   ],
+   "return_type": "integer",
+   "languages": [
+    "python",
+    "javascript",
+    "typescript",
+    "java",
+    "cpp",
+    "go"
+   ],
+   "starter": {
+    "cpp": "class Solution {\npublic:\n    int maxCount(vector<int>& banned, int n, int maxSum) {\n        \n    }\n};",
+    "java": "class Solution {\n    public int maxCount(int[] banned, int n, int maxSum) {\n        \n    }\n}",
+    "python": "class Solution:\n    def maxCount(self, banned: list[int], n: int, maxSum: int) -> int:\n        ",
+    "javascript": "/**\n * @param {number[]} banned\n * @param {number} n\n * @param {number} maxSum\n * @return {number}\n */\nvar maxCount = function(banned, n, maxSum) {\n    \n};",
+    "typescript": "function maxCount(banned: number[], n: number, maxSum: number): number {\n    \n};",
+    "go": "func maxCount(banned []int, n int, maxSum int) int {\n    \n}"
+   },
+   "samples": [
+    {
+     "id": 1,
+     "name": "Example 1",
+     "description": "banned = [1, 6, 5], n = 5, maxSum = 6 \u2192 2",
+     "args": [
+      [
+       1,
+       6,
+       5
+      ],
+      5,
+      6
+     ],
+     "expected": 2
+    },
+    {
+     "id": 2,
+     "name": "Example 2",
+     "description": "banned = [1, 2, 3, 4, 5, 6, 7], n = 8, maxSum = 1 \u2192 0",
+     "args": [
+      [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7
+      ],
+      8,
+      1
+     ],
+     "expected": 0
+    },
+    {
+     "id": 3,
+     "name": "Example 3",
+     "description": "banned = [11], n = 7, maxSum = 50 \u2192 7",
+     "args": [
+      [
+       11
+      ],
+      7,
+      50
+     ],
+     "expected": 7
+    }
+   ],
+   "hidden_count": 0,
+   "perf_name": null,
+   "source": {
+    "site": "LeetCode",
+    "url": "https://leetcode.com/problems/maximum-number-of-integers-to-choose-from-a-range-i/",
+    "title": "LeetCode 2554. Maximum Number of Integers to Choose From a Range I",
+    "found_via": {
+     "kind": "company-list",
+     "url": "https://github.com/liquidslr/leetcode-company-wise-problems/tree/main/PayPal",
+     "period": "all",
+     "frequency": 76.9,
+     "detail": "Tagged PayPal on LeetCode (all, frequency 77)"
+    }
+   }
+  },
+  {
+   "id": "lc-count-array-pairs-divisible-by-k",
+   "kind": "function",
+   "title": "Count Array Pairs Divisible by K",
+   "tag": "LeetCode 2183 \u00b7 Hard",
+   "difficulty": "Hard",
+   "topics": [
+    "Array",
+    "Hash Table",
+    "Math",
+    "Counting",
+    "Number Theory",
+    "Euclidean Algorithm",
+    "Greatest Common Divisor"
+   ],
+   "statement": "Given a \n0-indexed\n integer array \nnums\n of length \nn\n and an integer \nk\n, return \nthe \nnumber of pairs\n\n(i, j)\n\nsuch that:\n\n\u2022 \n0 <= i < j <= n - 1\n\nand\n\n\u2022 \nnums[i] * nums[j]\n\nis divisible by\n\nk\n.\n\nExample 1:\n\nInput:\n nums = [1,2,3,4,5], k = 2\n\nOutput:\n 7\n\nExplanation:\n\nThe 7 pairs of indices whose corresponding products are divisible by 2 are\n(0, 1), (0, 3), (1, 2), (1, 3), (1, 4), (2, 3), and (3, 4).\nTheir products are 2, 4, 6, 8, 10, 12, and 20 respectively.\nOther pairs such as (0, 2) and (2, 4) have products 3 and 15 respectively, which are not divisible by 2. \n\nExample 2:\n\nInput:\n nums = [1,2,3,4], k = 5\n\nOutput:\n 0\n\nExplanation:\n There does not exist any pair of indices whose corresponding product is divisible by 5.\n\nConstraints:\n\n\u2022 \n1 <= nums.length <= 10\n^5\n\n\u2022 \n1 <= nums[i], k <= 10\n^5",
+   "time_target": "",
+   "space_target": "",
+   "func_name": "countPairs",
+   "params": [
+    {
+     "name": "nums",
+     "type": "integer[]"
+    },
+    {
+     "name": "k",
+     "type": "integer"
+    }
+   ],
+   "return_type": "long",
+   "languages": [
+    "python",
+    "javascript",
+    "typescript",
+    "java",
+    "cpp",
+    "go"
+   ],
+   "starter": {
+    "cpp": "class Solution {\npublic:\n    long long countPairs(vector<int>& nums, int k) {\n        \n    }\n};",
+    "java": "class Solution {\n    public long countPairs(int[] nums, int k) {\n        \n    }\n}",
+    "python": "class Solution:\n    def countPairs(self, nums: list[int], k: int) -> int:\n        ",
+    "javascript": "/**\n * @param {number[]} nums\n * @param {number} k\n * @return {number}\n */\nvar countPairs = function(nums, k) {\n    \n};",
+    "typescript": "function countPairs(nums: number[], k: number): number {\n    \n};",
+    "go": "func countPairs(nums []int, k int) int64 {\n    \n}"
+   },
+   "samples": [
+    {
+     "id": 1,
+     "name": "Example 1",
+     "description": "nums = [1, 2, 3, 4, 5], k = 2 \u2192 7",
+     "args": [
+      [
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      2
+     ],
+     "expected": 7
+    },
+    {
+     "id": 2,
+     "name": "Example 2",
+     "description": "nums = [1, 2, 3, 4], k = 5 \u2192 0",
+     "args": [
+      [
+       1,
+       2,
+       3,
+       4
+      ],
+      5
+     ],
+     "expected": 0
+    }
+   ],
+   "hidden_count": 0,
+   "perf_name": null,
+   "source": {
+    "site": "LeetCode",
+    "url": "https://leetcode.com/problems/count-array-pairs-divisible-by-k/",
+    "title": "LeetCode 2183. Count Array Pairs Divisible by K",
+    "found_via": {
+     "kind": "company-list",
+     "url": "https://github.com/liquidslr/leetcode-company-wise-problems/tree/main/PayPal",
+     "period": "all",
+     "frequency": 74.1,
+     "detail": "Tagged PayPal on LeetCode (all, frequency 74)"
+    }
+   }
+  }
+ ],
+ "count": 3,
+ "fetched_at": 1795101738
+}

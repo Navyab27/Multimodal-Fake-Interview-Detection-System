@@ -1,0 +1,84 @@
+{
+ "round": "cultural",
+ "company": "Netflix",
+ "role": "Machine Learning Engineer",
+ "values": [],
+ "values_url": "https://jobs.netflix.com/culture",
+ "search_engine": "duckduckgo",
+ "questions": [
+  {
+   "id": "cult-live-1-9c0cfb",
+   "title": "Cross-Department Collaboration",
+   "category": "Collaboration",
+   "prompt": "Give an example of a time you had to collaborate effectively with a team from a different department.",
+   "value": null,
+   "look_for": [
+    "Demonstrates effective communication across teams",
+    "Shows alignment of goals and mutual respect",
+    "Highlights overcoming silos to achieve outcome"
+   ],
+   "sampleAnswer": {
+    "situation": "In my last role as a software developer at a digital marketing firm, our development team was tasked with creating a new analytics tool. This tool was intended to provide in-depth customer engagement metrics. To ensure its effectiveness, we needed to collaborate closely with the marketing department, who were the end-users of this tool.",
+    "task": "My responsibility was not only to contribute to the development of the tool but also to ensure that it met the specific needs and expectations of the marketing team.",
+    "action": "To facilitate this collaboration, I initiated a series of joint meetings between the development and marketing teams. During these meetings, we discussed the marketing team's requirements and expectations in detail. I made sure to ask clarifying questions to fully understand their needs and to explain technical constraints and possibilities in a way that was accessible to non-technical team members. We decided to adopt an agile development approach, allowing for iterative feedback and adjustments. I also set up a shared communication channel for continuous dialogue and updates. My focus was on maintaining clear and open communication throughout the development process, ensuring that both teams were aligned on the goals and progress of the project.",
+    "result": "This collaborative approach proved highly effective. The marketing team's insights were invaluable in shaping the tool\u2019s functionality, and our iterative process allowed us to fine-tune features and interfaces in response to their feedback. The final product was well-received by the marketing team, significantly enhancing their workflow and data analysis capabilities. This experience underscored the importance of cross-departmental collaboration in developing software that truly meets user needs. It also honed my skills in translating technical concepts to non-technical audiences and reinforced the value of clear, continuous communication in collaborative projects."
+   },
+   "sample_source": "github",
+   "source": {
+    "site": "GitHub \u00b7 awesome-behavioral-interviews",
+    "url": "https://github.com/ashishps1/awesome-behavioral-interviews",
+    "title": "Behavioral interview question bank"
+   }
+  },
+  {
+   "id": "cult-live-2-a0df8d",
+   "title": "Decision-Making Under Uncertainty",
+   "category": "Decisiveness",
+   "prompt": "Tell me about a time when you had to make a decision without all the information you needed.",
+   "value": null,
+   "look_for": [
+    "Uses data and intuition to make timely decisions",
+    "Acknowledges trade-offs and potential risks",
+    "Shows learning from outcomes and adjusting"
+   ],
+   "sampleAnswer": {
+    "situation": "In my last role as a software developer at an e-commerce company, we were in the middle of a critical project to overhaul our online payment system. The deadline was tight due to upcoming regulatory changes. Midway through the project, we encountered a major challenge with one of our payment gateway integrations. The gateway provider was delayed in providing us with the necessary API documentation due to their internal issues.",
+    "task": "My task was to ensure the integration was completed on time, despite the lack of complete information from the gateway provider. We needed to move forward but had to do so cautiously to avoid any security or compliance issues.",
+    "action": "I first evaluated the partial information we had received to determine what could be reliably inferred about the missing parts. I then consulted with a senior colleague who had previous experience with similar integrations to gather insights based on their past projects. Based on this, I developed a hypothesis about how the missing parts of the API might function. To test this safely, I created a sandbox environment and developed a mock version of the API based on our best guesses. I also reached out to another payment gateway provider we had good relations with, to gain insights into industry-standard practices. Throughout this process, I kept our project manager and the rest of the team informed about the steps I was taking and the risks involved. We agreed to proceed cautiously, with the understanding that we might need to revise our approach once the full information was available.",
+    "result": "The mock integration worked well in our tests, and when we finally received the complete API documentation from the original provider, we found that our hypothesis was largely correct. We made some minor adjustments based on the full information and successfully completed the integration on time. This experience taught me the value of resourcefulness and careful risk assessment when making decisions with incomplete information. It also highlighted the importance of collaboration and leveraging available resources to navigate challenging situations."
+   },
+   "sample_source": "github",
+   "source": {
+    "site": "GitHub \u00b7 awesome-behavioral-interviews",
+    "url": "https://github.com/ashishps1/awesome-behavioral-interviews",
+    "title": "Behavioral interview question bank"
+   }
+  },
+  {
+   "id": "cult-live-3-f8292d",
+   "title": "Debugging Technical Challenges",
+   "category": "Problem Solving",
+   "prompt": "Give an example of a time you had to debug a challenging technical issue.",
+   "value": null,
+   "look_for": [
+    "Applies systematic root cause analysis",
+    "Utilizes appropriate tools and techniques",
+    "Communicates findings and preventive measures"
+   ],
+   "sampleAnswer": {
+    "situation": "While working as a software developer at a digital media company, our team faced a critical issue where our content management system (CMS) would sporadically crash, significantly disrupting the workflow of the content team.",
+    "task": "My task was to identify and resolve the root cause of these crashes. The challenge was heightened by the sporadic nature of the issue, which made it difficult to replicate and diagnose.",
+    "action": "I began by meticulously analyzing the system logs and error reports from each incident. Although this didn\u2019t immediately reveal the cause, it allowed me to rule out several potential issues. I then developed a hypothesis that the problem might be related to memory leaks in our application. To test this, I used a combination of profiling tools to monitor the application's memory usage over time and under various loads. After extensive testing, I discovered that under certain high-load conditions, our application was indeed running out of memory, causing the CMS to crash. I traced this back to a specific module in our code where objects were not being properly disposed of, leading to the memory leak. I refactored the problematic code to ensure proper memory management and conducted further tests to confirm the issue was resolved.",
+    "result": "After deploying the fix, we observed a significant drop in system crashes, and over the following weeks, the issue was completely resolved. This led to improved reliability of our CMS and a better workflow for the content team. From this experience, I learned the importance of systematic problem-solving and persistence in debugging, especially when faced with intermittent issues. It also highlighted the value of thorough testing and the effective use of diagnostic tools in software development."
+   },
+   "sample_source": "github",
+   "source": {
+    "site": "GitHub \u00b7 awesome-behavioral-interviews",
+    "url": "https://github.com/ashishps1/awesome-behavioral-interviews",
+    "title": "Behavioral interview question bank"
+   }
+  }
+ ],
+ "count": 3,
+ "fetched_at": 1795115984
+}

@@ -1,0 +1,197 @@
+{
+ "id": "lc-split-array-with-same-average",
+ "kind": "function",
+ "title": "Split Array With Same Average",
+ "tag": "LeetCode 805 \u00b7 Hard",
+ "difficulty": "Hard",
+ "topics": [
+  "Array",
+  "Hash Table",
+  "Math",
+  "Dynamic Programming",
+  "Bit Manipulation",
+  "Meet in the Middle",
+  "Bitmask"
+ ],
+ "statement": "You are given an integer array \nnums\n.\n\nYou should move each element of \nnums\n into one of the two arrays \nA\n and \nB\n such that \nA\n and \nB\n are non-empty, and \naverage(A) == average(B)\n.\n\nReturn \ntrue\n if it is possible to achieve that and \nfalse\n otherwise.\n\nNote\n that for an array \narr\n, \naverage(arr)\n is the sum of all the elements of \narr\n over the length of \narr\n.\n\nExample 1:\n\nInput:\n nums = [1,2,3,4,5,6,7,8]\n\nOutput:\n true\n\nExplanation:\n We can split the array into [1,4,5,8] and [2,3,6,7], and both of them have an average of 4.5.\n\nExample 2:\n\nInput:\n nums = [3,1]\n\nOutput:\n false\n\nConstraints:\n\n\u2022 \n1 <= nums.length <= 30\n\n\u2022 \n0 <= nums[i] <= 10\n^4",
+ "func_name": "splitArraySameAverage",
+ "params": [
+  {
+   "name": "nums",
+   "type": "integer[]"
+  }
+ ],
+ "return_type": "boolean",
+ "any_order": false,
+ "languages": [
+  "python",
+  "javascript",
+  "typescript",
+  "java",
+  "cpp",
+  "go"
+ ],
+ "starter": {
+  "cpp": "class Solution {\npublic:\n    bool splitArraySameAverage(vector<int>& nums) {\n        \n    }\n};",
+  "java": "class Solution {\n    public boolean splitArraySameAverage(int[] nums) {\n        \n    }\n}",
+  "python": "class Solution:\n    def splitArraySameAverage(self, nums: list[int]) -> bool:\n        ",
+  "javascript": "/**\n * @param {number[]} nums\n * @return {boolean}\n */\nvar splitArraySameAverage = function(nums) {\n    \n};",
+  "typescript": "function splitArraySameAverage(nums: number[]): boolean {\n    \n};",
+  "go": "func splitArraySameAverage(nums []int) bool {\n    \n}"
+ },
+ "cases": [
+  {
+   "id": 1,
+   "name": "Example 1",
+   "visible": true,
+   "description": "nums = [1, 2, 3, 4, 5, 6, 7, 8] \u2192 true",
+   "args": [
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   ],
+   "expected": true
+  },
+  {
+   "id": 2,
+   "name": "Example 2",
+   "visible": true,
+   "description": "nums = [3, 1] \u2192 false",
+   "args": [
+    [
+     3,
+     1
+    ]
+   ],
+   "expected": false
+  },
+  {
+   "id": 3,
+   "name": "Hidden 1",
+   "visible": false,
+   "description": "hidden",
+   "args": [
+    [
+     5
+    ]
+   ],
+   "expected": false
+  },
+  {
+   "id": 4,
+   "name": "Hidden 2",
+   "visible": false,
+   "description": "hidden",
+   "args": [
+    [
+     5,
+     5
+    ]
+   ],
+   "expected": true
+  },
+  {
+   "id": 5,
+   "name": "Hidden 3",
+   "visible": false,
+   "description": "hidden",
+   "args": [
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "expected": true
+  },
+  {
+   "id": 6,
+   "name": "Hidden 4",
+   "visible": false,
+   "description": "hidden",
+   "args": [
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   ],
+   "expected": true
+  },
+  {
+   "id": 7,
+   "name": "Hidden 5",
+   "visible": false,
+   "description": "hidden",
+   "args": [
+    [
+     1,
+     2,
+     3,
+     5,
+     7,
+     9,
+     11,
+     13
+    ]
+   ],
+   "expected": false
+  },
+  {
+   "id": 8,
+   "name": "Hidden 6",
+   "visible": false,
+   "description": "hidden",
+   "args": [
+    [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10
+    ]
+   ],
+   "expected": true
+  }
+ ],
+ "perf": null,
+ "time_target": "O(n * total_sum)  (worst\u2011case where tota",
+ "space_target": "O(n * total_sum)",
+ "source": {
+  "site": "LeetCode",
+  "url": "https://leetcode.com/problems/split-array-with-same-average/",
+  "title": "LeetCode 805. Split Array With Same Average",
+  "found_via": {
+   "kind": "role-topic",
+   "detail": "Data topics: Array, Hash Table, Math"
+  }
+ }
+}

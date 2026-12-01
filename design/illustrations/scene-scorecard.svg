@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="830" height="1000" viewBox="0 0 830 1000">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="0.3" y2="1"><stop offset="0" stop-color="#e8f7f0"/><stop offset="1" stop-color="#cfeee1"/></linearGradient>
+  <radialGradient id="bloom" cx="0.5" cy="0.45" r="0.6"><stop offset="0" stop-color="#ffffff" stop-opacity="0.55"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
+  <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="22" stdDeviation="26" flood-color="#4fae8a" flood-opacity="0.28"/></filter>
+  <filter id="softshadow" x="-30%" y="-50%" width="160%" height="220%"><feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#4fae8a" flood-opacity="0.22"/></filter>
+  <filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <filter id="bigglow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="14"/></filter>
+</defs>
+<rect width="100%" height="100%" fill="url(#bg)"/>
+<rect width="100%" height="100%" fill="url(#bloom)"/>
+<g transform="rotate(0 415.0 500.0)">
+  <defs><linearGradient id="g1" x1="0" y1="0" x2="0.4" y2="1">
+    <stop offset="0" stop-color="#ffffff" stop-opacity="0.9199999999999999"/>
+    <stop offset="1" stop-color="#ffffff" stop-opacity="0.72"/></linearGradient></defs>
+  <rect x="90" y="120" width="650" height="780" rx="50" fill="#4fae8a" opacity="0.10" filter="url(#shadow)"/>
+  <rect x="90" y="110" width="650" height="780" rx="50" fill="url(#g1)" stroke="#ffffff" stroke-opacity="0.95" stroke-width="3" filter="url(#shadow)"/>
+  <rect x="96" y="115" width="638" height="70" rx="44" fill="#ffffff" opacity="0.35"/>
+<path d="M225,400 A190,190 0 0 1 605,400" fill="none" stroke="#dcefe6" stroke-width="34" stroke-linecap="round"/><path d="M225,400 A190,190 0 0 1 575.4,298.2" fill="none" stroke="#5cc79b" stroke-width="34" stroke-linecap="round" filter="url(#glow)"/><text x="415" y="370" font-family="-apple-system, 'SF Pro Display', 'Helvetica Neue', Inter, Arial, sans-serif" font-size="120" font-weight="800" fill="#1f5a43" text-anchor="middle" opacity="1">82</text><text x="415" y="430" font-family="-apple-system, 'SF Pro Display', 'Helvetica Neue', Inter, Arial, sans-serif" font-size="30" font-weight="700" fill="#2f7a5c" text-anchor="middle" opacity="1">Final fit · Hire</text><text x="150" y="532" font-family="-apple-system, 'SF Pro Display', 'Helvetica Neue', Inter, Arial, sans-serif" font-size="28" font-weight="650" fill="#2f5d4b" text-anchor="start" opacity="1">Aptitude</text><rect x="320" y="510" width="340" height="28" rx="14.0" fill="#e3f3ec" opacity="1"/><rect x="320" y="510" width="255.0" height="28" rx="14.0" fill="#5cc79b" opacity="1"/><text x="150" y="617" font-family="-apple-system, 'SF Pro Display', 'Helvetica Neue', Inter, Arial, sans-serif" font-size="28" font-weight="650" fill="#2f5d4b" text-anchor="start" opacity="1">DSA</text><rect x="320" y="595" width="340" height="28" rx="14.0" fill="#e3f3ec" opacity="1"/><rect x="320" y="595" width="299.2" height="28" rx="14.0" fill="#5cc79b" opacity="1"/><text x="150" y="702" font-family="-apple-system, 'SF Pro Display', 'Helvetica Neue', Inter, Arial, sans-serif" font-size="28" font-weight="650" fill="#2f5d4b" text-anchor="start" opacity="1">Tech</text><rect x="320" y="680" width="340" height="28" rx="14.0" fill="#e3f3ec" opacity="1"/><rect x="320" y="680" width="272.0" height="28" rx="14.0" fill="#5cc79b" opacity="1"/><text x="150" y="787" font-family="-apple-system, 'SF Pro Display', 'Helvetica Neue', Inter, Arial, sans-serif" font-size="28" font-weight="650" fill="#2f5d4b" text-anchor="start" opacity="1">Culture</text><rect x="320" y="765" width="340" height="28" rx="14.0" fill="#e3f3ec" opacity="1"/><rect x="320" y="765" width="285.59999999999997" height="28" rx="14.0" fill="#5cc79b" opacity="1"/></g>
+</svg>

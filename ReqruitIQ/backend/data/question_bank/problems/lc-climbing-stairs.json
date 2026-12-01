@@ -1,0 +1,72 @@
+{
+ "id": "lc-climbing-stairs",
+ "kind": "function",
+ "title": "Climbing Stairs",
+ "tag": "LeetCode 70 \u00b7 Easy",
+ "difficulty": "Easy",
+ "topics": [
+  "Math",
+  "Dynamic Programming",
+  "Memoization"
+ ],
+ "statement": "You are climbing a staircase. It takes \nn\n steps to reach the top.\n\nEach time you can either climb \n1\n or \n2\n steps. In how many distinct ways can you climb to the top?\n\nExample 1:\n\nInput:\n n = 2\n\nOutput:\n 2\n\nExplanation:\n There are two ways to climb to the top.\n1. 1 step + 1 step\n2. 2 steps\n\nExample 2:\n\nInput:\n n = 3\n\nOutput:\n 3\n\nExplanation:\n There are three ways to climb to the top.\n1. 1 step + 1 step + 1 step\n2. 1 step + 2 steps\n3. 2 steps + 1 step\n\nConstraints:\n\n\u2022 \n1 <= n <= 45",
+ "func_name": "climbStairs",
+ "params": [
+  {
+   "name": "n",
+   "type": "integer"
+  }
+ ],
+ "return_type": "integer",
+ "any_order": false,
+ "languages": [
+  "python",
+  "javascript",
+  "typescript",
+  "java",
+  "cpp",
+  "go"
+ ],
+ "starter": {
+  "cpp": "class Solution {\npublic:\n    int climbStairs(int n) {\n        \n    }\n};",
+  "java": "class Solution {\n    public int climbStairs(int n) {\n        \n    }\n}",
+  "python": "class Solution:\n    def climbStairs(self, n: int) -> int:\n        ",
+  "javascript": "/**\n * @param {number} n\n * @return {number}\n */\nvar climbStairs = function(n) {\n    \n};",
+  "typescript": "function climbStairs(n: number): number {\n    \n};",
+  "go": "func climbStairs(n int) int {\n    \n}"
+ },
+ "cases": [
+  {
+   "id": 1,
+   "name": "Example 1",
+   "visible": true,
+   "description": "n = 2 \u2192 2",
+   "args": [
+    2
+   ],
+   "expected": 2
+  },
+  {
+   "id": 2,
+   "name": "Example 2",
+   "visible": true,
+   "description": "n = 3 \u2192 3",
+   "args": [
+    3
+   ],
+   "expected": 3
+  }
+ ],
+ "perf": null,
+ "time_target": "",
+ "space_target": "",
+ "source": {
+  "site": "LeetCode",
+  "url": "https://leetcode.com/problems/climbing-stairs/",
+  "title": "LeetCode 70. Climbing Stairs",
+  "found_via": {
+   "kind": "role-topic",
+   "detail": "Backend / Systems topics: Math, Dynamic Programming, Memoization"
+  }
+ }
+}

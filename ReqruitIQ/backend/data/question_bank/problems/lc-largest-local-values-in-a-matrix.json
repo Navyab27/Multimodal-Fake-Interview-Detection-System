@@ -1,0 +1,160 @@
+{
+ "id": "lc-largest-local-values-in-a-matrix",
+ "kind": "function",
+ "title": "Largest Local Values in a Matrix",
+ "tag": "LeetCode 2373 \u00b7 Easy",
+ "difficulty": "Easy",
+ "topics": [
+  "Array",
+  "Matrix"
+ ],
+ "statement": "You are given an \nn x n\n integer matrix \ngrid\n.\n\nGenerate an integer matrix \nmaxLocal\n of size \n(n - 2) x (n - 2)\n such that:\n\n\u2022 \nmaxLocal[i][j]\n is equal to the \nlargest\n value of the \n3 x 3\n matrix in \ngrid\n centered around row \ni + 1\n and column \nj + 1\n.\n\nIn other words, we want to find the largest value in every contiguous \n3 x 3\n matrix in \ngrid\n.\n\nReturn \nthe generated matrix\n.\n\nExample 1:\n\n[figure]\n\nInput:\n grid = [[9,9,8,1],[5,6,2,6],[8,2,6,4],[6,2,2,2]]\n\nOutput:\n [[9,9],[8,6]]\n\nExplanation:\n The diagram above shows the original matrix and the generated matrix.\nNotice that each value in the generated matrix corresponds to the largest value of a contiguous 3 x 3 matrix in grid.\n\nExample 2:\n\n[figure]\n\nInput:\n grid = [[1,1,1,1,1],[1,1,1,1,1],[1,1,2,1,1],[1,1,1,1,1],[1,1,1,1,1]]\n\nOutput:\n [[2,2,2],[2,2,2],[2,2,2]]\n\nExplanation:\n Notice that the 2 is contained within every contiguous 3 x 3 matrix in grid.\n\nConstraints:\n\n\u2022 \nn == grid.length == grid[i].length\n\n\u2022 \n3 <= n <= 100\n\n\u2022 \n1 <= grid[i][j] <= 100",
+ "func_name": "largestLocal",
+ "params": [
+  {
+   "name": "grid",
+   "type": "integer[][]"
+  }
+ ],
+ "return_type": "integer[][]",
+ "any_order": false,
+ "languages": [
+  "python",
+  "javascript",
+  "typescript",
+  "java",
+  "cpp",
+  "go"
+ ],
+ "starter": {
+  "cpp": "class Solution {\npublic:\n    vector<vector<int>> largestLocal(vector<vector<int>>& grid) {\n        \n    }\n};",
+  "java": "class Solution {\n    public int[][] largestLocal(int[][] grid) {\n        \n    }\n}",
+  "python": "class Solution:\n    def largestLocal(self, grid: list[list[int]]) -> list[list[int]]:\n        ",
+  "javascript": "/**\n * @param {number[][]} grid\n * @return {number[][]}\n */\nvar largestLocal = function(grid) {\n    \n};",
+  "typescript": "function largestLocal(grid: number[][]): number[][] {\n    \n};",
+  "go": "func largestLocal(grid [][]int) [][]int {\n    \n}"
+ },
+ "cases": [
+  {
+   "id": 1,
+   "name": "Example 1",
+   "visible": true,
+   "description": "grid = [[9, 9, 8, 1], [5, 6, 2, 6], [8, 2, 6, 4], [6, 2, 2, 2]] \u2192 [[9, 9], [8, 6]]",
+   "args": [
+    [
+     [
+      9,
+      9,
+      8,
+      1
+     ],
+     [
+      5,
+      6,
+      2,
+      6
+     ],
+     [
+      8,
+      2,
+      6,
+      4
+     ],
+     [
+      6,
+      2,
+      2,
+      2
+     ]
+    ]
+   ],
+   "expected": [
+    [
+     9,
+     9
+    ],
+    [
+     8,
+     6
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "name": "Example 2",
+   "visible": true,
+   "description": "grid = [[1, 1, 1, 1, 1], [1, 1, 1, 1, 1], [1, 1, 2, 1, 1], [1, 1, 1, 1, 1], \u2026 \u2192 [[2, 2, 2], [2, 2, 2], [2, 2, 2]]",
+   "args": [
+    [
+     [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      1,
+      1,
+      2,
+      1,
+      1
+     ],
+     [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      1,
+      1,
+      1,
+      1,
+      1
+     ]
+    ]
+   ],
+   "expected": [
+    [
+     2,
+     2,
+     2
+    ],
+    [
+     2,
+     2,
+     2
+    ],
+    [
+     2,
+     2,
+     2
+    ]
+   ]
+  }
+ ],
+ "perf": null,
+ "time_target": "",
+ "space_target": "",
+ "source": {
+  "site": "LeetCode",
+  "url": "https://leetcode.com/problems/largest-local-values-in-a-matrix/",
+  "title": "LeetCode 2373. Largest Local Values in a Matrix",
+  "found_via": {
+   "kind": "company-list",
+   "url": "https://github.com/liquidslr/leetcode-company-wise-problems/tree/main/OpenAI",
+   "period": "all",
+   "frequency": 56.9,
+   "detail": "Tagged OpenAI on LeetCode (all, frequency 57)"
+  }
+ }
+}

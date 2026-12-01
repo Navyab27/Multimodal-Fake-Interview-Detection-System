@@ -1,0 +1,90 @@
+{
+ "id": "lc-best-time-to-buy-and-sell-stock-iv",
+ "kind": "function",
+ "title": "Best Time to Buy and Sell Stock IV",
+ "tag": "LeetCode 188 \u00b7 Hard",
+ "difficulty": "Hard",
+ "topics": [
+  "Array",
+  "Dynamic Programming"
+ ],
+ "statement": "You are given an integer array \nprices\n where \nprices[i]\n is the price of a given stock on the \ni\n^th\n day, and an integer \nk\n.\n\nFind the maximum profit you can achieve. You may complete at most \nk\n transactions: i.e. you may buy at most \nk\n times and sell at most \nk\n times.\n\nNote:\n You may not engage in multiple transactions simultaneously (i.e., you must sell the stock before you buy again).\n\nExample 1:\n\nInput:\n k = 2, prices = [2,4,1]\n\nOutput:\n 2\n\nExplanation:\n Buy on day 1 (price = 2) and sell on day 2 (price = 4), profit = 4-2 = 2.\n\nExample 2:\n\nInput:\n k = 2, prices = [3,2,6,5,0,3]\n\nOutput:\n 7\n\nExplanation:\n Buy on day 2 (price = 2) and sell on day 3 (price = 6), profit = 6-2 = 4. Then buy on day 5 (price = 0) and sell on day 6 (price = 3), profit = 3-0 = 3.\n\nConstraints:\n\n\u2022 \n1 <= k <= 100\n\n\u2022 \n1 <= prices.length <= 1000\n\n\u2022 \n0 <= prices[i] <= 1000",
+ "func_name": "maxProfit",
+ "params": [
+  {
+   "name": "k",
+   "type": "integer"
+  },
+  {
+   "name": "prices",
+   "type": "integer[]"
+  }
+ ],
+ "return_type": "integer",
+ "any_order": false,
+ "languages": [
+  "python",
+  "javascript",
+  "typescript",
+  "java",
+  "cpp",
+  "go"
+ ],
+ "starter": {
+  "cpp": "class Solution {\npublic:\n    int maxProfit(int k, vector<int>& prices) {\n        \n    }\n};",
+  "java": "class Solution {\n    public int maxProfit(int k, int[] prices) {\n        \n    }\n}",
+  "python": "class Solution:\n    def maxProfit(self, k: int, prices: list[int]) -> int:\n        ",
+  "javascript": "/**\n * @param {number} k\n * @param {number[]} prices\n * @return {number}\n */\nvar maxProfit = function(k, prices) {\n    \n};",
+  "typescript": "function maxProfit(k: number, prices: number[]): number {\n    \n};",
+  "go": "func maxProfit(k int, prices []int) int {\n    \n}"
+ },
+ "cases": [
+  {
+   "id": 1,
+   "name": "Example 1",
+   "visible": true,
+   "description": "k = 2, prices = [2, 4, 1] \u2192 2",
+   "args": [
+    2,
+    [
+     2,
+     4,
+     1
+    ]
+   ],
+   "expected": 2
+  },
+  {
+   "id": 2,
+   "name": "Example 2",
+   "visible": true,
+   "description": "k = 2, prices = [3, 2, 6, 5, 0, 3] \u2192 7",
+   "args": [
+    2,
+    [
+     3,
+     2,
+     6,
+     5,
+     0,
+     3
+    ]
+   ],
+   "expected": 7
+  }
+ ],
+ "perf": null,
+ "time_target": "",
+ "space_target": "",
+ "source": {
+  "site": "LeetCode",
+  "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iv/",
+  "title": "LeetCode 188. Best Time to Buy and Sell Stock IV",
+  "found_via": {
+   "kind": "search",
+   "engine": "duckduckgo",
+   "url": "https://www.interviewsolver.com/interview-questions/google",
+   "title": "Google LeetCode & Coding Interview Questions | Interview Solver"
+  }
+ }
+}

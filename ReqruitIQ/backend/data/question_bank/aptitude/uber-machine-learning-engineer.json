@@ -1,0 +1,387 @@
+{
+ "round": "aptitude",
+ "company": "Uber",
+ "role": "Machine Learning Engineer",
+ "profile": "ML / AI",
+ "search_engine": "none",
+ "search_queries": [
+  "Uber Machine Learning Engineer aptitude test questions with answers",
+  "Uber placement paper aptitude questions indiabix"
+ ],
+ "questions": [
+  {
+   "id": "ib-2680",
+   "category": "ML / AI \u00b7 Artificial Intelligence",
+   "question": "A natural language generation program must decide:",
+   "options": [
+    {
+     "key": "A",
+     "text": "what to say"
+    },
+    {
+     "key": "B",
+     "text": "when to say something"
+    },
+    {
+     "key": "C",
+     "text": "why it is being used"
+    },
+    {
+     "key": "D",
+     "text": "both (a) and (b)"
+    },
+    {
+     "key": "E",
+     "text": "None of the above"
+    }
+   ],
+   "correctKey": "D",
+   "explanation": "No answer description is available. Let's discuss.",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/computer-science/artificial-intelligence/discussion-2680",
+    "title": "IndiaBix \u2014 ML / AI \u00b7 Artificial Intelligence"
+   }
+  },
+  {
+   "id": "ib-146",
+   "category": "Python \u00b7 Data Types",
+   "question": "What will be the result of the following code snippet? my_dict = {'a': 1, 'b': 2, 'c': 3} result = my_dict.keys() print(result)",
+   "options": [
+    {
+     "key": "A",
+     "text": "{'a', 'b', 'c'}"
+    },
+    {
+     "key": "B",
+     "text": "['a', 'b', 'c']"
+    },
+    {
+     "key": "C",
+     "text": "dict_keys(['a', 'b', 'c'])"
+    },
+    {
+     "key": "D",
+     "text": "Error"
+    }
+   ],
+   "correctKey": "C",
+   "explanation": "The keys() method in Python returns a view object that displays a list of all the keys in the dictionary. In this case, it will return a view object containing the keys 'a' , 'b' , and 'c' . When printed, it shows as dict_keys(['a', 'b', 'c']) . This is a view object, not a list, but it behaves similarly in many situations.",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/python-programming/data-types/discussion-146",
+    "title": "IndiaBix \u2014 Python \u00b7 Data Types"
+   }
+  },
+  {
+   "id": "ib-135",
+   "category": "DBMS \u00b7 Normalization",
+   "question": "Read-only databases are ________ updated.",
+   "options": [
+    {
+     "key": "A",
+     "text": "always"
+    },
+    {
+     "key": "B",
+     "text": "commonly"
+    },
+    {
+     "key": "C",
+     "text": "seldom"
+    },
+    {
+     "key": "D",
+     "text": "never"
+    }
+   ],
+   "correctKey": "D",
+   "explanation": "No answer description is available. Let's discuss.",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/database/database-design-using-normalization/discussion-135",
+    "title": "IndiaBix \u2014 DBMS \u00b7 Normalization"
+   }
+  },
+  {
+   "id": "ib-821",
+   "category": "Quantitative Aptitude \u00b7 Time & Work",
+   "question": "A can do a work in 15 days and B in 20 days. If they work on it together for 4 days, then the fraction of the work that is left is :",
+   "options": [
+    {
+     "key": "A",
+     "text": "1/4"
+    },
+    {
+     "key": "B",
+     "text": "1/10"
+    },
+    {
+     "key": "C",
+     "text": "7/15"
+    },
+    {
+     "key": "D",
+     "text": "8/15"
+    }
+   ],
+   "correctKey": "D",
+   "explanation": "1/15 1/20 (A + B)'s 1 day's work = 1 + 1 = 7 . 15 20 60 (A + B)'s 4 day's work = 7 x 4 = 7 . 60 15 Therefore, Remaining work = 1 - 7 = 8 . 15 15",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/aptitude/time-and-work/discussion-821",
+    "title": "IndiaBix \u2014 Quantitative Aptitude \u00b7 Time & Work"
+   }
+  },
+  {
+   "id": "ib-177",
+   "category": "Data Interpretation \u00b7 Table Charts",
+   "question": "The percentage of candidates selected from U.P over those qualified from U.P is highest in the year?",
+   "options": [
+    {
+     "key": "A",
+     "text": "1997"
+    },
+    {
+     "key": "B",
+     "text": "1998"
+    },
+    {
+     "key": "C",
+     "text": "1999"
+    },
+    {
+     "key": "D",
+     "text": "2001"
+    }
+   ],
+   "correctKey": "B",
+   "explanation": "The percentages of candidates selected from U.P. over those qualified from U.P. during different years are: For 1997 = 78 x 100 % = 10.83%. 720 For 1998 = 85 x 100 % = 13.71%. 620 For 1999 = 48 x 100 % = 12%. 400 For 2000 = 70 x 100 % = 10.77%. 650 For 2001 = 80 x 100 % = 8.42%. 950 Clearly, this percentage is highest for the year 1998.",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/data-interpretation/table-charts/discussion-177",
+    "title": "IndiaBix \u2014 Data Interpretation \u00b7 Table Charts"
+   }
+  },
+  {
+   "id": "ib-697",
+   "category": "Quantitative Aptitude \u00b7 Probability",
+   "question": "Two cards are drawn together from a pack of 52 cards. The probability that one is a spade and one is a heart, is:",
+   "options": [
+    {
+     "key": "A",
+     "text": "3/20"
+    },
+    {
+     "key": "B",
+     "text": "29/34"
+    },
+    {
+     "key": "C",
+     "text": "47/100"
+    },
+    {
+     "key": "D",
+     "text": "13/102"
+    }
+   ],
+   "correctKey": "D",
+   "explanation": "Let S be the sample space. (52 x 51)/(2 x 1) Let E = event of getting 1 spade and 1 heart. n (E) = number of ways of choosing 1 spade out of 13 and 1 heart out of 13 = ( 13 C 1 x 13 C 1 ) = (13 x 13) = 169. P(E) = n (E) = 169 = 13 . n (S) 1326 102",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/aptitude/probability/discussion-697",
+    "title": "IndiaBix \u2014 Quantitative Aptitude \u00b7 Probability"
+   }
+  },
+  {
+   "id": "ib-324",
+   "category": "Quantitative Aptitude \u00b7 Profit & Loss",
+   "question": "Alfred buys an old scooter for Rs. 4700 and spends Rs. 800 on its repairs. If he sells the scooter for Rs. 5800, his gain percent is:",
+   "options": [
+    {
+     "key": "A",
+     "text": "4/7"
+    },
+    {
+     "key": "B",
+     "text": "5/11"
+    },
+    {
+     "key": "C",
+     "text": "10%"
+    },
+    {
+     "key": "D",
+     "text": "12%"
+    }
+   ],
+   "correctKey": "B",
+   "explanation": "Cost Price (C.P.) = Rs. (4700 + 800) = Rs. 5500. Selling Price (S.P.) = Rs. 5800. Gain = (S.P.) - (C.P.) = Rs.(5800 - 5500) = Rs. 300. Gain % = 300 x 100 % = 5 5 % 5500 11",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/aptitude/profit-and-loss/discussion-324",
+    "title": "IndiaBix \u2014 Quantitative Aptitude \u00b7 Profit & Loss"
+   }
+  },
+  {
+   "id": "ib-678",
+   "category": "Quantitative Aptitude \u00b7 Permutation & Combination",
+   "question": "In how many different ways can the letters of the word 'CORPORATION' be arranged so that the vowels always come together?",
+   "options": [
+    {
+     "key": "A",
+     "text": "810"
+    },
+    {
+     "key": "B",
+     "text": "1440"
+    },
+    {
+     "key": "C",
+     "text": "2880"
+    },
+    {
+     "key": "D",
+     "text": "50400"
+    },
+    {
+     "key": "E",
+     "text": "5760"
+    }
+   ],
+   "correctKey": "D",
+   "explanation": "In the word 'CORPORATION', we treat the vowels OOAIO as one letter. Thus, we have CRPRTN (OOAIO). This has 7 (6 + 1) letters of which R occurs 2 times and the rest are different. 7!/2! Now, 5 vowels in which O occurs 3 times and the rest are different, can be arranged 5!/3! Required number of ways = (2520 x 20) = 50400. Video Explanation: https://youtu.be/o3fwMoB0duw",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/aptitude/permutation-and-combination/discussion-678",
+    "title": "IndiaBix \u2014 Quantitative Aptitude \u00b7 Permutation & Combination"
+   }
+  },
+  {
+   "id": "ib-2686",
+   "category": "ML / AI \u00b7 Artificial Intelligence",
+   "question": "Who is considered to be the \"father\" of artificial intelligence?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Fisher Ada"
+    },
+    {
+     "key": "B",
+     "text": "John McCarthy"
+    },
+    {
+     "key": "C",
+     "text": "Allen Newell"
+    },
+    {
+     "key": "D",
+     "text": "Alan Turning"
+    },
+    {
+     "key": "E",
+     "text": "None of the above"
+    }
+   ],
+   "correctKey": "B",
+   "explanation": "No answer description is available. Let's discuss.",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/computer-science/artificial-intelligence/discussion-2686",
+    "title": "IndiaBix \u2014 ML / AI \u00b7 Artificial Intelligence"
+   }
+  },
+  {
+   "id": "ib-141",
+   "category": "Python \u00b7 Data Types",
+   "question": "What will be the output of the following code snippet? my_list = [4, 2, 7, 1, 9] result = sorted(my_list) print(result)",
+   "options": [
+    {
+     "key": "A",
+     "text": "[1, 2, 4, 7, 9]"
+    },
+    {
+     "key": "B",
+     "text": "[9, 7, 4, 2, 1]"
+    },
+    {
+     "key": "C",
+     "text": "True"
+    },
+    {
+     "key": "D",
+     "text": "False"
+    }
+   ],
+   "correctKey": "A",
+   "explanation": "The sorted() function in Python returns a new sorted list from the elements of the given iterable, in this case, the list my_list . So, the elements of my_list will be sorted in ascending order, and the sorted list [1, 2, 4, 7, 9] will be printed.",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/python-programming/data-types/discussion-141",
+    "title": "IndiaBix \u2014 Python \u00b7 Data Types"
+   }
+  },
+  {
+   "id": "ib-130",
+   "category": "DBMS \u00b7 Normalization",
+   "question": "Needing to assess the validity of assumed referential integrity constraints on foreign keys is a(n) ________ of normalization.",
+   "options": [
+    {
+     "key": "A",
+     "text": "advantage"
+    },
+    {
+     "key": "B",
+     "text": "disadvantage"
+    },
+    {
+     "key": "C",
+     "text": "either an advantage or disadvantage"
+    },
+    {
+     "key": "D",
+     "text": "neither an advantage nor disadvantage"
+    }
+   ],
+   "correctKey": "D",
+   "explanation": "No answer description is available. Let's discuss.",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/database/database-design-using-normalization/discussion-130",
+    "title": "IndiaBix \u2014 DBMS \u00b7 Normalization"
+   }
+  },
+  {
+   "id": "ib-400",
+   "category": "Quantitative Aptitude \u00b7 Time & Work",
+   "question": "A is thrice as good as workman as B and therefore is able to finish a job in 60 days less than B. Working together, they can do it in:",
+   "options": [
+    {
+     "key": "A",
+     "text": "20 days"
+    },
+    {
+     "key": "B",
+     "text": "1/2"
+    },
+    {
+     "key": "C",
+     "text": "25 days"
+    },
+    {
+     "key": "D",
+     "text": "30 days"
+    }
+   ],
+   "correctKey": "B",
+   "explanation": "Ratio of times taken by A and B = 1 : 3. The time difference is (3 - 1) 2 days while B take 3 days and A takes 1 day. If difference of time is 2 days, B takes 3 days. 3/2 So, A takes 30 days to do the work. 1/30 1/90 (A + B)'s 1 day's work = 1 + 1 = 4 = 2 30 90 90 45 A and B together can do the work in 45 = 22 1 days. 2 2",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/aptitude/time-and-work/discussion-400",
+    "title": "IndiaBix \u2014 Quantitative Aptitude \u00b7 Time & Work"
+   }
+  }
+ ],
+ "count": 12,
+ "fetched_at": 1795083827
+}

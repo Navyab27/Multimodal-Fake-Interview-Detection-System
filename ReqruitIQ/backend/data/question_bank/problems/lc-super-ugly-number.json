@@ -1,0 +1,192 @@
+{
+ "id": "lc-super-ugly-number",
+ "kind": "function",
+ "title": "Super Ugly Number",
+ "tag": "LeetCode 313 \u00b7 Medium",
+ "difficulty": "Medium",
+ "topics": [
+  "Array",
+  "Math",
+  "Dynamic Programming"
+ ],
+ "statement": "A \nsuper ugly number\n is a positive integer whose prime factors are in the array \nprimes\n.\n\nGiven an integer \nn\n and an array of integers \nprimes\n, return \nthe\n\nn\n^th\n\nsuper ugly number\n.\n\nThe \nn\n^th\n\nsuper ugly number\n is \nguaranteed\n to fit in a \n32-bit\n signed integer.\n\nExample 1:\n\nInput:\n n = 12, primes = [2,7,13,19]\n\nOutput:\n 32\n\nExplanation:\n [1,2,4,7,8,13,14,16,19,26,28,32] is the sequence of the first 12 super ugly numbers given primes = [2,7,13,19].\n\nExample 2:\n\nInput:\n n = 1, primes = [2,3,5]\n\nOutput:\n 1\n\nExplanation:\n 1 has no prime factors, therefore all of its prime factors are in the array primes = [2,3,5].\n\nConstraints:\n\n\u2022 \n1 <= n <= 10\n^5\n\n\u2022 \n1 <= primes.length <= 100\n\n\u2022 \n2 <= primes[i] <= 1000\n\n\u2022 \nprimes[i]\n is \nguaranteed\n to be a prime number.\n\n\u2022 \nAll the values of \nprimes\n are \nunique\n and sorted in \nascending order\n.",
+ "func_name": "nthSuperUglyNumber",
+ "params": [
+  {
+   "name": "n",
+   "type": "integer"
+  },
+  {
+   "name": "primes",
+   "type": "integer[]"
+  }
+ ],
+ "return_type": "integer",
+ "any_order": false,
+ "languages": [
+  "python",
+  "javascript",
+  "typescript",
+  "java",
+  "cpp",
+  "go"
+ ],
+ "starter": {
+  "cpp": "class Solution {\npublic:\n    int nthSuperUglyNumber(int n, vector<int>& primes) {\n        \n    }\n};",
+  "java": "class Solution {\n    public int nthSuperUglyNumber(int n, int[] primes) {\n        \n    }\n}",
+  "python": "class Solution:\n    def nthSuperUglyNumber(self, n: int, primes: list[int]) -> int:\n        ",
+  "javascript": "/**\n * @param {number} n\n * @param {number[]} primes\n * @return {number}\n */\nvar nthSuperUglyNumber = function(n, primes) {\n    \n};",
+  "typescript": "function nthSuperUglyNumber(n: number, primes: number[]): number {\n    \n};",
+  "go": "func nthSuperUglyNumber(n int, primes []int) int {\n    \n}"
+ },
+ "cases": [
+  {
+   "id": 1,
+   "name": "Example 1",
+   "visible": true,
+   "description": "n = 12, primes = [2, 7, 13, 19] \u2192 32",
+   "args": [
+    12,
+    [
+     2,
+     7,
+     13,
+     19
+    ]
+   ],
+   "expected": 32
+  },
+  {
+   "id": 2,
+   "name": "Example 2",
+   "visible": true,
+   "description": "n = 1, primes = [2, 3, 5] \u2192 1",
+   "args": [
+    1,
+    [
+     2,
+     3,
+     5
+    ]
+   ],
+   "expected": 1
+  },
+  {
+   "id": 3,
+   "name": "Hidden 1",
+   "visible": false,
+   "description": "hidden",
+   "args": [
+    1,
+    [
+     2
+    ]
+   ],
+   "expected": 1
+  },
+  {
+   "id": 4,
+   "name": "Hidden 2",
+   "visible": false,
+   "description": "hidden",
+   "args": [
+    10,
+    [
+     2,
+     3,
+     5
+    ]
+   ],
+   "expected": 12
+  },
+  {
+   "id": 5,
+   "name": "Hidden 3",
+   "visible": false,
+   "description": "hidden",
+   "args": [
+    15,
+    [
+     7,
+     13
+    ]
+   ],
+   "expected": 16807
+  },
+  {
+   "id": 6,
+   "name": "Hidden 4",
+   "visible": false,
+   "description": "hidden",
+   "args": [
+    100,
+    [
+     2,
+     3,
+     5,
+     7,
+     11,
+     13,
+     17,
+     19,
+     23,
+     29,
+     31,
+     37,
+     41,
+     43,
+     47,
+     53,
+     59,
+     61,
+     67,
+     71
+    ]
+   ],
+   "expected": 108
+  },
+  {
+   "id": 7,
+   "name": "Hidden 5",
+   "visible": false,
+   "description": "hidden",
+   "args": [
+    5000,
+    [
+     2,
+     997
+    ]
+   ],
+   "expected": 2196916201408534081249990788711349378393555733378876127625607997024316342419444089464593317888
+  },
+  {
+   "id": 8,
+   "name": "Hidden 6",
+   "visible": false,
+   "description": "hidden",
+   "args": [
+    100000,
+    [
+     2,
+     3,
+     5,
+     7,
+     11
+    ]
+   ],
+   "expected": 240169643406000
+  }
+ ],
+ "perf": null,
+ "time_target": "O(n * k) where k = len(primes)",
+ "space_target": "O(n + k)",
+ "source": {
+  "site": "LeetCode",
+  "url": "https://leetcode.com/problems/super-ugly-number/",
+  "title": "LeetCode 313. Super Ugly Number",
+  "found_via": {
+   "kind": "role-topic",
+   "detail": "Backend / Systems topics: Array, Math, Dynamic Programming"
+  }
+ }
+}

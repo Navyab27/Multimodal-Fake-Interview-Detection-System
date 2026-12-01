@@ -1,0 +1,137 @@
+{
+ "round": "cultural",
+ "company": "Google",
+ "role": "Machine Learning Engineer",
+ "values": [
+  {
+   "name": "Focus on the user and all else will follow",
+   "description": "Prioritize user experience above all else in every decision."
+  },
+  {
+   "name": "It\u2019s best to do one thing really, really well",
+   "description": "Concentrate on excelling at a single core mission and continuously improve it."
+  },
+  {
+   "name": "Fast is better than slow",
+   "description": "Strive for speed and efficiency in all products and processes."
+  },
+  {
+   "name": "Democracy on the web works",
+   "description": "Embrace open collaboration and collective decision\u2011making to improve outcomes."
+  },
+  {
+   "name": "You don\u2019t need to be at your desk to need an answer",
+   "description": "Build solutions that work anytime, anywhere, supporting mobile and remote access."
+  },
+  {
+   "name": "You can make money without doing evil",
+   "description": "Conduct business ethically, ensuring ads are relevant, transparent, and non\u2011deceptive."
+  },
+  {
+   "name": "There\u2019s always more information out there",
+   "description": "Continuously seek and surface new information to serve users better."
+  },
+  {
+   "name": "The need for information crosses all borders",
+   "description": "Make information accessible globally across languages and cultures."
+  },
+  {
+   "name": "You can be serious without a suit",
+   "description": "Maintain a casual, fun, and inclusive work environment while delivering serious results."
+  },
+  {
+   "name": "Great just isn\u2019t good enough",
+   "description": "Never settle; constantly push for innovation and higher standards."
+  }
+ ],
+ "values_url": "https://about.google/philosophy/",
+ "search_engine": "none",
+ "questions": [
+  {
+   "id": "cult-live-1-1f7004",
+   "title": "Inclusive product design",
+   "category": "Focus on the user and all else will follow",
+   "prompt": "How would you design/test a product to make sure its diverse/inclusive to all users?",
+   "value": {
+    "name": "Focus on the user and all else will follow",
+    "description": "Prioritize user experience above all else in every decision.",
+    "source_url": "https://about.google/philosophy/"
+   },
+   "look_for": [
+    "Shows deep empathy for diverse user groups and explains concrete methods to test inclusivity",
+    "Demonstrates decisions driven first by user impact rather than technical convenience",
+    "Mentions iterating based on user feedback to continuously improve the experience"
+   ],
+   "sampleAnswer": {
+    "situation": "In my previous role at a software development company, we were creating a new health and fitness app. Early in the design phase, it became apparent that our initial user interface and content did not adequately address the diverse needs and experiences of all potential users, including those with disabilities and from various cultural backgrounds.",
+    "task": "My task was to lead the effort in redesigning and testing the app to ensure it was inclusive and accessible to a broad user base, including people with different abilities and from diverse cultural backgrounds.",
+    "action": "To address this, I initiated a comprehensive review of our design and development process. I advocated for and implemented the following actions: User Research: Conducted extensive user research to understand the needs and preferences of a diverse user group. This included surveys, interviews, and focus groups with participants of varied ages, abilities, and cultural backgrounds.",
+    "result": "The revised app received positive feedback for its inclusivity and user-friendly design. Users particularly appreciated features such as adjustable text sizes, high-contrast color schemes, and culturally diverse content. This approach not only broadened our market reach but also positively impacted our brand image. The project taught me the importance of empathy in design, the value of diverse perspectives in developing products, and the need for ongoing user engagement to create truly inclusive software solutions."
+   },
+   "sample_source": "github",
+   "source": {
+    "site": "GitHub \u00b7 awesome-behavioral-interviews",
+    "url": "https://github.com/ashishps1/awesome-behavioral-interviews",
+    "title": "Behavioral interview question bank"
+   }
+  },
+  {
+   "id": "cult-live-2-1cb172",
+   "title": "Deliver under tight deadline",
+   "category": "Fast is better than slow",
+   "prompt": "Describe a time when you delivered a project under a tight deadline.",
+   "value": {
+    "name": "Fast is better than slow",
+    "description": "Strive for speed and efficiency in all products and processes.",
+    "source_url": "https://about.google/philosophy/"
+   },
+   "look_for": [
+    "Prioritizes tasks ruthlessly and eliminates unnecessary steps to accelerate delivery",
+    "Maintains high quality and correctness despite speed pressure",
+    "Reflects on the rapid rollout to identify speed\u2011up opportunities for future work"
+   ],
+   "sampleAnswer": {
+    "situation": "In my previous role as a software developer at a fintech company, we were tasked with developing a new feature for our mobile banking app. This feature was crucial for an upcoming regulatory compliance deadline, and we had a very tight timeframe to get it live.",
+    "task": "My responsibility was to lead the development of this feature, ensuring it met all regulatory requirements and was delivered on time. The deadline was critical, and there was no room for extension due to the regulatory nature of the project.",
+    "action": "To manage this challenge, I first conducted a thorough planning session with my team to outline the scope and break down the project into smaller, manageable tasks. I then prioritized these tasks based on their importance and dependencies. Recognizing the tight deadline, I implemented agile development practices, with daily stand-up meetings to track progress and identify any blockers early. I also coordinated closely with the compliance and testing teams to ensure that the feature met all necessary regulations and quality standards. To maximize productivity, I encouraged the team to focus on core functionality first and tackle nice-to-have features only if time permitted.",
+    "result": "Through diligent work and effective team coordination, we completed the development ahead of schedule, which gave us extra time for thorough testing and quality assurance. The feature was successfully launched within the deadline and met all the regulatory requirements. The successful delivery under a tight deadline was well-received by the management and appreciated by the compliance team. This experience reinforced the importance of strategic planning, agile methodologies, and clear communication in successfully managing and delivering projects under tight deadlines."
+   },
+   "sample_source": "github",
+   "source": {
+    "site": "GitHub \u00b7 awesome-behavioral-interviews",
+    "url": "https://github.com/ashishps1/awesome-behavioral-interviews",
+    "title": "Behavioral interview question bank"
+   }
+  },
+  {
+   "id": "cult-live-3-1743de",
+   "title": "Motivate & collaborate team",
+   "category": "Democracy on the web works",
+   "prompt": "Describe a time when you needed to motivate a group of individuals or encourage collaboration during a particular project.",
+   "value": {
+    "name": "Democracy on the web works",
+    "description": "Embrace open collaboration and collective decision\u2011making to improve outcomes.",
+    "source_url": "https://about.google/philosophy/"
+   },
+   "look_for": [
+    "Creates an environment where every voice is heard and contributions are valued",
+    "Facilitates open discussion to reach consensus while keeping the project moving",
+    "Encourages cross\u2011functional collaboration and shared ownership of outcomes"
+   ],
+   "sampleAnswer": {
+    "situation": "At my previous job as a software developer in a mid-sized tech company, we were tasked with a project to develop a new feature for our software product. The project was challenging due to its tight deadline and the innovative nature of the feature, which required learning new technologies.",
+    "task": "As the project lead, my task was not only to ensure the timely and successful delivery of the feature but also to keep my team motivated and encourage collaboration among members who had varying levels of expertise with the new technologies.",
+    "action": "I took several steps to motivate the team and foster collaboration: Kickoff Meeting: I organized an initial kickoff meeting to outline the project\u2019s importance and our collective goals, emphasizing how each team member\u2019s contribution was vital to the project's success.",
+    "result": "These strategies led to a high level of team engagement and collaboration. The skill-sharing sessions were particularly effective, as they not only helped in upskilling the team but also fostered a sense of camaraderie. We successfully completed the project two days ahead of the deadline. The feature was well-received by users, contributing to a 10% increase in user engagement with our software. This experience taught me the importance of understanding and leveraging individual team members' strengths, the power of effective communication and recognition in team motivation, and the value of fostering a collaborative team environment."
+   },
+   "sample_source": "github",
+   "source": {
+    "site": "GitHub \u00b7 awesome-behavioral-interviews",
+    "url": "https://github.com/ashishps1/awesome-behavioral-interviews",
+    "title": "Behavioral interview question bank"
+   }
+  }
+ ],
+ "count": 3,
+ "fetched_at": 1795234199
+}

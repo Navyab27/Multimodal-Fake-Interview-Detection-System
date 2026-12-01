@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1290" height="1000" viewBox="0 0 1290 1000">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="0.3" y2="1"><stop offset="0" stop-color="#e9eeff"/><stop offset="1" stop-color="#cfd8ff"/></linearGradient>
+  <radialGradient id="bloom" cx="0.5" cy="0.45" r="0.6"><stop offset="0" stop-color="#ffffff" stop-opacity="0.55"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
+  <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="22" stdDeviation="26" flood-color="#6b78e0" flood-opacity="0.28"/></filter>
+  <filter id="softshadow" x="-30%" y="-50%" width="160%" height="220%"><feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#6b78e0" flood-opacity="0.22"/></filter>
+  <filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <filter id="bigglow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="14"/></filter>
+</defs>
+<rect width="100%" height="100%" fill="url(#bg)"/>
+<rect width="100%" height="100%" fill="url(#bloom)"/>
+<g transform="rotate(0 645.0 470.0)">
+  <defs><linearGradient id="g1" x1="0" y1="0" x2="0.4" y2="1">
+    <stop offset="0" stop-color="#ffffff" stop-opacity="0.9199999999999999"/>
+    <stop offset="1" stop-color="#ffffff" stop-opacity="0.72"/></linearGradient></defs>
+  <rect x="130" y="170" width="1030" height="620" rx="46" fill="#6b78e0" opacity="0.10" filter="url(#shadow)"/>
+  <rect x="130" y="160" width="1030" height="620" rx="46" fill="url(#g1)" stroke="#ffffff" stroke-opacity="0.95" stroke-width="3" filter="url(#shadow)"/>
+  <rect x="136" y="165" width="1018" height="70" rx="40" fill="#ffffff" opacity="0.35"/>
+<rect x="165" y="195" width="960" height="360" rx="26" fill="#2b2f55"/><rect x="215" y="240" width="380" height="20" rx="10.0" fill="#8fa0ff" opacity="0.9"/><rect x="255" y="298" width="520" height="20" rx="10.0" fill="#c9d0ff" opacity="0.9"/><rect x="255" y="356" width="300" height="20" rx="10.0" fill="#ffd28a" opacity="0.9"/><rect x="255" y="414" width="460" height="20" rx="10.0" fill="#c9d0ff" opacity="0.9"/><rect x="215" y="472" width="240" height="20" rx="10.0" fill="#8ee0b8" opacity="0.9"/><path d="M1022.75,250.75 L1003.5,270 L1022.75,289.25" fill="none" stroke="#8fa0ff" stroke-width="7.0" stroke-linecap="round" stroke-linejoin="round"/><path d="M1047.25,250.75 L1066.5,270 L1047.25,289.25" fill="none" stroke="#8fa0ff" stroke-width="7.0" stroke-linecap="round" stroke-linejoin="round"/><rect x="170" y="600" width="486.24" height="60.8" rx="30.4" fill="#d8f5e6" stroke="#ffffff" stroke-width="3" filter="url(#softshadow)"/><circle cx="200" cy="630.4" r="10.24" fill="#34c77b" filter="url(#glow)"/><text x="220" y="641.92" font-family="-apple-system, 'SF Pro Display', 'Helvetica Neue', Inter, Arial, sans-serif" font-size="32" font-weight="700" fill="#1f7a52" text-anchor="start" opacity="1">All tests passed · 9/9</text><rect x="170" y="690" width="251.84000000000003" height="53.199999999999996" rx="26.599999999999998" fill="#ffffff" stroke="#ffffff" stroke-width="3" filter="url(#softshadow)"/><text x="194" y="726.6800000000001" font-family="-apple-system, 'SF Pro Display', 'Helvetica Neue', Inter, Arial, sans-serif" font-size="28" font-weight="700" fill="#3d4380" text-anchor="start" opacity="1">O(n) · Python</text></g><circle cx="1060" cy="660" r="80" fill="#34c77b" filter="url(#shadow)"/><circle cx="1060" cy="660" r="60.0" fill="#34c77b"/><path d="M1033.0,660 L1054.0,681.0 L1090.0,639.0" fill="none" stroke="#ffffff" stroke-width="13.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

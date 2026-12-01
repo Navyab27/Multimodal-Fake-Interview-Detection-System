@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1410" height="1000" viewBox="0 0 1410 1000">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="0.3" y2="1"><stop offset="0" stop-color="#f3eefd"/><stop offset="1" stop-color="#e4dafb"/></linearGradient>
+  <radialGradient id="bloom" cx="0.5" cy="0.45" r="0.6"><stop offset="0" stop-color="#ffffff" stop-opacity="0.55"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
+  <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="22" stdDeviation="26" flood-color="#8b6fd6" flood-opacity="0.28"/></filter>
+  <filter id="softshadow" x="-30%" y="-50%" width="160%" height="220%"><feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#8b6fd6" flood-opacity="0.22"/></filter>
+  <filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <filter id="bigglow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="14"/></filter>
+</defs>
+<rect width="100%" height="100%" fill="url(#bg)"/>
+<rect width="100%" height="100%" fill="url(#bloom)"/>
+<g transform="rotate(0 390.0 450.0)">
+  <defs><linearGradient id="g1" x1="0" y1="0" x2="0.4" y2="1">
+    <stop offset="0" stop-color="#ffffff" stop-opacity="0.9199999999999999"/>
+    <stop offset="1" stop-color="#ffffff" stop-opacity="0.72"/></linearGradient></defs>
+  <rect x="110" y="180" width="560" height="560" rx="46" fill="#8b6fd6" opacity="0.10" filter="url(#shadow)"/>
+  <rect x="110" y="170" width="560" height="560" rx="46" fill="url(#g1)" stroke="#ffffff" stroke-opacity="0.95" stroke-width="3" filter="url(#shadow)"/>
+  <rect x="116" y="175" width="548" height="70" rx="40" fill="#ffffff" opacity="0.35"/>
+<rect x="145" y="205" width="490" height="420" rx="30" fill="#e9e1fb"/><defs><clipPath id="clip2"><rect x="145" y="205" width="490" height="420" rx="30"/></clipPath></defs><g clip-path="url(#clip2)"><path d="M246.0,600.0 Q254.0,472.0 390,467.2 Q526.0,472.0 534.0,600.0 Z" fill="#b9a3ee"/><circle cx="390" cy="380.8" r="73.60000000000001" fill="#f1c9ae"/><path d="M313.2,380.8 Q310.0,284.8 390,294.4 Q473.2,288.0 466.8,376.0 Q422.0,332.8 313.2,380.8 Z" fill="#3a2f3f"/></g><rect x="160" y="650" width="95.04" height="53.199999999999996" rx="26.599999999999998" fill="#ffffff" stroke="#ffffff" stroke-width="3" filter="url(#softshadow)"/><text x="184" y="686.6800000000001" font-family="-apple-system, 'SF Pro Display', 'Helvetica Neue', Inter, Arial, sans-serif" font-size="28" font-weight="700" fill="#5b4a8a" text-anchor="start" opacity="1">You</text></g><g transform="rotate(0 1020.0 450.0)">
+  <defs><linearGradient id="g3" x1="0" y1="0" x2="0.4" y2="1">
+    <stop offset="0" stop-color="#ffffff" stop-opacity="0.9199999999999999"/>
+    <stop offset="1" stop-color="#ffffff" stop-opacity="0.72"/></linearGradient></defs>
+  <rect x="740" y="180" width="560" height="560" rx="46" fill="#8b6fd6" opacity="0.10" filter="url(#shadow)"/>
+  <rect x="740" y="170" width="560" height="560" rx="46" fill="url(#g3)" stroke="#ffffff" stroke-opacity="0.95" stroke-width="3" filter="url(#shadow)"/>
+  <rect x="746" y="175" width="548" height="70" rx="40" fill="#ffffff" opacity="0.35"/>
+<rect x="775" y="205" width="490" height="420" rx="30" fill="#ece6ff"/><defs><radialGradient id="hub4" cx="0.35" cy="0.3" r="0.9">
+  <stop offset="0" stop-color="#ffffff"/><stop offset="0.55" stop-color="#a98ae8" stop-opacity="0.55"/><stop offset="1" stop-color="#a98ae8" stop-opacity="0.9"/></radialGradient></defs>
+<rect x="921.0" y="281.0" width="198" height="198" rx="54.4" fill="#a98ae8" opacity="0.35" filter="url(#bigglow)"/>
+<rect x="935.0" y="295.0" width="170" height="170" rx="47.6" fill="url(#hub4)" stroke="#ffffff" stroke-width="4" filter="url(#shadow)"/><path d="M1020,335.8 C1028.84,371.16 1028.84,371.16 1064.2,380 C1028.84,388.84 1028.84,388.84 1020,424.2 C1011.16,388.84 1011.16,388.84 975.8,380 C1011.16,371.16 1011.16,371.16 1020,335.8 Z" fill="#ffffff" filter="url(#glow)"/><rect x="930" y="570.0" width="12" height="30" rx="6" fill="#a98ae8" opacity="1"/><rect x="952" y="553.0" width="12" height="64" rx="6" fill="#a98ae8" opacity="1"/><rect x="974" y="563.0" width="12" height="44" rx="6" fill="#a98ae8" opacity="1"/><rect x="996" y="540.0" width="12" height="90" rx="6" fill="#a98ae8" opacity="1"/><rect x="1018" y="556.0" width="12" height="58" rx="6" fill="#a98ae8" opacity="1"/><rect x="1040" y="547.0" width="12" height="76" rx="6" fill="#a98ae8" opacity="1"/><rect x="1062" y="567.0" width="12" height="36" rx="6" fill="#a98ae8" opacity="1"/><rect x="1084" y="555.0" width="12" height="60" rx="6" fill="#a98ae8" opacity="1"/><rect x="1106" y="571.0" width="12" height="28" rx="6" fill="#a98ae8" opacity="1"/><rect x="790" y="650" width="377.28000000000003" height="53.199999999999996" rx="26.599999999999998" fill="#ffffff" stroke="#ffffff" stroke-width="3" filter="url(#softshadow)"/><text x="814" y="686.6800000000001" font-family="-apple-system, 'SF Pro Display', 'Helvetica Neue', Inter, Arial, sans-serif" font-size="28" font-weight="700" fill="#5b4a8a" text-anchor="start" opacity="1">Alex · AI interviewer</text></g><rect x="560" y="80" width="159.2" height="57.0" rx="28.5" fill="#ffe1e1" stroke="#ffffff" stroke-width="3" filter="url(#softshadow)"/><circle cx="590" cy="108.5" r="9.6" fill="#ef4444" filter="url(#glow)"/><text x="610" y="119.3" font-family="-apple-system, 'SF Pro Display', 'Helvetica Neue', Inter, Arial, sans-serif" font-size="30" font-weight="700" fill="#c0392b" text-anchor="start" opacity="1">LIVE</text>
+</svg>

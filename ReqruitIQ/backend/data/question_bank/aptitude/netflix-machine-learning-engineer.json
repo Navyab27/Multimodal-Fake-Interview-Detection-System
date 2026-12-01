@@ -1,0 +1,391 @@
+{
+ "round": "aptitude",
+ "company": "Netflix",
+ "role": "Machine Learning Engineer",
+ "profile": "ML / AI",
+ "search_engine": "duckduckgo",
+ "search_queries": [
+  "Netflix Machine Learning Engineer aptitude test questions with answers",
+  "Netflix placement paper aptitude questions indiabix"
+ ],
+ "questions": [
+  {
+   "id": "ib-2594",
+   "category": "ML / AI \u00b7 Artificial Intelligence",
+   "question": "Prior to the invention of time sharing, the prevalent method of computer access was:",
+   "options": [
+    {
+     "key": "A",
+     "text": "batch processing"
+    },
+    {
+     "key": "B",
+     "text": "telecommunication"
+    },
+    {
+     "key": "C",
+     "text": "remote access"
+    },
+    {
+     "key": "D",
+     "text": "All of the above"
+    },
+    {
+     "key": "E",
+     "text": "None of the above"
+    }
+   ],
+   "correctKey": "A",
+   "explanation": "No answer description is available. Let's discuss.",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/computer-science/artificial-intelligence/discussion-2594",
+    "title": "IndiaBix \u2014 ML / AI \u00b7 Artificial Intelligence"
+   }
+  },
+  {
+   "id": "ib-975",
+   "category": "DBMS \u00b7 Distributed Databases",
+   "question": "A transaction manager is which of the following?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Maintains a log of transactions"
+    },
+    {
+     "key": "B",
+     "text": "Maintains before and after database images"
+    },
+    {
+     "key": "C",
+     "text": "Maintains appropriate concurrency control"
+    },
+    {
+     "key": "D",
+     "text": "All of the above."
+    }
+   ],
+   "correctKey": "D",
+   "explanation": "No answer description is available. Let's discuss.",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/database/distributed-databases/discussion-975",
+    "title": "IndiaBix \u2014 DBMS \u00b7 Distributed Databases"
+   }
+  },
+  {
+   "id": "ib-1083",
+   "category": "Python \u00b7 Decorators",
+   "question": "What is the purpose of the @contextlib.asynccontextmanager decorator?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Converts a method to a class method"
+    },
+    {
+     "key": "B",
+     "text": "Enables the use of the 'with' statement for resource management in asynchronous code"
+    },
+    {
+     "key": "C",
+     "text": "Marks a method as a static method"
+    },
+    {
+     "key": "D",
+     "text": "Decorates a method with dynamic behavior"
+    }
+   ],
+   "correctKey": "B",
+   "explanation": "The @contextlib.asynccontextmanager decorator is used for creating asynchronous context managers, enabling the use of the 'async with' statement in asynchronous code.",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/python-programming/decorators/discussion-1083",
+    "title": "IndiaBix \u2014 Python \u00b7 Decorators"
+   }
+  },
+  {
+   "id": "ib-318",
+   "category": "Quantitative Aptitude \u00b7 Percentage",
+   "question": "In an election between two candidates, one got 55% of the total valid votes, 20% of the votes were invalid. If the total number of votes was 7500, the number of valid votes that the other candidate got, was:",
+   "options": [
+    {
+     "key": "A",
+     "text": "2700"
+    },
+    {
+     "key": "B",
+     "text": "2900"
+    },
+    {
+     "key": "C",
+     "text": "3000"
+    },
+    {
+     "key": "D",
+     "text": "3100"
+    }
+   ],
+   "correctKey": "A",
+   "explanation": "Number of valid votes = 80% of 7500 = 6000. Valid votes polled by other candidate = 45% of 6000 45/100",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/aptitude/percentage/discussion-318",
+    "title": "IndiaBix \u2014 Quantitative Aptitude \u00b7 Percentage"
+   }
+  },
+  {
+   "id": "ib-413",
+   "category": "Quantitative Aptitude \u00b7 Time & Work",
+   "question": "How many workers are required for completing the construction work in 10 days? I. 20% of the work can be completed by 8 workers in 8 days. II. 20 workers can complete the work in 16 days. III. One-eighth of the work can be completed by 8 workers in 5 days.",
+   "options": [
+    {
+     "key": "A",
+     "text": "I only"
+    },
+    {
+     "key": "B",
+     "text": "II and III only"
+    },
+    {
+     "key": "C",
+     "text": "III only"
+    },
+    {
+     "key": "D",
+     "text": "I and III only"
+    },
+    {
+     "key": "E",
+     "text": "Any one of the three"
+    }
+   ],
+   "correctKey": "E",
+   "explanation": "20/100 Whole work can be completed by (8 x 8 x 5) workers in 1 day. 8 x 8 x 5/10 II. (20 x 16) workers can finish it in 1 day. (20 x 16)/10 32 workers can finish it in 10 days. 1/8 Whole work can be completed by (8 x 5 x 8) workers in 1 day. 8 x 5 x 8/10 Any one of the three gives the answer. Correct answer is (E).",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/aptitude/time-and-work/discussion-413",
+    "title": "IndiaBix \u2014 Quantitative Aptitude \u00b7 Time & Work"
+   }
+  },
+  {
+   "id": "ib-677",
+   "category": "Quantitative Aptitude \u00b7 Permutation & Combination",
+   "question": "In how many different ways can the letters of the word 'LEADING' be arranged in such a way that the vowels always come together?",
+   "options": [
+    {
+     "key": "A",
+     "text": "360"
+    },
+    {
+     "key": "B",
+     "text": "480"
+    },
+    {
+     "key": "C",
+     "text": "720"
+    },
+    {
+     "key": "D",
+     "text": "5040"
+    },
+    {
+     "key": "E",
+     "text": "None of these"
+    }
+   ],
+   "correctKey": "C",
+   "explanation": "The word 'LEADING' has 7 different letters. When the vowels EAI are always together, they can be supposed to form one letter. Then, we have to arrange the letters LNDG (EAI). Now, 5 (4 + 1 = 5) letters can be arranged in 5! = 120 ways. The vowels (EAI) can be arranged among themselves in 3! = 6 ways. Required number of ways = (120 x 6) = 720. Video Explanation: https://youtu.be/WCEF3iW3H2c",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/aptitude/permutation-and-combination/discussion-677",
+    "title": "IndiaBix \u2014 Quantitative Aptitude \u00b7 Permutation & Combination"
+   }
+  },
+  {
+   "id": "ib-697",
+   "category": "Quantitative Aptitude \u00b7 Probability",
+   "question": "Two cards are drawn together from a pack of 52 cards. The probability that one is a spade and one is a heart, is:",
+   "options": [
+    {
+     "key": "A",
+     "text": "3/20"
+    },
+    {
+     "key": "B",
+     "text": "29/34"
+    },
+    {
+     "key": "C",
+     "text": "47/100"
+    },
+    {
+     "key": "D",
+     "text": "13/102"
+    }
+   ],
+   "correctKey": "D",
+   "explanation": "Let S be the sample space. (52 x 51)/(2 x 1) Let E = event of getting 1 spade and 1 heart. n (E) = number of ways of choosing 1 spade out of 13 and 1 heart out of 13 = ( 13 C 1 x 13 C 1 ) = (13 x 13) = 169. P(E) = n (E) = 169 = 13 . n (S) 1326 102",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/aptitude/probability/discussion-697",
+    "title": "IndiaBix \u2014 Quantitative Aptitude \u00b7 Probability"
+   }
+  },
+  {
+   "id": "ib-185",
+   "category": "Data Interpretation \u00b7 Table Charts",
+   "question": "What was the approximate percentage increase in the sales of 55AH batteries in 1998 compared to that in 1992?",
+   "options": [
+    {
+     "key": "A",
+     "text": "28%"
+    },
+    {
+     "key": "B",
+     "text": "31%"
+    },
+    {
+     "key": "C",
+     "text": "33%"
+    },
+    {
+     "key": "D",
+     "text": "34%"
+    }
+   ],
+   "correctKey": "D",
+   "explanation": "Required percentage = (145 - 108) x 100 % 108 = 34.26% 34%.",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/data-interpretation/table-charts/discussion-185",
+    "title": "IndiaBix \u2014 Data Interpretation \u00b7 Table Charts"
+   }
+  },
+  {
+   "id": "ib-2563",
+   "category": "ML / AI \u00b7 Artificial Intelligence",
+   "question": "PROLOG is an AI programming language which solves problems with a form of symbolic logic known as predicate calculus. It was developed in 1972 at the University of Marseilles by a team of specialists. Can you name the person who headed this team?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Alain Colmerauer"
+    },
+    {
+     "key": "B",
+     "text": "Nicklaus Wirth"
+    },
+    {
+     "key": "C",
+     "text": "Seymour Papert"
+    },
+    {
+     "key": "D",
+     "text": "John McCarthy"
+    },
+    {
+     "key": "E",
+     "text": "None of the above"
+    }
+   ],
+   "correctKey": "A",
+   "explanation": "No answer description is available. Let's discuss.",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/computer-science/artificial-intelligence/discussion-2563",
+    "title": "IndiaBix \u2014 ML / AI \u00b7 Artificial Intelligence"
+   }
+  },
+  {
+   "id": "ib-973",
+   "category": "DBMS \u00b7 Distributed Databases",
+   "question": "An autonomous homogenous environment is which of the following?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The same DBMS is at each node and each DBMS works independently."
+    },
+    {
+     "key": "B",
+     "text": "The same DBMS is at each node and a central DBMS coordinates database access."
+    },
+    {
+     "key": "C",
+     "text": "A different DBMS is at each node and each DBMS works independently."
+    },
+    {
+     "key": "D",
+     "text": "A different DBMS is at each node and a central DBMS coordinates database access."
+    }
+   ],
+   "correctKey": "A",
+   "explanation": "No answer description is available. Let's discuss.",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/database/distributed-databases/discussion-973",
+    "title": "IndiaBix \u2014 DBMS \u00b7 Distributed Databases"
+   }
+  },
+  {
+   "id": "ib-1085",
+   "category": "Python \u00b7 Decorators",
+   "question": "What is the purpose of the @functools.lru_cache decorator's maxsize parameter?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The maximum number of unique arguments to be cached"
+    },
+    {
+     "key": "B",
+     "text": "The maximum size of the cache in bytes"
+    },
+    {
+     "key": "C",
+     "text": "The maximum number of function calls to be cached"
+    },
+    {
+     "key": "D",
+     "text": "The maximum number of distinct values to be cached"
+    }
+   ],
+   "correctKey": "C",
+   "explanation": "The @functools.lru_cache decorator's maxsize parameter controls the maximum number of function calls to be cached.",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/python-programming/decorators/discussion-1085",
+    "title": "IndiaBix \u2014 Python \u00b7 Decorators"
+   }
+  },
+  {
+   "id": "ib-314",
+   "category": "Quantitative Aptitude \u00b7 Percentage",
+   "question": "A student multiplied a number by 3 instead of 5 . 5 3 What is the percentage error in the calculation?",
+   "options": [
+    {
+     "key": "A",
+     "text": "34%"
+    },
+    {
+     "key": "B",
+     "text": "44%"
+    },
+    {
+     "key": "C",
+     "text": "54%"
+    },
+    {
+     "key": "D",
+     "text": "64%"
+    }
+   ],
+   "correctKey": "D",
+   "explanation": "Let the number be x . Then, error = 5 x - 3 x = 16 x . 3 5 15 Error% = 16 x x 3 x 100 % = 64%. 15 5 x",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/aptitude/percentage/discussion-314",
+    "title": "IndiaBix \u2014 Quantitative Aptitude \u00b7 Percentage"
+   }
+  }
+ ],
+ "count": 12,
+ "fetched_at": 1795115940
+}

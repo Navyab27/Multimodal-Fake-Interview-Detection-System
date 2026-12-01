@@ -1,0 +1,286 @@
+{
+ "round": "dsa",
+ "company": "Nykaa",
+ "role": "Project Manager",
+ "profile": "Software Engineering",
+ "search_engine": "duckduckgo",
+ "problems": [
+  {
+   "id": "lc-sum-of-digits-in-base-k",
+   "kind": "function",
+   "title": "Sum of Digits in Base K",
+   "tag": "LeetCode 1837 \u00b7 Easy",
+   "difficulty": "Easy",
+   "topics": [
+    "Math"
+   ],
+   "statement": "Given an integer \nn\n (in base \n10\n) and a base \nk\n, return \nthe \nsum\n of the digits of \nn\n\nafter\n converting \nn\n from base \n10\n to base \nk\n.\n\nAfter converting, each digit should be interpreted as a base \n10\n number, and the sum should be returned in base \n10\n.\n\nExample 1:\n\nInput:\n n = 34, k = 6\n\nOutput:\n 9\n\nExplanation: \n34 (base 10) expressed in base 6 is 54. 5 + 4 = 9.\n\nExample 2:\n\nInput:\n n = 10, k = 10\n\nOutput:\n 1\n\nExplanation: \nn is already in base 10. 1 + 0 = 1.\n\nConstraints:\n\n\u2022 \n1 <= n <= 100\n\n\u2022 \n2 <= k <= 10",
+   "time_target": "",
+   "space_target": "",
+   "func_name": "sumBase",
+   "params": [
+    {
+     "name": "n",
+     "type": "integer"
+    },
+    {
+     "name": "k",
+     "type": "integer"
+    }
+   ],
+   "return_type": "integer",
+   "languages": [
+    "python",
+    "javascript",
+    "typescript",
+    "java",
+    "cpp",
+    "go"
+   ],
+   "starter": {
+    "cpp": "class Solution {\npublic:\n    int sumBase(int n, int k) {\n        \n    }\n};",
+    "java": "class Solution {\n    public int sumBase(int n, int k) {\n        \n    }\n}",
+    "python": "class Solution:\n    def sumBase(self, n: int, k: int) -> int:\n        ",
+    "javascript": "/**\n * @param {number} n\n * @param {number} k\n * @return {number}\n */\nvar sumBase = function(n, k) {\n    \n};",
+    "typescript": "function sumBase(n: number, k: number): number {\n    \n};",
+    "go": "func sumBase(n int, k int) int {\n    \n}"
+   },
+   "samples": [
+    {
+     "id": 1,
+     "name": "Example 1",
+     "description": "n = 34, k = 6 \u2192 9",
+     "args": [
+      34,
+      6
+     ],
+     "expected": 9
+    },
+    {
+     "id": 2,
+     "name": "Example 2",
+     "description": "n = 10, k = 10 \u2192 1",
+     "args": [
+      10,
+      10
+     ],
+     "expected": 1
+    }
+   ],
+   "hidden_count": 0,
+   "perf_name": null,
+   "source": {
+    "site": "LeetCode",
+    "url": "https://leetcode.com/problems/sum-of-digits-in-base-k/",
+    "title": "LeetCode 1837. Sum of Digits in Base K",
+    "found_via": {
+     "kind": "search",
+     "engine": "duckduckgo",
+     "url": "https://leetcode.com/problems/sum-of-digits-in-base-k/?envType=problem-list-v2&envId=math",
+     "title": "Sum of Digits in Base K - LeetCode"
+    }
+   }
+  },
+  {
+   "id": "lc-reverse-words-in-a-string",
+   "kind": "function",
+   "title": "Reverse Words in a String",
+   "tag": "LeetCode 151 \u00b7 Medium",
+   "difficulty": "Medium",
+   "topics": [
+    "Two Pointers",
+    "String"
+   ],
+   "statement": "Given an input string \ns\n, reverse the order of the \nwords\n.\n\nA \nword\n is defined as a sequence of non-space characters. The \nwords\n in \ns\n will be separated by at least one space.\n\nReturn \na string of the words in reverse order concatenated by a single space.\n\nNote\n that \ns\n may contain leading or trailing spaces or multiple spaces between two words. The returned string should only have a single space separating the words. Do not include any extra spaces.\n\nExample 1:\n\nInput:\n s = \"the sky is blue\"\n\nOutput:\n \"blue is sky the\"\n\nExample 2:\n\nInput:\n s = \" hello world \"\n\nOutput:\n \"world hello\"\n\nExplanation:\n Your reversed string should not contain leading or trailing spaces.\n\nExample 3:\n\nInput:\n s = \"a good example\"\n\nOutput:\n \"example good a\"\n\nExplanation:\n You need to reduce multiple spaces between two words to a single space in the reversed string.\n\nConstraints:\n\n\u2022 \n1 <= s.length <= 10\n^4\n\n\u2022 \ns\n contains English letters (upper-case and lower-case), digits, and spaces \n' '\n.\n\n\u2022 \nThere is \nat least one\n word in \ns\n.\n\nFollow-up: \nIf the string data type is mutable in your language, can you solve it \nin-place\n with \nO(1)\n extra space?",
+   "time_target": "O(n)",
+   "space_target": "O(n)",
+   "func_name": "reverseWords",
+   "params": [
+    {
+     "name": "s",
+     "type": "string"
+    }
+   ],
+   "return_type": "string",
+   "languages": [
+    "python",
+    "javascript",
+    "typescript",
+    "java",
+    "cpp",
+    "go"
+   ],
+   "starter": {
+    "cpp": "class Solution {\npublic:\n    string reverseWords(string s) {\n        \n    }\n};",
+    "java": "class Solution {\n    public String reverseWords(String s) {\n        \n    }\n}",
+    "python": "class Solution:\n    def reverseWords(self, s: str) -> str:\n        ",
+    "javascript": "/**\n * @param {string} s\n * @return {string}\n */\nvar reverseWords = function(s) {\n    \n};",
+    "typescript": "function reverseWords(s: string): string {\n    \n};",
+    "go": "func reverseWords(s string) string {\n    \n}"
+   },
+   "samples": [
+    {
+     "id": 1,
+     "name": "Example 1",
+     "description": "s = \"the sky is blue\" \u2192 \"blue is sky the\"",
+     "args": [
+      "the sky is blue"
+     ],
+     "expected": "blue is sky the"
+    },
+    {
+     "id": 2,
+     "name": "Example 2",
+     "description": "s = \"  hello world  \" \u2192 \"world hello\"",
+     "args": [
+      "  hello world  "
+     ],
+     "expected": "world hello"
+    },
+    {
+     "id": 3,
+     "name": "Example 3",
+     "description": "s = \"a good   example\" \u2192 \"example good a\"",
+     "args": [
+      "a good   example"
+     ],
+     "expected": "example good a"
+    }
+   ],
+   "hidden_count": 6,
+   "perf_name": null,
+   "source": {
+    "site": "LeetCode",
+    "url": "https://leetcode.com/problems/reverse-words-in-a-string/",
+    "title": "LeetCode 151. Reverse Words in a String",
+    "found_via": {
+     "kind": "search",
+     "engine": "duckduckgo",
+     "url": "https://codinginterviewai.com/company-wise-leetcode-questions/nykaa",
+     "title": "Nykaa LeetCode Questions 2026 | Interview Problems & Solutions"
+    }
+   }
+  },
+  {
+   "id": "lc-minimum-amount-of-damage-dealt-to-bob",
+   "kind": "function",
+   "title": "Minimum Amount of Damage Dealt to Bob",
+   "tag": "LeetCode 3273 \u00b7 Hard",
+   "difficulty": "Hard",
+   "topics": [
+    "Array",
+    "Greedy",
+    "Sorting"
+   ],
+   "statement": "You are given an integer \npower\n and two integer arrays \ndamage\n and \nhealth\n, both having length \nn\n.\n\nBob has \nn\n enemies, where enemy \ni\n will deal Bob \ndamage[i]\n\npoints\n of damage per second while they are \nalive\n (i.e. \nhealth[i] > 0\n).\n\nEvery second, \nafter\n the enemies deal damage to Bob, he chooses \none\n of the enemies that is still \nalive\n and deals \npower\n points of damage to them.\n\nDetermine the \nminimum\n total amount of damage points that will be dealt to Bob before \nall\n\nn\n enemies are \ndead\n.\n\nExample 1:\n\nInput:\n\npower = 4, damage = [1,2,3,4], health = [4,5,6,8]\n\nOutput:\n\n39\n\nExplanation:\n\n\u2022 \nAttack enemy 3 in the first two seconds, after which enemy 3 will go down, the number of damage points dealt to Bob is \n10 + 10 = 20\n points.\n\n\u2022 \nAttack enemy 2 in the next two seconds, after which enemy 2 will go down, the number of damage points dealt to Bob is \n6 + 6 = 12\n points.\n\n\u2022 \nAttack enemy 0 in the next second, after which enemy 0 will go down, the number of damage points dealt to Bob is \n3\n points.\n\n\u2022 \nAttack enemy 1 in the next two seconds, after which enemy 1 will go down, the number of damage points dealt to Bob is \n2 + 2 = 4\n points.\n\nExample 2:\n\nInput:\n\npower = 1, damage = [1,1,1,1], health = [1,2,3,4]\n\nOutput:\n\n20\n\nExplanation:\n\n\u2022 \nAttack enemy 0 in the first second, after which enemy 0 will go down, the number of damage points dealt to Bob is \n4\n points.\n\n\u2022 \nAttack enemy 1 in the next two seconds, after which enemy 1 will go down, the number of damage points dealt to Bob is \n3 + 3 = 6\n points.\n\n\u2022 \nAttack enemy 2 in the next three seconds, after which enemy 2 will go down, the number of damage points dealt to Bob is \n2 + 2 + 2 = 6\n points.\n\n\u2022 \nAttack enemy 3 in the next four seconds, after which enemy 3 will go down, the number of damage points dealt to Bob is \n1 + 1 + 1 + 1 = 4\n points.\n\nExample 3:\n\nInput:\n\npower = 8, damage = [40], health = [59]\n\nOutput:\n\n320\n\nConstraints:\n\n\u2022 \n1 <= power <= 10\n^4\n\n\u2022 \n1 <= n == damage.length == health.length <= 10\n^5\n\n\u2022 \n1 <= damage[i], health[i] <= 10\n^4",
+   "time_target": "O(n log n)",
+   "space_target": "O(n)",
+   "func_name": "minDamage",
+   "params": [
+    {
+     "name": "power",
+     "type": "integer"
+    },
+    {
+     "name": "damage",
+     "type": "integer[]"
+    },
+    {
+     "name": "health",
+     "type": "integer[]"
+    }
+   ],
+   "return_type": "long",
+   "languages": [
+    "python",
+    "javascript",
+    "typescript",
+    "java",
+    "cpp",
+    "go"
+   ],
+   "starter": {
+    "cpp": "class Solution {\npublic:\n    long long minDamage(int power, vector<int>& damage, vector<int>& health) {\n        \n    }\n};",
+    "java": "class Solution {\n    public long minDamage(int power, int[] damage, int[] health) {\n        \n    }\n}",
+    "python": "class Solution:\n    def minDamage(self, power: int, damage: List[int], health: List[int]) -> int:\n        ",
+    "javascript": "/**\n * @param {number} power\n * @param {number[]} damage\n * @param {number[]} health\n * @return {number}\n */\nvar minDamage = function(power, damage, health) {\n    \n};",
+    "typescript": "function minDamage(power: number, damage: number[], health: number[]): number {\n    \n};",
+    "go": "func minDamage(power int, damage []int, health []int) int64 {\n    \n}"
+   },
+   "samples": [
+    {
+     "id": 1,
+     "name": "Example 1",
+     "description": "power = 4, damage = [1, 2, 3, 4], health = [4, 5, 6, 8] \u2192 39",
+     "args": [
+      4,
+      [
+       1,
+       2,
+       3,
+       4
+      ],
+      [
+       4,
+       5,
+       6,
+       8
+      ]
+     ],
+     "expected": 39
+    },
+    {
+     "id": 2,
+     "name": "Example 2",
+     "description": "power = 1, damage = [1, 1, 1, 1], health = [1, 2, 3, 4] \u2192 20",
+     "args": [
+      1,
+      [
+       1,
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       2,
+       3,
+       4
+      ]
+     ],
+     "expected": 20
+    },
+    {
+     "id": 3,
+     "name": "Example 3",
+     "description": "power = 8, damage = [40], health = [59] \u2192 320",
+     "args": [
+      8,
+      [
+       40
+      ],
+      [
+       59
+      ]
+     ],
+     "expected": 320
+    }
+   ],
+   "hidden_count": 6,
+   "perf_name": null,
+   "source": {
+    "site": "LeetCode",
+    "url": "https://leetcode.com/problems/minimum-amount-of-damage-dealt-to-bob/",
+    "title": "LeetCode 3273. Minimum Amount of Damage Dealt to Bob",
+    "found_via": {
+     "kind": "search",
+     "engine": "duckduckgo",
+     "url": "https://leetcode.com/problems/minimum-amount-of-damage-dealt-to-bob/",
+     "title": "Minimum Amount of Damage Dealt to Bob - LeetCode"
+    }
+   }
+  }
+ ],
+ "count": 3,
+ "fetched_at": 1795226452
+}

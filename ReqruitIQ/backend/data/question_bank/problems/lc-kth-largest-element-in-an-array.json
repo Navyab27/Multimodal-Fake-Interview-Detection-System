@@ -1,0 +1,100 @@
+{
+ "id": "lc-kth-largest-element-in-an-array",
+ "kind": "function",
+ "title": "Kth Largest Element in an Array",
+ "tag": "LeetCode 215 \u00b7 Medium",
+ "difficulty": "Medium",
+ "topics": [
+  "Array",
+  "Divide and Conquer",
+  "Sorting",
+  "Heap (Priority Queue)",
+  "Quickselect"
+ ],
+ "statement": "Given an integer array \nnums\n and an integer \nk\n, return \nthe\n\nk\n^th\n\nlargest element in the array\n.\n\nNote that it is the \nk\n^th\n largest element in the sorted order, not the \nk\n^th\n distinct element.\n\nCan you solve it without sorting?\n\nExample 1:\n\nInput:\n nums = [3,2,1,5,6,4], k = 2\n\nOutput:\n 5\n\nExample 2:\n\nInput:\n nums = [3,2,3,1,2,4,5,5,6], k = 4\n\nOutput:\n 4\n\nConstraints:\n\n\u2022 \n1 <= k <= nums.length <= 10\n^5\n\n\u2022 \n-10\n^4\n <= nums[i] <= 10\n^4",
+ "func_name": "findKthLargest",
+ "params": [
+  {
+   "name": "nums",
+   "type": "integer[]"
+  },
+  {
+   "name": "k",
+   "type": "integer"
+  }
+ ],
+ "return_type": "integer",
+ "any_order": false,
+ "languages": [
+  "python",
+  "javascript",
+  "typescript",
+  "java",
+  "cpp",
+  "go"
+ ],
+ "starter": {
+  "cpp": "class Solution {\npublic:\n    int findKthLargest(vector<int>& nums, int k) {\n        \n    }\n};",
+  "java": "class Solution {\n    public int findKthLargest(int[] nums, int k) {\n        \n    }\n}",
+  "python": "class Solution:\n    def findKthLargest(self, nums: list[int], k: int) -> int:\n        ",
+  "javascript": "/**\n * @param {number[]} nums\n * @param {number} k\n * @return {number}\n */\nvar findKthLargest = function(nums, k) {\n    \n};",
+  "typescript": "function findKthLargest(nums: number[], k: number): number {\n    \n};",
+  "go": "func findKthLargest(nums []int, k int) int {\n    \n}"
+ },
+ "cases": [
+  {
+   "id": 1,
+   "name": "Example 1",
+   "visible": true,
+   "description": "nums = [3, 2, 1, 5, 6, 4], k = 2 \u2192 5",
+   "args": [
+    [
+     3,
+     2,
+     1,
+     5,
+     6,
+     4
+    ],
+    2
+   ],
+   "expected": 5
+  },
+  {
+   "id": 2,
+   "name": "Example 2",
+   "visible": true,
+   "description": "nums = [3, 2, 3, 1, 2, 4, 5, 5, 6], k = 4 \u2192 4",
+   "args": [
+    [
+     3,
+     2,
+     3,
+     1,
+     2,
+     4,
+     5,
+     5,
+     6
+    ],
+    4
+   ],
+   "expected": 4
+  }
+ ],
+ "perf": null,
+ "time_target": "",
+ "space_target": "",
+ "source": {
+  "site": "LeetCode",
+  "url": "https://leetcode.com/problems/kth-largest-element-in-an-array/",
+  "title": "LeetCode 215. Kth Largest Element in an Array",
+  "found_via": {
+   "kind": "company-list",
+   "url": "https://github.com/liquidslr/leetcode-company-wise-problems/tree/main/Meta",
+   "period": "six months",
+   "frequency": 63.8,
+   "detail": "Tagged Meta on LeetCode (six months, frequency 64)"
+  }
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "round": "cultural",
+ "company": "OpenAI",
+ "role": "Machine Learning Engineer",
+ "values": [],
+ "values_url": null,
+ "search_engine": "none",
+ "questions": [
+  {
+   "id": "cult-live-1-b46978",
+   "title": "Describe a time you received tough or cr",
+   "category": "Behavioral",
+   "prompt": "Describe a time you received tough or critical feedback",
+   "value": null,
+   "look_for": [],
+   "sampleAnswer": {
+    "situation": "In my role as a software developer at a tech company, we had just completed a major phase of a project where I was responsible for developing a key component of the application. During our review meeting, my manager provided critical feedback on my work.",
+    "task": "The feedback was regarding the performance inefficiencies in the code I had written. My task was not only to address the specific issue but also to demonstrate my ability to respond constructively to critical feedback.",
+    "action": "Initially, I was surprised as I had put significant effort into the project. However, I recognized the importance of embracing constructive criticism to improve. I requested more details to understand the specific concerns. I then took time to thoroughly review my code and identified areas where performance could be optimized. I also reached out to a more experienced colleague for advice on best practices in performance optimization. Over the next week, I worked on revising the code, implementing more efficient algorithms, and reducing unnecessary complexity. Additionally, I volunteered to attend a workshop on advanced performance optimization techniques to further enhance my skills.",
+    "result": "The revised code significantly improved the application's performance, receiving positive feedback from both my manager and the client. This experience taught me the value of constructive feedback as a tool for professional growth. It also highlighted the importance of continuous learning and collaboration in software development. Responding positively to this tough feedback not only improved the project outcome but also helped me develop as a more skilled and adaptable developer."
+   },
+   "sample_source": "github",
+   "source": {
+    "site": "GitHub \u00b7 awesome-behavioral-interviews",
+    "url": "https://github.com/ashishps1/awesome-behavioral-interviews",
+    "title": "Behavioral interview question bank"
+   }
+  },
+  {
+   "id": "cult-live-2-e18076",
+   "title": "How would you respond if you were the la",
+   "category": "Behavioral",
+   "prompt": "How would you respond if you were the last member of the team in the office on a Friday afternoon and the product owner asks you to develop and deploy a change to production?",
+   "value": null,
+   "look_for": [],
+   "sampleAnswer": {
+    "situation": "",
+    "task": "",
+    "action": "",
+    "result": ""
+   },
+   "sample_source": "github",
+   "source": {
+    "site": "GitHub \u00b7 awesome-behavioral-interviews",
+    "url": "https://github.com/ashishps1/awesome-behavioral-interviews",
+    "title": "Behavioral interview question bank"
+   }
+  },
+  {
+   "id": "cult-live-3-13f90d",
+   "title": "Tell me about a time you made a decision",
+   "category": "Behavioral",
+   "prompt": "Tell me about a time you made a decision to sacrifice short term gain for a longer term goal.",
+   "value": null,
+   "look_for": [],
+   "sampleAnswer": {
+    "situation": "While working as a software developer at a financial services company, our team was developing a new online banking application. The initial launch deadline was aggressive, and there was significant pressure to release the application quickly due to competitive market reasons.",
+    "task": "My task was to lead the development of a critical security component of the application. As the deadline approached, it became apparent that while we could launch on time, the security module wouldn't have all the robust features I had planned. Launching on time meant sacrificing some advanced security features for a quicker release.",
+    "action": "I analyzed the situation and decided that compromising on the security aspect could pose long-term risks, including potential vulnerabilities and a loss of customer trust. I presented my case to the management, highlighting the importance of robust security measures in financial applications. I used data and examples to demonstrate how a more comprehensive security approach would benefit us in the long run, even if it meant delaying the launch.I proposed a revised timeline that allowed us to fully implement the advanced security features. To mitigate the impact of the delay, I also presented a plan for incremental releases, starting with basic functionalities followed by advanced features in subsequent updates. This approach aimed to balance market entry with product integrity.",
+    "result": "After thorough discussion, management agreed with my proposal. We launched the application with basic functionalities first and rolled out the advanced security features in the following months. Although this decision initially delayed our full market entry, it paid off. The application was well-received for its security and reliability, which enhanced our company's reputation. We also observed a significant increase in user adoption rates post-launch. This experience taught me the value of prioritizing long-term benefits over short-term gains, especially in areas as critical as security in financial applications. It also highlighted the importance of strategic planning and effective communication with stakeholders."
+   },
+   "sample_source": "github",
+   "source": {
+    "site": "GitHub \u00b7 awesome-behavioral-interviews",
+    "url": "https://github.com/ashishps1/awesome-behavioral-interviews",
+    "title": "Behavioral interview question bank"
+   }
+  }
+ ],
+ "count": 3,
+ "fetched_at": 1795118374
+}

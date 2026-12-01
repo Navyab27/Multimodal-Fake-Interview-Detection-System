@@ -1,0 +1,200 @@
+{
+ "id": "lc-put-marbles-in-bags",
+ "kind": "function",
+ "title": "Put Marbles in Bags",
+ "tag": "LeetCode 2551 \u00b7 Hard",
+ "difficulty": "Hard",
+ "topics": [
+  "Array",
+  "Greedy",
+  "Sorting",
+  "Heap (Priority Queue)"
+ ],
+ "statement": "You have \nk\n bags. You are given a \n0-indexed\n integer array \nweights\n where \nweights[i]\n is the weight of the \ni\n^th\n marble. You are also given the integer \nk.\n\nDivide the marbles into the \nk\n bags according to the following rules:\n\n\u2022 \nNo bag is empty.\n\n\u2022 \nIf the \ni\n^th\n marble and \nj\n^th\n marble are in a bag, then all marbles with an index between the \ni\n^th\n and \nj\n^th\n indices should also be in that same bag.\n\n\u2022 \nIf a bag consists of all the marbles with an index from \ni\n to \nj\n inclusively, then the cost of the bag is \nweights[i] + weights[j]\n.\n\nThe \nscore\n after distributing the marbles is the sum of the costs of all the \nk\n bags.\n\nReturn \nthe \ndifference\n between the \nmaximum\n and \nminimum\n scores among marble distributions\n.\n\nExample 1:\n\nInput:\n weights = [1,3,5,1], k = 2\n\nOutput:\n 4\n\nExplanation:\n\nThe distribution [1],[3,5,1] results in the minimal score of (1+1) + (3+1) = 6. \nThe distribution [1,3],[5,1], results in the maximal score of (1+3) + (5+1) = 10. \nThus, we return their difference 10 - 6 = 4.\n\nExample 2:\n\nInput:\n weights = [1, 3], k = 2\n\nOutput:\n 0\n\nExplanation:\n The only distribution possible is [1],[3]. \nSince both the maximal and minimal score are the same, we return 0.\n\nConstraints:\n\n\u2022 \n1 <= k <= weights.length <= 10\n^5\n\n\u2022 \n1 <= weights[i] <= 10\n^9",
+ "func_name": "putMarbles",
+ "params": [
+  {
+   "name": "weights",
+   "type": "integer[]"
+  },
+  {
+   "name": "k",
+   "type": "integer"
+  }
+ ],
+ "return_type": "long",
+ "any_order": false,
+ "languages": [
+  "python",
+  "javascript",
+  "typescript",
+  "java",
+  "cpp",
+  "go"
+ ],
+ "starter": {
+  "cpp": "class Solution {\npublic:\n    long long putMarbles(vector<int>& weights, int k) {\n        \n    }\n};",
+  "java": "class Solution {\n    public long putMarbles(int[] weights, int k) {\n        \n    }\n}",
+  "python": "class Solution:\n    def putMarbles(self, weights: list[int], k: int) -> int:\n        ",
+  "javascript": "/**\n * @param {number[]} weights\n * @param {number} k\n * @return {number}\n */\nvar putMarbles = function(weights, k) {\n    \n};",
+  "typescript": "function putMarbles(weights: number[], k: number): number {\n    \n};",
+  "go": "func putMarbles(weights []int, k int) int64 {\n    \n}"
+ },
+ "cases": [
+  {
+   "id": 1,
+   "name": "Example 1",
+   "visible": true,
+   "description": "weights = [1, 3, 5, 1], k = 2 \u2192 4",
+   "args": [
+    [
+     1,
+     3,
+     5,
+     1
+    ],
+    2
+   ],
+   "expected": 4
+  },
+  {
+   "id": 2,
+   "name": "Example 2",
+   "visible": true,
+   "description": "weights = [1, 3], k = 2 \u2192 0",
+   "args": [
+    [
+     1,
+     3
+    ],
+    2
+   ],
+   "expected": 0
+  },
+  {
+   "id": 3,
+   "name": "Hidden 1",
+   "visible": false,
+   "description": "hidden",
+   "args": [
+    [
+     5
+    ],
+    1
+   ],
+   "expected": 0
+  },
+  {
+   "id": 4,
+   "name": "Hidden 2",
+   "visible": false,
+   "description": "hidden",
+   "args": [
+    [
+     10,
+     20
+    ],
+    1
+   ],
+   "expected": 0
+  },
+  {
+   "id": 5,
+   "name": "Hidden 3",
+   "visible": false,
+   "description": "hidden",
+   "args": [
+    [
+     4,
+     2,
+     7,
+     1,
+     3
+    ],
+    3
+   ],
+   "expected": 7
+  },
+  {
+   "id": 6,
+   "name": "Hidden 4",
+   "visible": false,
+   "description": "hidden",
+   "args": [
+    [
+     5,
+     5,
+     5,
+     5,
+     5,
+     5
+    ],
+    3
+   ],
+   "expected": 0
+  },
+  {
+   "id": 7,
+   "name": "Hidden 5",
+   "visible": false,
+   "description": "hidden",
+   "args": [
+    [
+     1,
+     3,
+     5,
+     7,
+     9,
+     11,
+     13,
+     15,
+     17,
+     19,
+     21,
+     23,
+     25,
+     27,
+     29,
+     31,
+     33,
+     35,
+     37,
+     39
+    ],
+    5
+   ],
+   "expected": 240
+  },
+  {
+   "id": 8,
+   "name": "Hidden 6",
+   "visible": false,
+   "description": "hidden",
+   "args": [
+    [
+     9,
+     8,
+     7,
+     6,
+     5,
+     4,
+     3
+    ],
+    4
+   ],
+   "expected": 18
+  }
+ ],
+ "perf": null,
+ "time_target": "O(n log n)",
+ "space_target": "O(n)",
+ "source": {
+  "site": "LeetCode",
+  "url": "https://leetcode.com/problems/put-marbles-in-bags/",
+  "title": "LeetCode 2551. Put Marbles in Bags",
+  "found_via": {
+   "kind": "role-topic",
+   "detail": "Backend / Systems topics: Array, Greedy, Sorting"
+  }
+ }
+}

@@ -1,0 +1,375 @@
+{
+ "round": "aptitude",
+ "company": "Google",
+ "role": "Machine Learning Engineer",
+ "profile": "ML / AI",
+ "search_engine": "none",
+ "search_queries": [
+  "Google Machine Learning Engineer aptitude test questions with answers",
+  "Google placement paper aptitude questions indiabix"
+ ],
+ "questions": [
+  {
+   "id": "ib-2611",
+   "category": "ML / AI \u00b7 Artificial Intelligence",
+   "question": "What was originally called the \"imitation game\" by its creator?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The Turing Test"
+    },
+    {
+     "key": "B",
+     "text": "LISP"
+    },
+    {
+     "key": "C",
+     "text": "The Logic Theorist"
+    },
+    {
+     "key": "D",
+     "text": "Cybernetics"
+    },
+    {
+     "key": "E",
+     "text": "None of the above"
+    }
+   ],
+   "correctKey": "A",
+   "explanation": "No answer description is available. Let's discuss.",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/computer-science/artificial-intelligence/discussion-2611",
+    "title": "IndiaBix \u2014 ML / AI \u00b7 Artificial Intelligence"
+   }
+  },
+  {
+   "id": "ib-145",
+   "category": "DBMS \u00b7 Normalization",
+   "question": "We use the SQL construct COLUMNS(*) to determine the number and type of columns in a table.",
+   "options": [
+    {
+     "key": "A",
+     "text": "True"
+    },
+    {
+     "key": "B",
+     "text": "False"
+    }
+   ],
+   "correctKey": "B",
+   "explanation": "No answer description is available. Let's discuss.",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/database/database-design-using-normalization/discussion-145",
+    "title": "IndiaBix \u2014 DBMS \u00b7 Normalization"
+   }
+  },
+  {
+   "id": "ib-822",
+   "category": "Python \u00b7 Dictionaries",
+   "question": "How do you remove a specific key-value pair from a dictionary?",
+   "options": [
+    {
+     "key": "A",
+     "text": "dictionary.remove(key)"
+    },
+    {
+     "key": "B",
+     "text": "dictionary.delete(key)"
+    },
+    {
+     "key": "C",
+     "text": "dictionary.clear(key)"
+    },
+    {
+     "key": "D",
+     "text": "del dictionary[key]"
+    }
+   ],
+   "correctKey": "D",
+   "explanation": "The del keyword is used to remove a specific key-value pair from a dictionary.",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/python-programming/dictionaries/discussion-822",
+    "title": "IndiaBix \u2014 Python \u00b7 Dictionaries"
+   }
+  },
+  {
+   "id": "ib-696",
+   "category": "Quantitative Aptitude \u00b7 Probability",
+   "question": "From a pack of 52 cards, two cards are drawn together at random. What is the probability of both the cards being kings?",
+   "options": [
+    {
+     "key": "A",
+     "text": "1/15"
+    },
+    {
+     "key": "B",
+     "text": "25/57"
+    },
+    {
+     "key": "C",
+     "text": "35/256"
+    },
+    {
+     "key": "D",
+     "text": "1/221"
+    }
+   ],
+   "correctKey": "D",
+   "explanation": "Let S be the sample space. (52 x 51)/(2 x 1) Let E = event of getting 2 kings out of 4. (4 x 3)/(2 x 1) P(E) = n (E) = 6 = 1 . n (S) 1326 221",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/aptitude/probability/discussion-696",
+    "title": "IndiaBix \u2014 Quantitative Aptitude \u00b7 Probability"
+   }
+  },
+  {
+   "id": "ib-313",
+   "category": "Quantitative Aptitude \u00b7 Percentage",
+   "question": "The population of a town increased from 1,75,000 to 2,62,500 in a decade. The average percent increase of population per year is:",
+   "options": [
+    {
+     "key": "A",
+     "text": "4.37%"
+    },
+    {
+     "key": "B",
+     "text": "5%"
+    },
+    {
+     "key": "C",
+     "text": "6%"
+    },
+    {
+     "key": "D",
+     "text": "8.75%"
+    }
+   ],
+   "correctKey": "B",
+   "explanation": "Increase in 10 years = (262500 - 175000) = 87500. 87500/175000 50/10",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/aptitude/percentage/discussion-313",
+    "title": "IndiaBix \u2014 Quantitative Aptitude \u00b7 Percentage"
+   }
+  },
+  {
+   "id": "ib-154",
+   "category": "Data Interpretation \u00b7 Table Charts",
+   "question": "The ratio between the total expenditure on Taxes for all the years and the total expenditure on Fuel and Transport for all the years respectively is approximately?",
+   "options": [
+    {
+     "key": "A",
+     "text": "4:7"
+    },
+    {
+     "key": "B",
+     "text": "10:13"
+    },
+    {
+     "key": "C",
+     "text": "15:18"
+    },
+    {
+     "key": "D",
+     "text": "5:8"
+    }
+   ],
+   "correctKey": "B",
+   "explanation": "Required ratio = (83 + 108 + 74 + 88 + 98) (98 + 112 + 101 + 133 + 142) = 451 586 = 1 1.3 = 10 . 13",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/data-interpretation/table-charts/discussion-154",
+    "title": "IndiaBix \u2014 Data Interpretation \u00b7 Table Charts"
+   }
+  },
+  {
+   "id": "ib-684",
+   "category": "Quantitative Aptitude \u00b7 Permutation & Combination",
+   "question": "In a group of 6 boys and 4 girls, four children are to be selected. In how many different ways can they be selected such that at least one boy should be there?",
+   "options": [
+    {
+     "key": "A",
+     "text": "159"
+    },
+    {
+     "key": "B",
+     "text": "194"
+    },
+    {
+     "key": "C",
+     "text": "205"
+    },
+    {
+     "key": "D",
+     "text": "209"
+    },
+    {
+     "key": "E",
+     "text": "None of these"
+    }
+   ],
+   "correctKey": "D",
+   "explanation": "We may have (1 boy and 3 girls) or (2 boys and 2 girls) or (3 boys and 1 girl) or (4 boys). Required number of ways = ( 6 C 1 x 4 C 3 ) + ( 6 C 2 x 4 C 2 ) + ( 6 C 3 x 4 C 1 ) + ( 6 C 4 ) = ( 6 C 1 x 4 C 1 ) + ( 6 C 2 x 4 C 2 ) + ( 6 C 3 x 4 C 1 ) + ( 6 C 2 ) = (6 x 4) + 6 x 5 x 4 x 3 + 6 x 5 x 4 x 4 + 6 x 5 2 x 1 2 x 1 3 x 2 x 1 2 x 1 = (24 + 90 + 80 + 15) = 209.",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/aptitude/permutation-and-combination/discussion-684",
+    "title": "IndiaBix \u2014 Quantitative Aptitude \u00b7 Permutation & Combination"
+   }
+  },
+  {
+   "id": "ib-412",
+   "category": "Quantitative Aptitude \u00b7 Time & Work",
+   "question": "A and B together can complete a task in 7 days. B alone can do it in 20 days. What part of the work was carried out by A? I. A completed the job alone after A and B worked together for 5 days. II. Part of the work done by A could have been done by B and C together in 6 days.",
+   "options": [
+    {
+     "key": "A",
+     "text": "I alone sufficient while II alone not sufficient to answer"
+    },
+    {
+     "key": "B",
+     "text": "II alone sufficient while I alone not sufficient to answer"
+    },
+    {
+     "key": "C",
+     "text": "Either I or II alone sufficient to answer"
+    },
+    {
+     "key": "D",
+     "text": "Both I and II are not sufficient to answer"
+    },
+    {
+     "key": "E",
+     "text": "Both I and II are necessary to answer"
+    }
+   ],
+   "correctKey": "A",
+   "explanation": "1/20 1/7 5/7 Remaining work = 1 - 5 = 2 . 7 7 2/7 II. is irrelevant. Correct answer is (A).",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/aptitude/time-and-work/discussion-412",
+    "title": "IndiaBix \u2014 Quantitative Aptitude \u00b7 Time & Work"
+   }
+  },
+  {
+   "id": "ib-2647",
+   "category": "ML / AI \u00b7 Artificial Intelligence",
+   "question": "Decision support programs are designed to help managers make:",
+   "options": [
+    {
+     "key": "A",
+     "text": "budget projections"
+    },
+    {
+     "key": "B",
+     "text": "visual presentations"
+    },
+    {
+     "key": "C",
+     "text": "business decisions"
+    },
+    {
+     "key": "D",
+     "text": "vacation schedules"
+    },
+    {
+     "key": "E",
+     "text": "None of the above"
+    }
+   ],
+   "correctKey": "C",
+   "explanation": "No answer description is available. Let's discuss.",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/computer-science/artificial-intelligence/discussion-2647",
+    "title": "IndiaBix \u2014 ML / AI \u00b7 Artificial Intelligence"
+   }
+  },
+  {
+   "id": "ib-149",
+   "category": "DBMS \u00b7 Normalization",
+   "question": "When building a database from an existing set of tables, we still need to consider normalization principles.",
+   "options": [
+    {
+     "key": "A",
+     "text": "True"
+    },
+    {
+     "key": "B",
+     "text": "False"
+    }
+   ],
+   "correctKey": "A",
+   "explanation": "No answer description is available. Let's discuss.",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/database/database-design-using-normalization/discussion-149",
+    "title": "IndiaBix \u2014 DBMS \u00b7 Normalization"
+   }
+  },
+  {
+   "id": "ib-821",
+   "category": "Python \u00b7 Dictionaries",
+   "question": "What is the purpose of the dictionary.update(key=value) method?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Adds a new key-value pair to the dictionary."
+    },
+    {
+     "key": "B",
+     "text": "Updates the values of the dictionary with new values."
+    },
+    {
+     "key": "C",
+     "text": "Removes a key-value pair from the dictionary."
+    },
+    {
+     "key": "D",
+     "text": "Raises a SyntaxError ."
+    }
+   ],
+   "correctKey": "A",
+   "explanation": "The update() method with key=value adds a new key-value pair to the dictionary.",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/python-programming/dictionaries/discussion-821",
+    "title": "IndiaBix \u2014 Python \u00b7 Dictionaries"
+   }
+  },
+  {
+   "id": "ib-702",
+   "category": "Quantitative Aptitude \u00b7 Probability",
+   "question": "In a class, there are 15 boys and 10 girls. Three students are selected at random. The probability that 1 girl and 2 boys are selected, is:",
+   "options": [
+    {
+     "key": "A",
+     "text": "21/46"
+    },
+    {
+     "key": "B",
+     "text": "25/117"
+    },
+    {
+     "key": "C",
+     "text": "1/50"
+    },
+    {
+     "key": "D",
+     "text": "3/25"
+    }
+   ],
+   "correctKey": "A",
+   "explanation": "Let S be the sample space and E be the event of selecting 1 girl and 2 boys. (25 x 24 x 23)/(3 x 2 x 1) (15 x 14)/(2 x 1) P(E) = n (E) = 1050 = 21 . n (S) 2300 46",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/aptitude/probability/discussion-702",
+    "title": "IndiaBix \u2014 Quantitative Aptitude \u00b7 Probability"
+   }
+  }
+ ],
+ "count": 12,
+ "fetched_at": 1795234026
+}

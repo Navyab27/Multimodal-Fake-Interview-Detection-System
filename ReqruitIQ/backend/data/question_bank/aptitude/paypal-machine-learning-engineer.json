@@ -1,0 +1,387 @@
+{
+ "round": "aptitude",
+ "company": "PayPal",
+ "role": "Machine Learning Engineer",
+ "profile": "ML / AI",
+ "search_engine": "bing",
+ "search_queries": [
+  "PayPal Machine Learning Engineer aptitude test questions with answers",
+  "PayPal placement paper aptitude questions indiabix"
+ ],
+ "questions": [
+  {
+   "id": "ib-2680",
+   "category": "ML / AI \u00b7 Artificial Intelligence",
+   "question": "A natural language generation program must decide:",
+   "options": [
+    {
+     "key": "A",
+     "text": "what to say"
+    },
+    {
+     "key": "B",
+     "text": "when to say something"
+    },
+    {
+     "key": "C",
+     "text": "why it is being used"
+    },
+    {
+     "key": "D",
+     "text": "both (a) and (b)"
+    },
+    {
+     "key": "E",
+     "text": "None of the above"
+    }
+   ],
+   "correctKey": "D",
+   "explanation": "No answer description is available. Let's discuss.",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/computer-science/artificial-intelligence/discussion-2680",
+    "title": "IndiaBix \u2014 ML / AI \u00b7 Artificial Intelligence"
+   }
+  },
+  {
+   "id": "ib-1097",
+   "category": "Python \u00b7 Generators",
+   "question": "What is the advantage of using the yield from statement in a generator function?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It replaces the yield keyword"
+    },
+    {
+     "key": "B",
+     "text": "It simplifies the generator function syntax"
+    },
+    {
+     "key": "C",
+     "text": "It allows delegation to another generator"
+    },
+    {
+     "key": "D",
+     "text": "It is used for generator initialization"
+    }
+   ],
+   "correctKey": "C",
+   "explanation": "The yield from statement in a generator function allows delegation to another generator, simplifying the syntax and enabling one generator to yield values from another.",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/python-programming/generators/discussion-1097",
+    "title": "IndiaBix \u2014 Python \u00b7 Generators"
+   }
+  },
+  {
+   "id": "ib-825",
+   "category": "DBMS \u00b7 Advanced SQL",
+   "question": "Which of the following is true concerning a procedure?",
+   "options": [
+    {
+     "key": "A",
+     "text": "You do not create them with SQL."
+    },
+    {
+     "key": "B",
+     "text": "They do not need to have a unique name."
+    },
+    {
+     "key": "C",
+     "text": "They include procedural and SQL statements."
+    },
+    {
+     "key": "D",
+     "text": "They are the same thing as a function."
+    }
+   ],
+   "correctKey": "C",
+   "explanation": "No answer description is available. Let's discuss.",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/database/advanced-sql/discussion-825",
+    "title": "IndiaBix \u2014 DBMS \u00b7 Advanced SQL"
+   }
+  },
+  {
+   "id": "ib-175",
+   "category": "Data Interpretation \u00b7 Table Charts",
+   "question": "In the year 1997, which state had the lowest percentage of candidates selected over the candidates appeared?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Delhi"
+    },
+    {
+     "key": "B",
+     "text": "H.P"
+    },
+    {
+     "key": "C",
+     "text": "U.P"
+    },
+    {
+     "key": "D",
+     "text": "Punjab"
+    }
+   ],
+   "correctKey": "D",
+   "explanation": "The percentages of candidates selected over the candidates appeared in 1997, for various states are: (i) For Delhi = 94 x 100 % = 1.175%. 8000 (ii) For H.P. = 82 x 100 % = 1.051%. 7800 (iii) For U.P. = 78 x 100 % = 1.040%. 7500 (iv) For Punjab 85 x 100 % = 1.037%. 8200 (v) For Haryana 75 x 100 % = 1.172%. 6400 Clearly, this percentage is lowest for Punjab.",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/data-interpretation/table-charts/discussion-175",
+    "title": "IndiaBix \u2014 Data Interpretation \u00b7 Table Charts"
+   }
+  },
+  {
+   "id": "ib-320",
+   "category": "Quantitative Aptitude \u00b7 Percentage",
+   "question": "In a certain school, 20% of students are below 8 years of age. The number of students above 8 years of age is of the number of students of 8 years of age which is 48. What is the total number of students in the school?",
+   "options": [
+    {
+     "key": "A",
+     "text": "72"
+    },
+    {
+     "key": "B",
+     "text": "80"
+    },
+    {
+     "key": "C",
+     "text": "120"
+    },
+    {
+     "key": "D",
+     "text": "150"
+    },
+    {
+     "key": "E",
+     "text": "100"
+    }
+   ],
+   "correctKey": "E",
+   "explanation": "Let the number of students be x . Then, Number of students above 8 years of age = (100 - 20)% of x = 80% of x . 2/3 80/100 x = 100. Video Explanation: https://youtu.be/yPfocU6DA2M",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/aptitude/percentage/discussion-320",
+    "title": "IndiaBix \u2014 Quantitative Aptitude \u00b7 Percentage"
+   }
+  },
+  {
+   "id": "ib-67",
+   "category": "Logical Reasoning \u00b7 Number Series",
+   "question": "Look at this series: 664, 332, 340, 170, ____, 89, ... What number should fill the blank?",
+   "options": [
+    {
+     "key": "A",
+     "text": "85"
+    },
+    {
+     "key": "B",
+     "text": "97"
+    },
+    {
+     "key": "C",
+     "text": "109"
+    },
+    {
+     "key": "D",
+     "text": "178"
+    }
+   ],
+   "correctKey": "D",
+   "explanation": "This is an alternating division and addition series: First, divide by 2, and then add 8.",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/logical-reasoning/number-series/discussion-67",
+    "title": "IndiaBix \u2014 Logical Reasoning \u00b7 Number Series"
+   }
+  },
+  {
+   "id": "ib-679",
+   "category": "Quantitative Aptitude \u00b7 Permutation & Combination",
+   "question": "In how many different ways can the letters of the word 'MATHEMATICS' be arranged so that the vowels always come together?",
+   "options": [
+    {
+     "key": "A",
+     "text": "10080"
+    },
+    {
+     "key": "B",
+     "text": "4989600"
+    },
+    {
+     "key": "C",
+     "text": "120960"
+    },
+    {
+     "key": "D",
+     "text": "None of these"
+    }
+   ],
+   "correctKey": "C",
+   "explanation": "In the word 'MATHEMATICS', we treat the vowels AEAI as one letter. Thus, we have MTHMTCS (AEAI). Now, we have to arrange 8 letters, out of which M occurs twice, T occurs twice and the rest are different. 8!/(2!)(2!) Now, AEAI has 4 letters in which A occurs 2 times and the rest are different. 4!/2! Required number of words = (10080 x 12) = 120960.",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/aptitude/permutation-and-combination/discussion-679",
+    "title": "IndiaBix \u2014 Quantitative Aptitude \u00b7 Permutation & Combination"
+   }
+  },
+  {
+   "id": "ib-700",
+   "category": "Quantitative Aptitude \u00b7 Probability",
+   "question": "A bag contains 2 red, 3 green and 2 blue balls. Two balls are drawn at random. What is the probability that none of the balls drawn is blue?",
+   "options": [
+    {
+     "key": "A",
+     "text": "10/21"
+    },
+    {
+     "key": "B",
+     "text": "11/21"
+    },
+    {
+     "key": "C",
+     "text": "2/7"
+    },
+    {
+     "key": "D",
+     "text": "5/7"
+    }
+   ],
+   "correctKey": "A",
+   "explanation": "Total number of balls = (2 + 3 + 2) = 7. Let S be the sample space. (7 x 6)/(2 x 1) Let E = Event of drawing 2 balls, none of which is blue. (5 x 4)/(2 x 1) P(E) = n (E) = 10 . n (S) 21",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/aptitude/probability/discussion-700",
+    "title": "IndiaBix \u2014 Quantitative Aptitude \u00b7 Probability"
+   }
+  },
+  {
+   "id": "ib-2562",
+   "category": "ML / AI \u00b7 Artificial Intelligence",
+   "question": "A network with named nodes and labeled arcs that can be used to represent certain natural language grammars to facilitate parsing.",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tree Network"
+    },
+    {
+     "key": "B",
+     "text": "Star Network"
+    },
+    {
+     "key": "C",
+     "text": "Transition Network"
+    },
+    {
+     "key": "D",
+     "text": "Complete Network"
+    },
+    {
+     "key": "E",
+     "text": "None of the above"
+    }
+   ],
+   "correctKey": "C",
+   "explanation": "No answer description is available. Let's discuss.",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/computer-science/artificial-intelligence/discussion-2562",
+    "title": "IndiaBix \u2014 ML / AI \u00b7 Artificial Intelligence"
+   }
+  },
+  {
+   "id": "ib-1094",
+   "category": "Python \u00b7 Generators",
+   "question": "How does a generator handle large datasets compared to a list?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Generators are slower than lists for large datasets"
+    },
+    {
+     "key": "B",
+     "text": "Generators consume more memory than lists"
+    },
+    {
+     "key": "C",
+     "text": "Generators are not suitable for large datasets"
+    },
+    {
+     "key": "D",
+     "text": "Generators are more memory-efficient than lists"
+    }
+   ],
+   "correctKey": "D",
+   "explanation": "Generators produce values on-the-fly, allowing them to handle large datasets efficiently by not storing the entire sequence in memory. This makes generators more memory-efficient than lists.",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/python-programming/generators/discussion-1094",
+    "title": "IndiaBix \u2014 Python \u00b7 Generators"
+   }
+  },
+  {
+   "id": "ib-815",
+   "category": "DBMS \u00b7 Advanced SQL",
+   "question": "Which of the following statements is true concerning routines and triggers?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Both consist of procedural code."
+    },
+    {
+     "key": "B",
+     "text": "Both have to be called to operate."
+    },
+    {
+     "key": "C",
+     "text": "Both run automatically."
+    },
+    {
+     "key": "D",
+     "text": "Both are stored in the database."
+    }
+   ],
+   "correctKey": "A",
+   "explanation": "No answer description is available. Let's discuss.",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/database/advanced-sql/discussion-815",
+    "title": "IndiaBix \u2014 DBMS \u00b7 Advanced SQL"
+   }
+  },
+  {
+   "id": "ib-178",
+   "category": "Data Interpretation \u00b7 Table Charts",
+   "question": "The number of candidates selected from Haryana during the period under review is approximately what percent of the number selected from Delhi during this period?",
+   "options": [
+    {
+     "key": "A",
+     "text": "79.5%"
+    },
+    {
+     "key": "B",
+     "text": "81%"
+    },
+    {
+     "key": "C",
+     "text": "84.5%"
+    },
+    {
+     "key": "D",
+     "text": "88.5%"
+    }
+   ],
+   "correctKey": "D",
+   "explanation": "Required percentage = (75 + 75 + 55 + 60 + 75) x 100 % (94 + 48 + 82 + 90 + 70) = 340 x 100 % 384 = 88.54% 88.5%",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/data-interpretation/table-charts/discussion-178",
+    "title": "IndiaBix \u2014 Data Interpretation \u00b7 Table Charts"
+   }
+  }
+ ],
+ "count": 12,
+ "fetched_at": 1795101682
+}

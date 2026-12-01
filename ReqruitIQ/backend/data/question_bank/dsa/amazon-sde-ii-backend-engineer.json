@@ -1,0 +1,331 @@
+{
+ "round": "dsa",
+ "company": "Amazon",
+ "role": "SDE II Backend Engineer",
+ "profile": "Backend / Systems",
+ "search_engine": "none",
+ "problems": [
+  {
+   "id": "lc-two-sum",
+   "kind": "function",
+   "title": "Two Sum",
+   "tag": "LeetCode 1 \u00b7 Easy",
+   "difficulty": "Easy",
+   "topics": [
+    "Array",
+    "Hash Table"
+   ],
+   "statement": "You are given an array of integers \nnums\n and an integer \ntarget\n, return \nindices of the two numbers such that they add up to \ntarget\n.\n\nYou may assume that each input would have \nexactly\n one solution\n, and you may not use the \nsame\n element twice.\n\nYou can return the answer in any order.\n\nExample 1:\n\nInput:\n\nnums = [2,7,11,15], target = 9\n\nOutput:\n\n[0,1]\n\nExplanation:\n\nThe sum of \nnums[0]\n and \nnums[1]\n is \n2 + 7 = 9\n, which equals the target. Therefore, the indices \n[0, 1]\n are returned.\n\nExample 2:\n\nInput:\n\nnums = [3,2,4], target = 6\n\nOutput:\n\n[1,2]\n\nExplanation:\n\nThe sum of \nnums[1]\n and \nnums[2]\n is \n2 + 4 = 6\n, which equals the target. Therefore, the indices \n[1, 2]\n are returned.\n\nExample 3:\n\nInput:\n\nnums = [3,3], target = 6\n\nOutput:\n\n[0,1]\n\nExplanation:\n\nThe sum of \nnums[0]\n and \nnums[1]\n is \n3 + 3 = 6\n, which equals the target. Therefore, the indices \n[0, 1]\n are returned.\n\nConstraints:\n\n\u2022 \n2 <= nums.length <= 10\n^4\n\n\u2022 \n-10\n^9\n <= nums[i] <= 10\n^9\n\n\u2022 \n-10\n^9\n <= target <= 10\n^9\n\n\u2022 \nOnly one valid answer exists.\n\nFollow-up: \nCan you come up with an algorithm that is less than \nO(n\n^2\n)\n\ntime complexity?",
+   "time_target": "O(n)",
+   "space_target": "O(n)",
+   "func_name": "twoSum",
+   "params": [
+    {
+     "name": "nums",
+     "type": "integer[]"
+    },
+    {
+     "name": "target",
+     "type": "integer"
+    }
+   ],
+   "return_type": "integer[]",
+   "languages": [
+    "python",
+    "javascript",
+    "typescript",
+    "java",
+    "cpp",
+    "go"
+   ],
+   "starter": {
+    "cpp": "class Solution {\npublic:\n    vector<int> twoSum(vector<int>& nums, int target) {\n        \n    }\n};",
+    "java": "class Solution {\n    public int[] twoSum(int[] nums, int target) {\n        \n    }\n}",
+    "python": "class Solution:\n    def twoSum(self, nums: list[int], target: int) -> list[int]:\n        ",
+    "javascript": "/**\n * @param {number[]} nums\n * @param {number} target\n * @return {number[]}\n */\nvar twoSum = function(nums, target) {\n    \n};",
+    "typescript": "function twoSum(nums: number[], target: number): number[] {\n    \n};",
+    "go": "func twoSum(nums []int, target int) []int {\n    \n}"
+   },
+   "samples": [
+    {
+     "id": 1,
+     "name": "Example 1",
+     "description": "nums = [2, 7, 11, 15], target = 9 \u2192 [0, 1]",
+     "args": [
+      [
+       2,
+       7,
+       11,
+       15
+      ],
+      9
+     ],
+     "expected": [
+      0,
+      1
+     ]
+    },
+    {
+     "id": 2,
+     "name": "Example 2",
+     "description": "nums = [3, 2, 4], target = 6 \u2192 [1, 2]",
+     "args": [
+      [
+       3,
+       2,
+       4
+      ],
+      6
+     ],
+     "expected": [
+      1,
+      2
+     ]
+    },
+    {
+     "id": 3,
+     "name": "Example 3",
+     "description": "nums = [3, 3], target = 6 \u2192 [0, 1]",
+     "args": [
+      [
+       3,
+       3
+      ],
+      6
+     ],
+     "expected": [
+      0,
+      1
+     ]
+    }
+   ],
+   "hidden_count": 6,
+   "perf_name": null,
+   "source": {
+    "site": "LeetCode",
+    "url": "https://leetcode.com/problems/two-sum/",
+    "title": "LeetCode 1. Two Sum",
+    "found_via": {
+     "kind": "company-list",
+     "url": "https://github.com/liquidslr/leetcode-company-wise-problems/tree/main/Amazon",
+     "period": "six months",
+     "frequency": 100.0,
+     "detail": "Tagged Amazon on LeetCode (six months, frequency 100)"
+    }
+   }
+  },
+  {
+   "id": "lc-top-k-frequent-elements",
+   "kind": "function",
+   "title": "Top K Frequent Elements",
+   "tag": "LeetCode 347 \u00b7 Medium",
+   "difficulty": "Medium",
+   "topics": [
+    "Array",
+    "Hash Table",
+    "Divide and Conquer",
+    "Sorting",
+    "Heap (Priority Queue)",
+    "Bucket Sort",
+    "Counting",
+    "Quickselect"
+   ],
+   "statement": "Given an integer array \nnums\n and an integer \nk\n, return \nthe\n\nk\n\nmost frequent elements\n. You may return the answer in \nany order\n.\n\nExample 1:\n\nInput:\n\nnums = [1,1,1,2,2,3], k = 2\n\nOutput:\n\n[1,2]\n\nExample 2:\n\nInput:\n\nnums = [1], k = 1\n\nOutput:\n\n[1]\n\nExample 3:\n\nInput:\n\nnums = [1,2,1,2,1,2,3,1,3,2], k = 2\n\nOutput:\n\n[1,2]\n\nConstraints:\n\n\u2022 \n1 <= nums.length <= 10\n^5\n\n\u2022 \n-10\n^4\n <= nums[i] <= 10\n^4\n\n\u2022 \nk\n is in the range \n[1, the number of unique elements in the array]\n.\n\n\u2022 \nIt is \nguaranteed\n that the answer is \nunique\n.\n\nFollow up:\n Your algorithm's time complexity must be better than \nO(n log n)\n, where n is the array's size.",
+   "time_target": "O(n)",
+   "space_target": "O(n)",
+   "func_name": "topKFrequent",
+   "params": [
+    {
+     "name": "nums",
+     "type": "integer[]"
+    },
+    {
+     "name": "k",
+     "type": "integer"
+    }
+   ],
+   "return_type": "integer[]",
+   "languages": [
+    "python",
+    "javascript",
+    "typescript",
+    "java",
+    "cpp",
+    "go"
+   ],
+   "starter": {
+    "cpp": "class Solution {\npublic:\n    vector<int> topKFrequent(vector<int>& nums, int k) {\n        \n    }\n};",
+    "java": "class Solution {\n    public int[] topKFrequent(int[] nums, int k) {\n        \n    }\n}",
+    "python": "class Solution:\n    def topKFrequent(self, nums: list[int], k: int) -> list[int]:\n        ",
+    "javascript": "/**\n * @param {number[]} nums\n * @param {number} k\n * @return {number[]}\n */\nvar topKFrequent = function(nums, k) {\n    \n};",
+    "typescript": "function topKFrequent(nums: number[], k: number): number[] {\n    \n};",
+    "go": "func topKFrequent(nums []int, k int) []int {\n    \n}"
+   },
+   "samples": [
+    {
+     "id": 1,
+     "name": "Example 1",
+     "description": "nums = [1, 1, 1, 2, 2, 3], k = 2 \u2192 [1, 2]",
+     "args": [
+      [
+       1,
+       1,
+       1,
+       2,
+       2,
+       3
+      ],
+      2
+     ],
+     "expected": [
+      1,
+      2
+     ]
+    },
+    {
+     "id": 2,
+     "name": "Example 2",
+     "description": "nums = [1], k = 1 \u2192 [1]",
+     "args": [
+      [
+       1
+      ],
+      1
+     ],
+     "expected": [
+      1
+     ]
+    },
+    {
+     "id": 3,
+     "name": "Example 3",
+     "description": "nums = [1, 2, 1, 2, 1, 2, 3, 1, 3, 2], k = 2 \u2192 [1, 2]",
+     "args": [
+      [
+       1,
+       2,
+       1,
+       2,
+       1,
+       2,
+       3,
+       1,
+       3,
+       2
+      ],
+      2
+     ],
+     "expected": [
+      1,
+      2
+     ]
+    }
+   ],
+   "hidden_count": 6,
+   "perf_name": null,
+   "source": {
+    "site": "LeetCode",
+    "url": "https://leetcode.com/problems/top-k-frequent-elements/",
+    "title": "LeetCode 347. Top K Frequent Elements",
+    "found_via": {
+     "kind": "company-list",
+     "url": "https://github.com/liquidslr/leetcode-company-wise-problems/tree/main/Amazon",
+     "period": "six months",
+     "frequency": 68.5,
+     "detail": "Tagged Amazon on LeetCode (six months, frequency 68)"
+    }
+   }
+  },
+  {
+   "id": "lc-minimum-window-substring",
+   "kind": "function",
+   "title": "Minimum Window Substring",
+   "tag": "LeetCode 76 \u00b7 Hard",
+   "difficulty": "Hard",
+   "topics": [
+    "Hash Table",
+    "String",
+    "Sliding Window"
+   ],
+   "statement": "Given two strings \ns\n and \nt\n of lengths \nm\n and \nn\n respectively, return \nthe \nminimum window\n\nsubstring\n of \ns\n such that every character in \nt\n (\nincluding duplicates\n) is included in the window\n. If there is no such substring, return \nthe empty string \n\"\"\n.\n\nThe testcases will be generated such that the answer is \nunique\n.\n\nExample 1:\n\nInput:\n s = \"ADOBECODEBANC\", t = \"ABC\"\n\nOutput:\n \"BANC\"\n\nExplanation:\n The minimum window substring \"BANC\" includes 'A', 'B', and 'C' from string t.\n\nExample 2:\n\nInput:\n s = \"a\", t = \"a\"\n\nOutput:\n \"a\"\n\nExplanation:\n The entire string s is the minimum window.\n\nExample 3:\n\nInput:\n s = \"a\", t = \"aa\"\n\nOutput:\n \"\"\n\nExplanation:\n Both 'a's from t must be included in the window.\nSince the largest window of s only has one 'a', return empty string.\n\nConstraints:\n\n\u2022 \nm == s.length\n\n\u2022 \nn == t.length\n\n\u2022 \n1 <= m, n <= 10\n^5\n\n\u2022 \ns\n and \nt\n consist of uppercase and lowercase English letters.\n\nFollow up:\n Could you find an algorithm that runs in \nO(m + n)\n time?",
+   "time_target": "O(m + n)",
+   "space_target": "O(1) (since the alphabet size is bounded",
+   "func_name": "minWindow",
+   "params": [
+    {
+     "name": "s",
+     "type": "string"
+    },
+    {
+     "name": "t",
+     "type": "string"
+    }
+   ],
+   "return_type": "string",
+   "languages": [
+    "python",
+    "javascript",
+    "typescript",
+    "java",
+    "cpp",
+    "go"
+   ],
+   "starter": {
+    "cpp": "class Solution {\npublic:\n    string minWindow(string s, string t) {\n        \n    }\n};",
+    "java": "class Solution {\n    public String minWindow(String s, String t) {\n        \n    }\n}",
+    "python": "class Solution:\n    def minWindow(self, s: str, t: str) -> str:\n        ",
+    "javascript": "/**\n * @param {string} s\n * @param {string} t\n * @return {string}\n */\nvar minWindow = function(s, t) {\n    \n};",
+    "typescript": "function minWindow(s: string, t: string): string {\n    \n};",
+    "go": "func minWindow(s string, t string) string {\n    \n}"
+   },
+   "samples": [
+    {
+     "id": 1,
+     "name": "Example 1",
+     "description": "s = \"ADOBECODEBANC\", t = \"ABC\" \u2192 \"BANC\"",
+     "args": [
+      "ADOBECODEBANC",
+      "ABC"
+     ],
+     "expected": "BANC"
+    },
+    {
+     "id": 2,
+     "name": "Example 2",
+     "description": "s = \"a\", t = \"a\" \u2192 \"a\"",
+     "args": [
+      "a",
+      "a"
+     ],
+     "expected": "a"
+    },
+    {
+     "id": 3,
+     "name": "Example 3",
+     "description": "s = \"a\", t = \"aa\" \u2192 \"\"",
+     "args": [
+      "a",
+      "aa"
+     ],
+     "expected": ""
+    }
+   ],
+   "hidden_count": 6,
+   "perf_name": null,
+   "source": {
+    "site": "LeetCode",
+    "url": "https://leetcode.com/problems/minimum-window-substring/",
+    "title": "LeetCode 76. Minimum Window Substring",
+    "found_via": {
+     "kind": "company-list",
+     "url": "https://github.com/liquidslr/leetcode-company-wise-problems/tree/main/Amazon",
+     "period": "six months",
+     "frequency": 62.4,
+     "detail": "Tagged Amazon on LeetCode (six months, frequency 62)"
+    }
+   }
+  }
+ ],
+ "count": 3,
+ "fetched_at": 1795081639
+}

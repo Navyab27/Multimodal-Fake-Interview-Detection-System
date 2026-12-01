@@ -1,0 +1,129 @@
+{
+ "round": "cultural",
+ "company": "Google",
+ "role": "Software Engineer (L4/L5)",
+ "values": [
+  {
+   "name": "Focus on the user and all else will follow",
+   "description": "Prioritize the user experience above all else in every decision."
+  },
+  {
+   "name": "It\u2019s best to do one thing really, really well",
+   "description": "Concentrate on mastering your core area and continuously improve it."
+  },
+  {
+   "name": "Fast is better than slow",
+   "description": "Strive for speed and efficiency in all products and processes."
+  },
+  {
+   "name": "Democracy on the web works",
+   "description": "Collaborate openly and value collective contributions, such as open\u2011source work."
+  },
+  {
+   "name": "You can make money without doing evil",
+   "description": "Act ethically, ensuring advertising and revenue practices are transparent and non\u2011deceptive."
+  },
+  {
+   "name": "The need for information crosses all borders",
+   "description": "Embrace global perspectives and work to make services accessible worldwide."
+  },
+  {
+   "name": "You can be serious without a suit",
+   "description": "Maintain a casual, fun environment while delivering high\u2011impact work."
+  },
+  {
+   "name": "Great just isn\u2019t good enough",
+   "description": "Continuously push beyond current achievements, seeking constant improvement."
+  }
+ ],
+ "values_url": "https://about.google/philosophy/",
+ "search_engine": "none",
+ "questions": [
+  {
+   "id": "cult-live-1-9c0cfb",
+   "title": "Cross\u2011team collaboration",
+   "category": "Democracy on the web works",
+   "prompt": "Give an example of a time you had to collaborate effectively with a team from a different department.",
+   "value": {
+    "name": "Democracy on the web works",
+    "description": "Collaborate openly and value collective contributions, such as open\u2011source work.",
+    "source_url": "https://about.google/philosophy/"
+   },
+   "look_for": [
+    "Demonstrates open communication and knowledge sharing across departments",
+    "Shows respect for differing expertise and builds consensus toward shared goals",
+    "Highlights impact of collaboration on delivering user\u2011focused outcomes"
+   ],
+   "sampleAnswer": {
+    "situation": "In my last role as a software developer at a digital marketing firm, our development team was tasked with creating a new analytics tool. This tool was intended to provide in-depth customer engagement metrics. To ensure its effectiveness, we needed to collaborate closely with the marketing department, who were the end-users of this tool.",
+    "task": "My responsibility was not only to contribute to the development of the tool but also to ensure that it met the specific needs and expectations of the marketing team.",
+    "action": "To facilitate this collaboration, I initiated a series of joint meetings between the development and marketing teams. During these meetings, we discussed the marketing team's requirements and expectations in detail. I made sure to ask clarifying questions to fully understand their needs and to explain technical constraints and possibilities in a way that was accessible to non-technical team members. We decided to adopt an agile development approach, allowing for iterative feedback and adjustments. I also set up a shared communication channel for continuous dialogue and updates. My focus was on maintaining clear and open communication throughout the development process, ensuring that both teams were aligned on the goals and progress of the project.",
+    "result": "This collaborative approach proved highly effective. The marketing team's insights were invaluable in shaping the tool\u2019s functionality, and our iterative process allowed us to fine-tune features and interfaces in response to their feedback. The final product was well-received by the marketing team, significantly enhancing their workflow and data analysis capabilities. This experience underscored the importance of cross-departmental collaboration in developing software that truly meets user needs. It also honed my skills in translating technical concepts to non-technical audiences and reinforced the value of clear, continuous communication in collaborative projects."
+   },
+   "sample_source": "github",
+   "source": {
+    "site": "GitHub \u00b7 awesome-behavioral-interviews",
+    "url": "https://github.com/ashishps1/awesome-behavioral-interviews",
+    "title": "Behavioral interview question bank"
+   }
+  },
+  {
+   "id": "cult-live-2-1f7004",
+   "title": "Inclusive product design",
+   "category": "The need for information crosses all borders",
+   "prompt": "How would you design/test a product to make sure its diverse/inclusive to all users?",
+   "value": {
+    "name": "The need for information crosses all borders",
+    "description": "Embrace global perspectives and work to make services accessible worldwide.",
+    "source_url": "https://about.google/philosophy/"
+   },
+   "look_for": [
+    "Describes systematic approach to understand diverse user needs globally",
+    "Includes accessibility, localization, and bias\u2011mitigation strategies",
+    "Shows testing and validation with varied user groups to ensure equitable experience"
+   ],
+   "sampleAnswer": {
+    "situation": "In my previous role at a software development company, we were creating a new health and fitness app. Early in the design phase, it became apparent that our initial user interface and content did not adequately address the diverse needs and experiences of all potential users, including those with disabilities and from various cultural backgrounds.",
+    "task": "My task was to lead the effort in redesigning and testing the app to ensure it was inclusive and accessible to a broad user base, including people with different abilities and from diverse cultural backgrounds.",
+    "action": "To address this, I initiated a comprehensive review of our design and development process. I advocated for and implemented the following actions: User Research: Conducted extensive user research to understand the needs and preferences of a diverse user group. This included surveys, interviews, and focus groups with participants of varied ages, abilities, and cultural backgrounds.",
+    "result": "The revised app received positive feedback for its inclusivity and user-friendly design. Users particularly appreciated features such as adjustable text sizes, high-contrast color schemes, and culturally diverse content. This approach not only broadened our market reach but also positively impacted our brand image. The project taught me the importance of empathy in design, the value of diverse perspectives in developing products, and the need for ongoing user engagement to create truly inclusive software solutions."
+   },
+   "sample_source": "github",
+   "source": {
+    "site": "GitHub \u00b7 awesome-behavioral-interviews",
+    "url": "https://github.com/ashishps1/awesome-behavioral-interviews",
+    "title": "Behavioral interview question bank"
+   }
+  },
+  {
+   "id": "cult-live-3-15b830",
+   "title": "Complex technical excellence",
+   "category": "Great just isn\u2019t good enough",
+   "prompt": "Tell me about a complex technical project you've worked on.",
+   "value": {
+    "name": "Great just isn\u2019t good enough",
+    "description": "Continuously push beyond current achievements, seeking constant improvement.",
+    "source_url": "https://about.google/philosophy/"
+   },
+   "look_for": [
+    "Explains deep technical challenge and rigorous problem\u2011solving process",
+    "Emphasizes performance, scalability, and reliability improvements",
+    "Links technical decisions to delivering superior user experience"
+   ],
+   "sampleAnswer": {
+    "situation": "In my previous role as a software developer at a data analytics company, we embarked on a project to develop a large-scale data processing and analysis platform. The platform was designed to handle vast amounts of data from various sources and provide real-time analytics.",
+    "task": "My task was to lead the backend development team responsible for creating the data processing engine. This engine needed to be highly efficient, scalable, and capable of processing terabytes of data in real-time.",
+    "action": "To tackle this challenge, I started by conducting thorough research to choose the right technology stack that could meet our performance requirements. We decided on using a combination of high-performance computing techniques and distributed processing frameworks. I led my team in designing a microservices architecture to ensure scalability and maintainability. We employed advanced algorithms for data processing and used distributed computing frameworks like Apache Spark for handling large-scale data. Throughout the development process, I ensured that we followed best practices in code reviews, testing, and documentation. I also worked closely with the front-end team and data scientists to ensure seamless integration and alignment with the user interface and data analysis needs.",
+    "result": "After several months of development, the platform was successfully launched. It was able to process and analyze data at a scale and speed that significantly exceeded our initial benchmarks. Our clients were able to gain insights from their data much faster than before, greatly enhancing their decision-making processes. This project was not only a technical achievement for our team but also a commercial success for the company. It taught me the importance of thoughtful architecture design, the power of teamwork, and the value of rigorous testing and optimization in building robust, high-performance software solutions."
+   },
+   "sample_source": "github",
+   "source": {
+    "site": "GitHub \u00b7 awesome-behavioral-interviews",
+    "url": "https://github.com/ashishps1/awesome-behavioral-interviews",
+    "title": "Behavioral interview question bank"
+   }
+  }
+ ],
+ "count": 3,
+ "fetched_at": 1795082670
+}

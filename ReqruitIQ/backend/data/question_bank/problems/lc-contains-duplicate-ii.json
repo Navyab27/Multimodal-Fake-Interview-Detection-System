@@ -1,0 +1,109 @@
+{
+ "id": "lc-contains-duplicate-ii",
+ "kind": "function",
+ "title": "Contains Duplicate II",
+ "tag": "LeetCode 219 \u00b7 Easy",
+ "difficulty": "Easy",
+ "topics": [
+  "Array",
+  "Hash Table",
+  "Sliding Window"
+ ],
+ "statement": "Given an integer array \nnums\n and an integer \nk\n, return \ntrue\n\nif there are two \ndistinct indices\n\ni\n and \nj\n in the array such that \nnums[i] == nums[j]\n and \nabs(i - j) <= k\n.\n\nExample 1:\n\nInput:\n nums = [1,2,3,1], k = 3\n\nOutput:\n true\n\nExample 2:\n\nInput:\n nums = [1,0,1,1], k = 1\n\nOutput:\n true\n\nExample 3:\n\nInput:\n nums = [1,2,3,1,2,3], k = 2\n\nOutput:\n false\n\nConstraints:\n\n\u2022 \n1 <= nums.length <= 10\n^5\n\n\u2022 \n-10\n^9\n <= nums[i] <= 10\n^9\n\n\u2022 \n0 <= k <= 10\n^5",
+ "func_name": "containsNearbyDuplicate",
+ "params": [
+  {
+   "name": "nums",
+   "type": "integer[]"
+  },
+  {
+   "name": "k",
+   "type": "integer"
+  }
+ ],
+ "return_type": "boolean",
+ "any_order": false,
+ "languages": [
+  "python",
+  "javascript",
+  "typescript",
+  "java",
+  "cpp",
+  "go"
+ ],
+ "starter": {
+  "cpp": "class Solution {\npublic:\n    bool containsNearbyDuplicate(vector<int>& nums, int k) {\n        \n    }\n};",
+  "java": "class Solution {\n    public boolean containsNearbyDuplicate(int[] nums, int k) {\n        \n    }\n}",
+  "python": "class Solution:\n    def containsNearbyDuplicate(self, nums: list[int], k: int) -> bool:\n        ",
+  "javascript": "/**\n * @param {number[]} nums\n * @param {number} k\n * @return {boolean}\n */\nvar containsNearbyDuplicate = function(nums, k) {\n    \n};",
+  "typescript": "function containsNearbyDuplicate(nums: number[], k: number): boolean {\n    \n};",
+  "go": "func containsNearbyDuplicate(nums []int, k int) bool {\n    \n}"
+ },
+ "cases": [
+  {
+   "id": 1,
+   "name": "Example 1",
+   "visible": true,
+   "description": "nums = [1, 2, 3, 1], k = 3 \u2192 true",
+   "args": [
+    [
+     1,
+     2,
+     3,
+     1
+    ],
+    3
+   ],
+   "expected": true
+  },
+  {
+   "id": 2,
+   "name": "Example 2",
+   "visible": true,
+   "description": "nums = [1, 0, 1, 1], k = 1 \u2192 true",
+   "args": [
+    [
+     1,
+     0,
+     1,
+     1
+    ],
+    1
+   ],
+   "expected": true
+  },
+  {
+   "id": 3,
+   "name": "Example 3",
+   "visible": true,
+   "description": "nums = [1, 2, 3, 1, 2, 3], k = 2 \u2192 false",
+   "args": [
+    [
+     1,
+     2,
+     3,
+     1,
+     2,
+     3
+    ],
+    2
+   ],
+   "expected": false
+  }
+ ],
+ "perf": null,
+ "time_target": "",
+ "space_target": "",
+ "source": {
+  "site": "LeetCode",
+  "url": "https://leetcode.com/problems/contains-duplicate-ii/",
+  "title": "LeetCode 219. Contains Duplicate II",
+  "found_via": {
+   "kind": "company-list",
+   "url": "https://github.com/liquidslr/leetcode-company-wise-problems/tree/main/Netflix",
+   "period": "all",
+   "frequency": 69.4,
+   "detail": "Tagged Netflix on LeetCode (all, frequency 69)"
+  }
+ }
+}

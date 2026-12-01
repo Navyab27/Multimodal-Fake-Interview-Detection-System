@@ -1,0 +1,79 @@
+{
+ "round": "cultural",
+ "company": "Meta",
+ "role": "Machine Learning Engineer",
+ "values": [],
+ "values_url": "https://ai.meta.com/",
+ "search_engine": "duckduckgo",
+ "questions": [
+  {
+   "id": "cult-live-1-25bafe",
+   "title": "Cross\u2011Team Collaboration",
+   "category": "Collaboration & Influence",
+   "prompt": "Describe a past project where you had to collaborate across multiple engineering and product teams.",
+   "value": null,
+   "look_for": [
+    "Coordinates multiple engineering and product groups effectively",
+    "Aligns differing priorities toward a shared goal",
+    "Navigates dependencies and resolves friction to deliver the project"
+   ],
+   "sampleAnswer": {
+    "situation": "",
+    "task": "",
+    "action": "",
+    "result": ""
+   },
+   "sample_source": null,
+   "source": {
+    "site": "dataford.io",
+    "url": "https://dataford.io/interview-guides/meta-platforms/machine-learning-engineer",
+    "title": "Meta Platforms Machine Learning Engineer Interview Questions 2026",
+    "found_via": "duckduckgo"
+   }
+  },
+  {
+   "id": "cult-live-2-1be732",
+   "title": "Tell me about a time you strongly disagr",
+   "category": "Behavioral",
+   "prompt": "Tell me about a time you strongly disagreed with your manager or team lead regarding a technical decision. How did you handle it, and what was the outcome?",
+   "value": null,
+   "look_for": [],
+   "sampleAnswer": {
+    "situation": "While leading the development of a fraud\u2011detection model for our payments platform, my manager insisted we use a traditional gradient\u2011boosted tree approach because it was familiar to the team, even though the data exhibited high dimensional sparse features. I believed a deep learning architecture with embeddings would capture the complex interactions more effectively. The disagreement surfaced during a sprint planning meeting where the technical direction for the next iteration was being set.",
+    "task": "I needed to convince the manager and the broader team that a neural\u2011network\u2011based solution was worth the additional engineering effort and compute cost, while still meeting our tight delivery timeline. My responsibility was to provide a data\u2011driven justification and a low\u2011risk prototype to evaluate the hypothesis. I also had to maintain team cohesion and keep the project on schedule.",
+    "action": "I gathered a small, cross\u2011functional sub\u2011team and built a rapid proof\u2011of\u2011concept using a lightweight PyTorch model on a sampled dataset, documenting performance metrics, training time, and resource usage. I then presented a side\u2011by\u2011side comparison, highlighting a 12% lift in recall at the same false\u2011positive rate and a clear path to scale the solution. To address concerns, I proposed a phased rollout where the new model would run in shadow mode alongside the existing tree model for one sprint before full deployment.",
+    "result": "The manager approved the shadow deployment, and after two weeks the deep\u2011learning model consistently outperformed the gradient\u2011boosted trees, leading to a 9% reduction in fraud losses. The team adopted the new architecture, and the project stayed within the original timeline. This experience reinforced a culture of evidence\u2011based decision\u2011making and improved trust between engineering and leadership."
+   },
+   "sample_source": "ai",
+   "source": {
+    "site": "dataford.io",
+    "url": "https://dataford.io/interview-guides/meta/machine-learning-engineer",
+    "title": "Meta Machine Learning Engineer Interview Questions 2026",
+    "found_via": "duckduckgo"
+   }
+  },
+  {
+   "id": "cult-live-3-7b393f",
+   "title": "Describe a major technical project that ",
+   "category": "Behavioral",
+   "prompt": "Describe a major technical project that took significantly longer than initially estimated. What factors caused the delay, and how did you adjust scope?",
+   "value": null,
+   "look_for": [],
+   "sampleAnswer": {
+    "situation": "",
+    "task": "",
+    "action": "",
+    "result": ""
+   },
+   "sample_source": null,
+   "source": {
+    "site": "dataford.io",
+    "url": "https://dataford.io/interview-guides/meta/machine-learning-engineer",
+    "title": "Meta Machine Learning Engineer Interview Questions 2026",
+    "found_via": "duckduckgo"
+   }
+  }
+ ],
+ "count": 3,
+ "fetched_at": 1795113489
+}

@@ -1,0 +1,85 @@
+{
+ "id": "lc-partition-equal-subset-sum",
+ "kind": "function",
+ "title": "Partition Equal Subset Sum",
+ "tag": "LeetCode 416 \u00b7 Medium",
+ "difficulty": "Medium",
+ "topics": [
+  "Array",
+  "Dynamic Programming",
+  "Knapsack Problem",
+  "0-1 Knapsack"
+ ],
+ "statement": "Given an integer array \nnums\n, return \ntrue\n\nif you can partition the array into two subsets such that the sum of the elements in both subsets is equal or \nfalse\n otherwise\n.\n\nExample 1:\n\nInput:\n nums = [1,5,11,5]\n\nOutput:\n true\n\nExplanation:\n The array can be partitioned as [1, 5, 5] and [11].\n\nExample 2:\n\nInput:\n nums = [1,2,3,5]\n\nOutput:\n false\n\nExplanation:\n The array cannot be partitioned into equal sum subsets.\n\nConstraints:\n\n\u2022 \n1 <= nums.length <= 200\n\n\u2022 \n1 <= nums[i] <= 100",
+ "func_name": "canPartition",
+ "params": [
+  {
+   "name": "nums",
+   "type": "integer[]"
+  }
+ ],
+ "return_type": "boolean",
+ "any_order": false,
+ "languages": [
+  "python",
+  "javascript",
+  "typescript",
+  "java",
+  "cpp",
+  "go"
+ ],
+ "starter": {
+  "cpp": "class Solution {\npublic:\n    bool canPartition(vector<int>& nums) {\n        \n    }\n};",
+  "java": "class Solution {\n    public boolean canPartition(int[] nums) {\n        \n    }\n}",
+  "python": "class Solution:\n    def canPartition(self, nums: list[int]) -> bool:\n        ",
+  "javascript": "/**\n * @param {number[]} nums\n * @return {boolean}\n */\nvar canPartition = function(nums) {\n    \n};",
+  "typescript": "function canPartition(nums: number[]): boolean {\n    \n};",
+  "go": "func canPartition(nums []int) bool {\n    \n}"
+ },
+ "cases": [
+  {
+   "id": 1,
+   "name": "Example 1",
+   "visible": true,
+   "description": "nums = [1, 5, 11, 5] \u2192 true",
+   "args": [
+    [
+     1,
+     5,
+     11,
+     5
+    ]
+   ],
+   "expected": true
+  },
+  {
+   "id": 2,
+   "name": "Example 2",
+   "visible": true,
+   "description": "nums = [1, 2, 3, 5] \u2192 false",
+   "args": [
+    [
+     1,
+     2,
+     3,
+     5
+    ]
+   ],
+   "expected": false
+  }
+ ],
+ "perf": null,
+ "time_target": "",
+ "space_target": "",
+ "source": {
+  "site": "LeetCode",
+  "url": "https://leetcode.com/problems/partition-equal-subset-sum/",
+  "title": "LeetCode 416. Partition Equal Subset Sum",
+  "found_via": {
+   "kind": "search",
+   "engine": "duckduckgo",
+   "url": "https://www.interviewsolver.com/interview-questions/google",
+   "title": "Google LeetCode & Coding Interview Questions | Interview Solver"
+  }
+ }
+}

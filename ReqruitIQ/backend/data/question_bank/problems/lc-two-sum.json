@@ -1,0 +1,112 @@
+{
+ "id": "lc-two-sum",
+ "kind": "function",
+ "title": "Two Sum",
+ "tag": "LeetCode 1 \u00b7 Easy",
+ "difficulty": "Easy",
+ "topics": [
+  "Array",
+  "Hash Table"
+ ],
+ "statement": "You are given an array of integers \nnums\n and an integer \ntarget\n, return \nindices of the two numbers such that they add up to \ntarget\n.\n\nYou may assume that each input would have \nexactly\n one solution\n, and you may not use the \nsame\n element twice.\n\nYou can return the answer in any order.\n\nExample 1:\n\nInput:\n\nnums = [2,7,11,15], target = 9\n\nOutput:\n\n[0,1]\n\nExplanation:\n\nThe sum of \nnums[0]\n and \nnums[1]\n is \n2 + 7 = 9\n, which equals the target. Therefore, the indices \n[0, 1]\n are returned.\n\nExample 2:\n\nInput:\n\nnums = [3,2,4], target = 6\n\nOutput:\n\n[1,2]\n\nExplanation:\n\nThe sum of \nnums[1]\n and \nnums[2]\n is \n2 + 4 = 6\n, which equals the target. Therefore, the indices \n[1, 2]\n are returned.\n\nExample 3:\n\nInput:\n\nnums = [3,3], target = 6\n\nOutput:\n\n[0,1]\n\nExplanation:\n\nThe sum of \nnums[0]\n and \nnums[1]\n is \n3 + 3 = 6\n, which equals the target. Therefore, the indices \n[0, 1]\n are returned.\n\nConstraints:\n\n\u2022 \n2 <= nums.length <= 10\n^4\n\n\u2022 \n-10\n^9\n <= nums[i] <= 10\n^9\n\n\u2022 \n-10\n^9\n <= target <= 10\n^9\n\n\u2022 \nOnly one valid answer exists.\n\nFollow-up: \nCan you come up with an algorithm that is less than \nO(n\n^2\n)\n\ntime complexity?",
+ "func_name": "twoSum",
+ "params": [
+  {
+   "name": "nums",
+   "type": "integer[]"
+  },
+  {
+   "name": "target",
+   "type": "integer"
+  }
+ ],
+ "return_type": "integer[]",
+ "any_order": true,
+ "languages": [
+  "python",
+  "javascript",
+  "typescript",
+  "java",
+  "cpp",
+  "go"
+ ],
+ "starter": {
+  "cpp": "class Solution {\npublic:\n    vector<int> twoSum(vector<int>& nums, int target) {\n        \n    }\n};",
+  "java": "class Solution {\n    public int[] twoSum(int[] nums, int target) {\n        \n    }\n}",
+  "python": "class Solution:\n    def twoSum(self, nums: list[int], target: int) -> list[int]:\n        ",
+  "javascript": "/**\n * @param {number[]} nums\n * @param {number} target\n * @return {number[]}\n */\nvar twoSum = function(nums, target) {\n    \n};",
+  "typescript": "function twoSum(nums: number[], target: number): number[] {\n    \n};",
+  "go": "func twoSum(nums []int, target int) []int {\n    \n}"
+ },
+ "cases": [
+  {
+   "id": 1,
+   "name": "Example 1",
+   "visible": true,
+   "description": "nums = [2, 7, 11, 15], target = 9 \u2192 [0, 1]",
+   "args": [
+    [
+     2,
+     7,
+     11,
+     15
+    ],
+    9
+   ],
+   "expected": [
+    0,
+    1
+   ]
+  },
+  {
+   "id": 2,
+   "name": "Example 2",
+   "visible": true,
+   "description": "nums = [3, 2, 4], target = 6 \u2192 [1, 2]",
+   "args": [
+    [
+     3,
+     2,
+     4
+    ],
+    6
+   ],
+   "expected": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": 3,
+   "name": "Example 3",
+   "visible": true,
+   "description": "nums = [3, 3], target = 6 \u2192 [0, 1]",
+   "args": [
+    [
+     3,
+     3
+    ],
+    6
+   ],
+   "expected": [
+    0,
+    1
+   ]
+  }
+ ],
+ "perf": null,
+ "time_target": "",
+ "space_target": "",
+ "source": {
+  "site": "LeetCode",
+  "url": "https://leetcode.com/problems/two-sum/",
+  "title": "LeetCode 1. Two Sum",
+  "found_via": {
+   "kind": "company-list",
+   "url": "https://github.com/liquidslr/leetcode-company-wise-problems/tree/main/Meta",
+   "period": "six months",
+   "frequency": 100.0,
+   "detail": "Tagged Meta on LeetCode (six months, frequency 100)"
+  }
+ }
+}

@@ -1,0 +1,84 @@
+{
+ "round": "cultural",
+ "company": "PayPal",
+ "role": "Machine Learning Engineer",
+ "values": [],
+ "values_url": "https://www.paypal.com/in/cshelp/contact-us",
+ "search_engine": "bing",
+ "questions": [
+  {
+   "id": "cult-live-1-d8a7ba",
+   "title": "Decision-Making Under Uncertainty",
+   "category": "Problem Solving",
+   "prompt": "Tell me about a time when you had to prioritize your tasks quickly.",
+   "value": null,
+   "look_for": [
+    "Identifies multiple viable solutions",
+    "Uses data/criteria to choose",
+    "Shows impact of decision"
+   ],
+   "sampleAnswer": {
+    "situation": "In my previous role as a software developer at a fast-paced tech startup, our team was often juggling multiple projects simultaneously. There was one particular week where the demands peaked unexpectedly.",
+    "task": "I was in the middle of developing a new feature for our main product, but at the same time, a critical bug was reported in another project that I had previously worked on. This bug was causing significant issues for one of our key clients. My task was to address both the urgent bug fix and the ongoing development work without compromising the quality and timeline of either.",
+    "action": "I quickly assessed the situation and prioritized the tasks. Resolving the critical bug was the immediate priority due to its impact on the client. I communicated this to my team lead and requested a brief pause on the feature development. I then focused on identifying and fixing the bug. After dedicating a few hours to this, I was able to deploy a patch to resolve the issue. Once the urgent matter was handled, I shifted my focus back to the feature development. To manage my time effectively, I broke down the remaining development work into smaller tasks and set specific mini-deadlines. I also stayed a couple of extra hours for the next few days to ensure I was back on track with the feature development.",
+    "result": "The quick response to the bug resulted in minimal disruption for the client, who expressed their appreciation for our prompt action. The feature development was also completed on time, meeting the planned release schedule. This experience reinforced my ability to quickly prioritize tasks under pressure, the importance of effective time management, and clear communication with team leads and clients. It was a valuable lesson in balancing urgent and important tasks in a dynamic work environment."
+   },
+   "sample_source": "github",
+   "source": {
+    "site": "GitHub \u00b7 awesome-behavioral-interviews",
+    "url": "https://github.com/ashishps1/awesome-behavioral-interviews",
+    "title": "Behavioral interview question bank"
+   }
+  },
+  {
+   "id": "cult-live-2-85c57e",
+   "title": "Resolving Disagreements",
+   "category": "Collaboration",
+   "prompt": "Tell me about a time you disagreed with a colleague. How did you handle the situation?",
+   "value": null,
+   "look_for": [
+    "Acknowledges differing viewpoints",
+    "Seeks common ground",
+    "Maintains professional relationship"
+   ],
+   "sampleAnswer": {
+    "situation": "At my previous job as a software developer, we were working on a large-scale web application. A new feature was being implemented, and I had a disagreement with a colleague, whom we'll call Jake, about the best approach to database design for this feature. Jake wanted to use a NoSQL database for greater flexibility, while I believed a relational SQL database was more appropriate due to its strong consistency and established relationships between data entities.",
+    "task": "My task was to resolve this disagreement in a way that would lead to the best technical decision for the project and maintain a positive working relationship with Jake.",
+    "action": "I proposed that Jake and I have a dedicated meeting to discuss our viewpoints in detail. During the meeting, I listened carefully to Jake\u2019s reasoning and shared my perspective, emphasizing the importance of data integrity and consistency for our application\u2019s requirements. To reach a consensus, I suggested we create a small prototype for each approach, allowing us to assess the pros and cons in a practical context. We also agreed to consult with other team members and gather their insights. This collaborative approach allowed us to evaluate both options objectively.",
+    "result": "After testing both prototypes and discussing with the team, we concluded that the SQL approach was more suited to our needs. Jake appreciated the empirical and collaborative manner in which the disagreement was handled. This experience not only led to a technically sound decision for the project but also strengthened the team\u2019s ability to resolve disagreements constructively. It was a valuable lesson in the importance of open communication, collaboration, and evidence-based decision-making in software development."
+   },
+   "sample_source": "github",
+   "source": {
+    "site": "GitHub \u00b7 awesome-behavioral-interviews",
+    "url": "https://github.com/ashishps1/awesome-behavioral-interviews",
+    "title": "Behavioral interview question bank"
+   }
+  },
+  {
+   "id": "cult-live-3-f8292d",
+   "title": "Debugging Complex Issues",
+   "category": "Technical Troubleshooting",
+   "prompt": "Give an example of a time you had to debug a challenging technical issue.",
+   "value": null,
+   "look_for": [
+    "Systematically isolates root cause",
+    "Applies relevant tools/techniques",
+    "Communicates findings and fixes"
+   ],
+   "sampleAnswer": {
+    "situation": "While working as a software developer at a digital media company, our team faced a critical issue where our content management system (CMS) would sporadically crash, significantly disrupting the workflow of the content team.",
+    "task": "My task was to identify and resolve the root cause of these crashes. The challenge was heightened by the sporadic nature of the issue, which made it difficult to replicate and diagnose.",
+    "action": "I began by meticulously analyzing the system logs and error reports from each incident. Although this didn\u2019t immediately reveal the cause, it allowed me to rule out several potential issues. I then developed a hypothesis that the problem might be related to memory leaks in our application. To test this, I used a combination of profiling tools to monitor the application's memory usage over time and under various loads. After extensive testing, I discovered that under certain high-load conditions, our application was indeed running out of memory, causing the CMS to crash. I traced this back to a specific module in our code where objects were not being properly disposed of, leading to the memory leak. I refactored the problematic code to ensure proper memory management and conducted further tests to confirm the issue was resolved.",
+    "result": "After deploying the fix, we observed a significant drop in system crashes, and over the following weeks, the issue was completely resolved. This led to improved reliability of our CMS and a better workflow for the content team. From this experience, I learned the importance of systematic problem-solving and persistence in debugging, especially when faced with intermittent issues. It also highlighted the value of thorough testing and the effective use of diagnostic tools in software development."
+   },
+   "sample_source": "github",
+   "source": {
+    "site": "GitHub \u00b7 awesome-behavioral-interviews",
+    "url": "https://github.com/ashishps1/awesome-behavioral-interviews",
+    "title": "Behavioral interview question bank"
+   }
+  }
+ ],
+ "count": 3,
+ "fetched_at": 1795101757
+}

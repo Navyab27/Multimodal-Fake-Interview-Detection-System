@@ -1,0 +1,379 @@
+{
+ "round": "aptitude",
+ "company": "Google",
+ "role": "Software Engineer (L4/L5)",
+ "profile": "Software Engineering",
+ "search_engine": "none",
+ "search_queries": [
+  "Google Software Engineer (L4/L5) aptitude test questions with answers",
+  "Google placement paper aptitude questions indiabix"
+ ],
+ "questions": [
+  {
+   "id": "ib-6",
+   "category": "OOP \u00b7 Concepts",
+   "question": "Which of the following statement is correct?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Class is an instance of object."
+    },
+    {
+     "key": "B",
+     "text": "Object is an instance of a class."
+    },
+    {
+     "key": "C",
+     "text": "Class is an instance of data type."
+    },
+    {
+     "key": "D",
+     "text": "Object is an instance of data type."
+    }
+   ],
+   "correctKey": "B",
+   "explanation": "No answer description is available. Let's discuss.",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/cpp-programming/oops-concepts/discussion-6",
+    "title": "IndiaBix \u2014 OOP \u00b7 Concepts"
+   }
+  },
+  {
+   "id": "ib-821",
+   "category": "DBMS \u00b7 Advanced SQL",
+   "question": "Which of the following statements is true concerning subqueries?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Involves the use of an inner and outer query."
+    },
+    {
+     "key": "B",
+     "text": "Cannot return the same result as a query that is not a subquery."
+    },
+    {
+     "key": "C",
+     "text": "Does not start with the word SELECT."
+    },
+    {
+     "key": "D",
+     "text": "All of the above."
+    }
+   ],
+   "correctKey": "A",
+   "explanation": "No answer description is available. Let's discuss.",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/database/advanced-sql/discussion-821",
+    "title": "IndiaBix \u2014 DBMS \u00b7 Advanced SQL"
+   }
+  },
+  {
+   "id": "ib-72",
+   "category": "Networking \u00b7 TCP/IP",
+   "question": "Which of the following protocols uses both TCP and UDP?",
+   "options": [
+    {
+     "key": "A",
+     "text": "FTP"
+    },
+    {
+     "key": "B",
+     "text": "SMTP"
+    },
+    {
+     "key": "C",
+     "text": "Telnet"
+    },
+    {
+     "key": "D",
+     "text": "DNS"
+    }
+   ],
+   "correctKey": "D",
+   "explanation": "DNS uses TCP for zone exchanges between servers and UDP when a client is trying to resolve a hostname to an IP address.",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/networking/tcp-ip/discussion-72",
+    "title": "IndiaBix \u2014 Networking \u00b7 TCP/IP"
+   }
+  },
+  {
+   "id": "ib-656",
+   "category": "CS Fundamentals \u00b7 Operating Systems",
+   "question": "In MS-DOS 5.0, which is the number that acts as a code to uniquely identify the software product?",
+   "options": [
+    {
+     "key": "A",
+     "text": "MS"
+    },
+    {
+     "key": "B",
+     "text": "DOS"
+    },
+    {
+     "key": "C",
+     "text": "MS DOS"
+    },
+    {
+     "key": "D",
+     "text": "5.0"
+    },
+    {
+     "key": "E",
+     "text": "None of the above"
+    }
+   ],
+   "correctKey": "D",
+   "explanation": "No answer description is available. Let's discuss.",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/computer-science/operating-systems-concepts/discussion-656",
+    "title": "IndiaBix \u2014 CS Fundamentals \u00b7 Operating Systems"
+   }
+  },
+  {
+   "id": "ib-329",
+   "category": "Quantitative Aptitude \u00b7 Profit & Loss",
+   "question": "When a plot is sold for Rs. 18,700, the owner loses 15%. At what price must that plot be sold in order to gain 15%?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Rs. 21,000"
+    },
+    {
+     "key": "B",
+     "text": "Rs. 22,500"
+    },
+    {
+     "key": "C",
+     "text": "Rs. 25,300"
+    },
+    {
+     "key": "D",
+     "text": "Rs. 25,800"
+    }
+   ],
+   "correctKey": "C",
+   "explanation": "85 : 18700 = 115 : x 18700 x 115/85 Hence, S.P. = Rs. 25,300.",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/aptitude/profit-and-loss/discussion-329",
+    "title": "IndiaBix \u2014 Quantitative Aptitude \u00b7 Profit & Loss"
+   }
+  },
+  {
+   "id": "ib-14",
+   "category": "Logical Reasoning \u00b7 Number Series",
+   "question": "Look at this series: 2, 6, 18, 54, ... What number should come next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "108"
+    },
+    {
+     "key": "B",
+     "text": "148"
+    },
+    {
+     "key": "C",
+     "text": "162"
+    },
+    {
+     "key": "D",
+     "text": "216"
+    }
+   ],
+   "correctKey": "C",
+   "explanation": "This is a simple multiplication series. Each number is 3 times more than the previous number.",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/logical-reasoning/number-series/discussion-14",
+    "title": "IndiaBix \u2014 Logical Reasoning \u00b7 Number Series"
+   }
+  },
+  {
+   "id": "ib-453",
+   "category": "Quantitative Aptitude \u00b7 Problems on Trains",
+   "question": "A train 360 m long is running at a speed of 45 km/hr. In what time will it pass a bridge 140 m long?",
+   "options": [
+    {
+     "key": "A",
+     "text": "40 sec"
+    },
+    {
+     "key": "B",
+     "text": "42 sec"
+    },
+    {
+     "key": "C",
+     "text": "45 sec"
+    },
+    {
+     "key": "D",
+     "text": "48 sec"
+    }
+   ],
+   "correctKey": "A",
+   "explanation": "5/18 Therefore, Speed = 45 x 5 m/sec = 25 m/sec. 18 2 Total distance to be covered = (360 + 140) m = 500 m. Distance/Speed 500 x 2/25",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/aptitude/problems-on-trains/discussion-453",
+    "title": "IndiaBix \u2014 Quantitative Aptitude \u00b7 Problems on Trains"
+   }
+  },
+  {
+   "id": "ib-691",
+   "category": "Quantitative Aptitude \u00b7 Probability",
+   "question": "Two dice are thrown simultaneously. What is the probability of getting two numbers whose product is even?",
+   "options": [
+    {
+     "key": "A",
+     "text": "1/2"
+    },
+    {
+     "key": "B",
+     "text": "3/4"
+    },
+    {
+     "key": "C",
+     "text": "3/8"
+    },
+    {
+     "key": "D",
+     "text": "5/16"
+    }
+   ],
+   "correctKey": "B",
+   "explanation": "In a simultaneous throw of two dice, we have n (S) = (6 x 6) = 36. Then, E = {(1, 2), (1, 4), (1, 6), (2, 1), (2, 2), (2, 3), (2, 4), (2, 5), (2, 6), (3, 2), (3, 4), (3, 6), (4, 1), (4, 2), (4, 3), (4, 4), (4, 5), (4, 6), (5, 2), (5, 4), (5, 6), (6, 1), (6, 2), (6, 3), (6, 4), (6, 5), (6, 6)} n (E) = 27. P(E) = n (E) = 27 = 3 . n (S) 36 4",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/aptitude/probability/discussion-691",
+    "title": "IndiaBix \u2014 Quantitative Aptitude \u00b7 Probability"
+   }
+  },
+  {
+   "id": "ib-406",
+   "category": "Quantitative Aptitude \u00b7 Time & Work",
+   "question": "A, B and C can do a piece of work in 20, 30 and 60 days respectively. In how many days can A do the work if he is assisted by B and C on every third day?",
+   "options": [
+    {
+     "key": "A",
+     "text": "12 days"
+    },
+    {
+     "key": "B",
+     "text": "15 days"
+    },
+    {
+     "key": "C",
+     "text": "16 days"
+    },
+    {
+     "key": "D",
+     "text": "18 days"
+    }
+   ],
+   "correctKey": "B",
+   "explanation": "A's 2 day's work = 1 x 2 = 1 . 20 10 (A + B + C)'s 1 day's work = 1 + 1 + 1 = 6 = 1 . 20 30 60 60 10 Work done in 3 days = 1 + 1 = 1 . 10 10 5 1/5 Whole work will be done in (3 x 5) = 15 days.",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/aptitude/time-and-work/discussion-406",
+    "title": "IndiaBix \u2014 Quantitative Aptitude \u00b7 Time & Work"
+   }
+  },
+  {
+   "id": "ib-29",
+   "category": "OOP \u00b7 Concepts",
+   "question": "Which of the following provides a reuse mechanism?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Abstraction"
+    },
+    {
+     "key": "B",
+     "text": "Inheritance"
+    },
+    {
+     "key": "C",
+     "text": "Dynamic binding"
+    },
+    {
+     "key": "D",
+     "text": "Encapsulation"
+    }
+   ],
+   "correctKey": "B",
+   "explanation": "No answer description is available. Let's discuss.",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/cpp-programming/oops-concepts/discussion-29",
+    "title": "IndiaBix \u2014 OOP \u00b7 Concepts"
+   }
+  },
+  {
+   "id": "ib-824",
+   "category": "DBMS \u00b7 Advanced SQL",
+   "question": "Which of the following is true concerning triggers?",
+   "options": [
+    {
+     "key": "A",
+     "text": "You do not create them with SQL."
+    },
+    {
+     "key": "B",
+     "text": "They execute against only some applications that access a database."
+    },
+    {
+     "key": "C",
+     "text": "They have an event, condition, and action."
+    },
+    {
+     "key": "D",
+     "text": "They cannot cascade (cause another trigger to fire)."
+    }
+   ],
+   "correctKey": "C",
+   "explanation": "No answer description is available. Let's discuss.",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/database/advanced-sql/discussion-824",
+    "title": "IndiaBix \u2014 DBMS \u00b7 Advanced SQL"
+   }
+  },
+  {
+   "id": "ib-71",
+   "category": "Networking \u00b7 TCP/IP",
+   "question": "What is the address range of a Class B network address in binary?",
+   "options": [
+    {
+     "key": "A",
+     "text": "01xxxxxx"
+    },
+    {
+     "key": "B",
+     "text": "0xxxxxxx"
+    },
+    {
+     "key": "C",
+     "text": "10xxxxxx"
+    },
+    {
+     "key": "D",
+     "text": "110xxxxx"
+    }
+   ],
+   "correctKey": "C",
+   "explanation": "The range of a Class B network address is 128-191 . This makes our binary range 10xxxxxx .",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/networking/tcp-ip/discussion-71",
+    "title": "IndiaBix \u2014 Networking \u00b7 TCP/IP"
+   }
+  }
+ ],
+ "count": 12,
+ "fetched_at": 1795083242
+}

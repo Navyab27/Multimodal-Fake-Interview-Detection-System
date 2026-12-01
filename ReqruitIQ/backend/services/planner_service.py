@@ -1,0 +1,390 @@
+"""
+services/planner_service.py
+
+Top-level orchestration:
+
+  fetch_emails()
+      ↓ (concurrent fan-out)
+  groq_service.extract_events_from_email()    ← per email
+      ↓
+  priority_engine.rank_events_async()         ← concurrent Groq company calls
+      ↓
+  groq_service.generate_daily_plan()
+      ↓
+  firebase_service.save_*()                   ← persist events + plan
+      ↓
+  return GeneratePlanResponse
+"""
+from __future__ import annotations
+
+import asyncio
+import json
+import logging
+import re
+from datetime import date, timedelta
+from typing import List, Optional
+
+from models.schemas import (
+    EventType,
+    DailyPlan,
+    ExtractedEvent,
+    GeneratePlanResponse,
+    HourlyBlock,
+    ScoredEvent,
+    StudentProfile,
+)
+import os
+
+from config import EVENT_WEIGHTS
+from services import firebase_service, gmail_service, groq_service
+from services.priority_engine import dedupe_events, rank_events_async, split_past_events
+from utils.date_utils import now_iso, today_local
+
+# Hours a student can realistically study in a day; the plan only fills what is left of it.
+DAILY_STUDY_BUDGET_HOURS = float(os.getenv("DAILY_STUDY_BUDGET_HOURS", "8"))
+MIN_PLAN_HOURS = 1.0
+
+logger = logging.getLogger(__name__)
+
+
+# ─────────────────────────────────────────────────────────────────────────────
+# Fallback plan (when Groq is unavailable)
+# ─────────────────────────────────────────────────────────────────────────────
+
+def _hours_available(hours_studied: float) -> float:
+    return max(MIN_PLAN_HOURS, round(DAILY_STUDY_BUDGET_HOURS - max(hours_studied, 0.0), 1))
+
+
+def _is_protected(e: ScoredEvent) -> bool:
+    """Never tell the student to skip these: due today/tomorrow, or a high-stakes event within 2 days."""
+    if e.days_until is None:
+        return False
+    return e.days_until <= 1 or (e.days_until <= 2 and EVENT_WEIGHTS.get(e.eventType.value, 1) >= 6)
+
+
+def _due_label(e: ScoredEvent) -> str:
+    if e.days_until is None:
+        return "date not confirmed"
+    return {0: "due TODAY", 1: "due tomorrow"}.get(e.days_until, f"due in {e.days_until} days")
+
+
+def _fallback_plan(sorted_events: List[ScoredEvent], hours_studied: float = 0.0) -> DailyPlan:
+    """
+    Deterministic plan (used when Groq is unavailable), following docs/priority-engine.md §6:
+      • #1 priority gets 2-3 h (3 h when due today/tomorrow),
+      • the next priorities share what is left (1-2 h each, more for higher scores),
+      • a 1-2 h DSA block is kept whenever time allows,
+      • everything is fitted into the hours still available today,
+      • skip_today only lists events that are NOT due within the next two days.
+    """
+    available = _hours_available(hours_studied)
+    if not sorted_events:
+        dsa = min(2.0, available)
+        blocks = [HourlyBlock(hours=dsa, task="Solve 3 LeetCode Medium problems", reason="Daily coding habit keeps DSA sharp.")]
+        if available - dsa >= 1:
+            blocks.append(HourlyBlock(hours=round(min(2.0, available - dsa), 1), task="Revise core CS fundamentals (OS, DBMS, CN)",
+                                      reason="No deadlines found — strengthen the basics."))
+        return DailyPlan(
+            focus_verdict="Free day — no upcoming deadlines found.",
+            reason="No placement or academic events were found in your recent emails.",
+            hourly_breakdown=blocks, skip_today=[], warning="",
+        )
+
+    top = sorted_events[0]
+    dsa_block = 1.0 if available >= 4 else 0.0
+    if available >= 7:
+        dsa_block = 1.5
+    budget = available - dsa_block
+    blocks: List[HourlyBlock] = []
+    planned: set[str] = set()
+
+    first = min(3.0 if (top.days_until is not None and top.days_until <= 1) else 2.0, budget)
+    first = max(first, min(2.0, budget))
+    blocks.append(HourlyBlock(hours=round(first, 1), task=f"Prepare: {top.title}",
+                              reason=f"Top priority (score {top.priority_score:.2f}) — {_due_label(top)}."))
+    planned.add(top.title)
+    left = budget - first
+
+    for e in sorted_events[1:]:
+        if left < 0.5:
+            break
+        share = 2.0 if (e.priority_score >= 0.6 * top.priority_score or _is_protected(e)) else 1.0
+        hours = round(min(share, left), 1)
+        blocks.append(HourlyBlock(hours=hours, task=f"Prepare: {e.title}",
+                                  reason=f"Score {e.priority_score:.2f} — {_due_label(e)}."))
+        planned.add(e.title)
+        left -= hours
+
+    if dsa_block:
+        blocks.append(HourlyBlock(hours=dsa_block, task="DSA practice — 2-3 LeetCode Medium problems",
+                                  reason="Keeps problem-solving sharp for every upcoming coding round."))
+
+    skip = [e.title for e in sorted_events if e.title not in planned and not _is_protected(e)]
+    unplanned_urgent = [e.title for e in sorted_events if e.title not in planned and _is_protected(e)]
+    warning = "Groq API unavailable — plan generated by the deterministic fallback engine."
+    if unplanned_urgent:
+        warning += f" Also due within 2 days but not timetabled: {', '.join(unplanned_urgent)}."
+    return DailyPlan(
+        focus_verdict=top.title,
+        reason=f"Highest priority score ({top.priority_score:.2f}) — {_due_label(top)}.",
+        hourly_breakdown=blocks,
+        skip_today=skip,
+        warning=warning,
+    )
+
+
+def _sanitize_plan(plan: DailyPlan, sorted_events: List[ScoredEvent], hours_studied: float) -> DailyPlan:
+    """
+    Guard-rails for the LLM plan: it may never tell the student to skip an event due within two days,
+    and it must fit into the hours still available today.
+    """
+    protected = {e.title.lower() for e in sorted_events if _is_protected(e)}
+    plan.skip_today = [t for t in plan.skip_today if t and t.lower() not in protected
+                       and not any(p in t.lower() or t.lower() in p for p in protected)]
+    plan.hourly_breakdown = [b for b in plan.hourly_breakdown if b.hours and b.hours > 0 and b.task]
+    total = sum(b.hours for b in plan.hourly_breakdown)
+    available = _hours_available(hours_studied)
+    if total > available + 0.25 and total > 0:
+        factor = available / total
+        for b in plan.hourly_breakdown:
+            b.hours = max(0.5, round(b.hours * factor * 2) / 2)
+    return plan
+
+
+# ─────────────────────────────────────────────────────────────────────────────
+# Event extraction (concurrent fan-out)
+# ─────────────────────────────────────────────────────────────────────────────
+
+# Keyword fallback when Groq is unavailable/rate-limited: subject → event type (order matters).
+_KEYWORD_TYPES = [
+    (re.compile(r"\b(placement drive|campus drive|hiring drive|interview|shortlist(ed)?)\b", re.I), EventType.placement_drive),
+    (re.compile(r"\b(aptitude|online assessment|\bOA\b|coding test|assessment test)\b", re.I), EventType.aptitude_test),
+    (re.compile(r"\b(mid ?sem|end ?sem|exam(ination)?s?)\b", re.I), EventType.college_exam),
+    (re.compile(r"\b(internship).*(deadline|last date|apply by|applications? close)|(deadline|last date).*(internship)\b", re.I), EventType.internship_deadline),
+    (re.compile(r"\bquiz\b", re.I), EventType.college_quiz),
+    (re.compile(r"\b(assignment|submission due|lab record)\b", re.I), EventType.assignment),
+]
+_PROMO = re.compile(r"\b(offer ends|sale|% off|discount|newsletter|webinar|unsubscribe|goodies|coupon|₹\d)", re.I)
+_ISO_DATE = re.compile(r"\b(20\d\d)-(\d\d)-(\d\d)\b")
+_DMY = re.compile(r"\b(\d{1,2})(?:st|nd|rd|th)?\s+(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.?(?:,?\s+(20\d\d))?\b", re.I)
+_MONTHS = {m: i for i, m in enumerate(["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"], 1)}
+
+
+def _guess_date(text: str) -> Optional[str]:
+    m = _ISO_DATE.search(text)
+    if m:
+        return m.group(0)
+    m = _DMY.search(text)
+    if m:
+        today = today_local()
+        year = int(m.group(3)) if m.group(3) else today.year
+        try:
+            d = date(year, _MONTHS[m.group(2).lower()[:3]], int(m.group(1)))
+        except ValueError:
+            return None
+        if not m.group(3) and d < today - timedelta(days=30):
+            d = d.replace(year=year + 1)
+        return d.isoformat()
+    return None
+
+
+def _keyword_events(email) -> list[dict]:
+    if _PROMO.search(email.subject):
+        return []
+    for rx, et in _KEYWORD_TYPES:
+        if rx.search(email.subject):
+            return [{"eventType": et.value, "title": email.subject.strip()[:120], "company": None,
+                     "date": _guess_date(f"{email.subject} {email.body[:1500]}"), "time": None}]
+    return []
+
+
+def _to_events(raw_events: list[dict], source_id: str) -> List[ExtractedEvent]:
+    allowed = set(ExtractedEvent.model_fields.keys())
+    out: List[ExtractedEvent] = []
+    for raw in raw_events:
+        if not isinstance(raw, dict):
+            continue
+        try:
+            out.append(ExtractedEvent(source_email_id=source_id, **{k: v for k, v in raw.items() if k in allowed}))
+        except Exception as exc:  # noqa: BLE001
+            logger.warning("Skipping malformed event from %s: %s — %s", source_id, raw, exc)
+    return out
+
+
+async def _extract_events_from_emails(
+    google_access_token: Optional[str] = None,
+) -> tuple[List[ExtractedEvent], dict]:
+    """Gmail → events. One batched Groq call per ~8 trimmed emails; keyword fallback if Groq fails."""
+    emails = await gmail_service.fetch_emails(google_access_token=google_access_token)
+    logger.info("Fetched %d emails.", len(emails))
+    status = {"ok": bool(emails) or bool(gmail_service._get_master_token() or google_access_token),
+              "emails": len(emails), "events": 0, "method": "none",
+              "error": None if (emails or gmail_service._get_master_token() or google_access_token)
+              else "Google account not connected."}
+    if not emails:
+        return [], status
+
+    batch = await groq_service.extract_events_batch(
+        [{"id": e.id, "subject": e.subject, "body": e.body, "received_at": e.received_at} for e in emails],
+        today_local().isoformat(),
+    )
+    events: List[ExtractedEvent] = []
+    used_fallback = 0
+    for email in emails:
+        raw = batch.get(email.id) if batch is not None else None
+        if raw is None:  # Groq unavailable for this email → keyword fallback
+            raw = _keyword_events(email)
+            used_fallback += 1
+        events.extend(_to_events(raw, email.id))
+    status["events"] = len(events)
+    status["method"] = "ai" if used_fallback == 0 else ("keywords" if used_fallback == len(emails) else "ai+keywords")
+    logger.info("Extracted %d events from Gmail (%s).", len(events), status["method"])
+    return events, status
+
+
+async def _extract_events_from_classroom(google_access_token: Optional[str] = None) -> tuple[List[ExtractedEvent], dict]:
+    token = gmail_service._get_master_token() or google_access_token
+    if not token:
+        return [], {"ok": False, "courses": 0, "events": 0, "error": "Google account not connected."}
+    from services import classroom_service
+    try:
+        raw, status = await classroom_service.fetch_upcoming_work(token)
+    except Exception as exc:  # noqa: BLE001
+        logger.warning("Classroom sync failed: %s", exc)
+        return [], {"ok": False, "courses": 0, "events": 0, "error": str(exc)[:200]}
+    return _to_events(raw, "classroom"), status
+
+
+# ─────────────────────────────────────────────────────────────────────────────
+# Plan generation (Token Optimisation)
+# ─────────────────────────────────────────────────────────────────────────────
+
+def _prepare_events_for_llm_plan(events: List[ScoredEvent], hours_studied: float = 0.0) -> str:
+    """
+    Strip ScoredEvent objects down to the bare minimum needed for planning (50-70% fewer tokens
+    than model_dump()), plus how much time is actually left today.
+    """
+    minimal = []
+    for e in events:
+        minimal.append({
+            "title": e.title,
+            "type": e.eventType.value,
+            "priority": round(e.priority_score, 1),
+            "days_until": e.days_until,
+            "company": e.company_profile.normalized_name if e.company_profile else None,
+            "must_not_skip": _is_protected(e),
+        })
+    return json.dumps({
+        "hours_studied_today": round(hours_studied, 1),
+        "hours_available_today": _hours_available(hours_studied),
+        "events": minimal,
+    }, indent=2)
+
+
+async def _build_plan_from_groq(sorted_events: List[ScoredEvent], hours_studied: float = 0.0) -> Optional[DailyPlan]:
+    payload = _prepare_events_for_llm_plan(sorted_events, hours_studied)
+    logger.debug("Plan generation payload size: %d chars", len(payload))
+    raw = await groq_service.generate_daily_plan(payload)
+    if not raw:
+        return None
+    try:
+        # Coerce hourly_breakdown dicts into HourlyBlock objects
+        raw["hourly_breakdown"] = [
+            HourlyBlock(**block) if isinstance(block, dict) else block
+            for block in raw.get("hourly_breakdown", [])
+        ]
+        return _sanitize_plan(DailyPlan(**raw), sorted_events, hours_studied)
+    except Exception as exc:
+        logger.warning("Groq plan failed Pydantic validation: %s", exc)
+        return None
+
+
+# ─────────────────────────────────────────────────────────────────────────────
+# Main entry-point
+# ─────────────────────────────────────────────────────────────────────────────
+
+async def generate_plan(
+    user_id: str = "anonymous",
+    google_access_token: Optional[str] = None,
+    suggestion: Optional[str] = None,
+) -> GeneratePlanResponse:
+    """
+    Full pipeline:
+      1. Fetch emails — uses the Google access token from Firebase Auth popup;
+         falls back to dynamic mock corpus when token is absent.
+      2. Extract events via Groq (concurrent per email)
+      3. Load student profile + today's study hours from Firebase (concurrent)
+      4. Score & rank events (concurrent Groq company classification)
+      5. Generate daily plan via Groq (with deterministic fallback)
+      6. Persist events + plan to Firebase
+      7. Return GeneratePlanResponse
+    """
+    today_str = today_local().isoformat()
+
+    # Step 1–2: email extraction — forward the Firebase Google access token
+    events_task = asyncio.create_task(_extract_events_from_emails(google_access_token=google_access_token))
+    classroom_task = asyncio.create_task(_extract_events_from_classroom(google_access_token=google_access_token))
+
+    # Step 3: Firebase reads (fast, run concurrently with extraction)
+    profile_task = asyncio.create_task(firebase_service.get_student_profile(user_id))
+    study_task   = asyncio.create_task(firebase_service.get_today_study_hours(user_id, today_str))
+
+    (gmail_events, gmail_status), (class_events, class_status), raw_profile, hours_studied = await asyncio.gather(
+        events_task, classroom_task, profile_task, study_task
+    )
+    events = gmail_events + class_events
+
+    if suggestion:
+        # Inject the manual task as an urgent event happening 'today'.
+        # This guarantees calculation by the PriorityEngine.
+        from models.schemas import EventType
+        events.append(
+            ExtractedEvent(
+                eventType=EventType.assignment,
+                title=f"Manual Task: {suggestion.strip()}",
+                date=today_str[:10],
+                source_email_id="manual_input"
+            )
+        )
+
+    student_profile: Optional[StudentProfile] = None
+    if raw_profile:
+        try:
+            student_profile = StudentProfile(user_id=user_id, **raw_profile)
+        except Exception as exc:
+            logger.warning("Could not parse student profile: %s", exc)
+
+    logger.info(
+        "User '%s' | studied=%.2fh | events=%d | profile=%s",
+        user_id, hours_studied, len(events),
+        "loaded" if student_profile else "not found",
+    )
+
+    # Step 4: rank (dedupe → drop past events → concurrent scoring)
+    _, past = split_past_events(dedupe_events(events))
+    sorted_events = await rank_events_async(events, hours_studied, student_profile)
+
+    # Step 5: plan (LLM output is sanitised; deterministic fallback otherwise)
+    daily_plan = await _build_plan_from_groq(sorted_events, hours_studied)
+    if daily_plan is None:
+        logger.warning("Falling back to rule-based plan generator.")
+        daily_plan = _fallback_plan(sorted_events, hours_studied)
+
+    # Step 6: persist concurrently (fire-and-forget failures don't block response)
+    serialised_events = [e.model_dump() for e in sorted_events]
+    serialised_plan   = daily_plan.model_dump()
+    await asyncio.gather(
+        firebase_service.save_scored_events(user_id, today_str, serialised_events),
+        firebase_service.save_daily_plan(user_id, today_str, serialised_plan),
+        return_exceptions=True,   # persistence failures are non-fatal
+    )
+
+    return GeneratePlanResponse(
+        sorted_events=sorted_events,
+        daily_plan=daily_plan,
+        generated_at=now_iso(),
+        past_events=[e.title for e in past],
+        hours_studied_today=round(hours_studied, 2),
+        hours_available_today=_hours_available(hours_studied),
+        sources={"gmail": gmail_status, "classroom": class_status},
+    )

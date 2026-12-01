@@ -1,0 +1,387 @@
+{
+ "round": "aptitude",
+ "company": "Apple",
+ "role": "Product Manager (Technical)",
+ "profile": "Software Engineering",
+ "search_engine": "none",
+ "search_queries": [
+  "Apple Product Manager (Technical) aptitude test questions with answers",
+  "Apple placement paper aptitude questions indiabix"
+ ],
+ "questions": [
+  {
+   "id": "ib-20",
+   "category": "OOP \u00b7 Concepts",
+   "question": "Which of the following is not a type of constructor?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Copy constructor"
+    },
+    {
+     "key": "B",
+     "text": "Friend constructor"
+    },
+    {
+     "key": "C",
+     "text": "Default constructor"
+    },
+    {
+     "key": "D",
+     "text": "Parameterized constructor"
+    }
+   ],
+   "correctKey": "B",
+   "explanation": "No answer description is available. Let's discuss.",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/cpp-programming/oops-concepts/discussion-20",
+    "title": "IndiaBix \u2014 OOP \u00b7 Concepts"
+   }
+  },
+  {
+   "id": "ib-80",
+   "category": "Networking \u00b7 Subnetting",
+   "question": "What is the subnetwork number of a host with an IP address of 172.16.66.0/21?",
+   "options": [
+    {
+     "key": "A",
+     "text": "172.16.36.0"
+    },
+    {
+     "key": "B",
+     "text": "172.16.48.0"
+    },
+    {
+     "key": "C",
+     "text": "172.16.64.0"
+    },
+    {
+     "key": "D",
+     "text": "172.16.0.0"
+    }
+   ],
+   "correctKey": "C",
+   "explanation": "A /21 is 255.255.248.0, which means we have a block size of 8 in the third octet, so we just count by 8 until we reach 66. The subnet in this question is 64.0. The next subnet is 72.0, so the broadcast address of the 64 subnet is 71.255.",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/networking/subnetting/discussion-80",
+    "title": "IndiaBix \u2014 Networking \u00b7 Subnetting"
+   }
+  },
+  {
+   "id": "ib-753",
+   "category": "CS Fundamentals \u00b7 Operating Systems",
+   "question": "Banker's algorithm for resource allocation deals with",
+   "options": [
+    {
+     "key": "A",
+     "text": "deadlock prevention"
+    },
+    {
+     "key": "B",
+     "text": "deadlock avoidance"
+    },
+    {
+     "key": "C",
+     "text": "deadlock recovery"
+    },
+    {
+     "key": "D",
+     "text": "mutual exclusion"
+    },
+    {
+     "key": "E",
+     "text": "None of the above"
+    }
+   ],
+   "correctKey": "B",
+   "explanation": "No answer description is available. Let's discuss.",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/computer-science/operating-systems-concepts/discussion-753",
+    "title": "IndiaBix \u2014 CS Fundamentals \u00b7 Operating Systems"
+   }
+  },
+  {
+   "id": "ib-815",
+   "category": "DBMS \u00b7 Advanced SQL",
+   "question": "Which of the following statements is true concerning routines and triggers?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Both consist of procedural code."
+    },
+    {
+     "key": "B",
+     "text": "Both have to be called to operate."
+    },
+    {
+     "key": "C",
+     "text": "Both run automatically."
+    },
+    {
+     "key": "D",
+     "text": "Both are stored in the database."
+    }
+   ],
+   "correctKey": "A",
+   "explanation": "No answer description is available. Let's discuss.",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/database/advanced-sql/discussion-815",
+    "title": "IndiaBix \u2014 DBMS \u00b7 Advanced SQL"
+   }
+  },
+  {
+   "id": "ib-8",
+   "category": "Logical Reasoning \u00b7 Number Series",
+   "question": "Look at this series: 36, 34, 30, 28, 24, ... What number should come next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "20"
+    },
+    {
+     "key": "B",
+     "text": "22"
+    },
+    {
+     "key": "C",
+     "text": "23"
+    },
+    {
+     "key": "D",
+     "text": "26"
+    }
+   ],
+   "correctKey": "B",
+   "explanation": "This is an alternating number subtraction series. First, 2 is subtracted, then 4, then 2, and so on.",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/logical-reasoning/number-series/discussion-8",
+    "title": "IndiaBix \u2014 Logical Reasoning \u00b7 Number Series"
+   }
+  },
+  {
+   "id": "ib-686",
+   "category": "Quantitative Aptitude \u00b7 Permutation & Combination",
+   "question": "How many 3-digit numbers can be formed from the digits 2, 3, 5, 6, 7 and 9, which are divisible by 5 and none of the digits is repeated?",
+   "options": [
+    {
+     "key": "A",
+     "text": "5"
+    },
+    {
+     "key": "B",
+     "text": "10"
+    },
+    {
+     "key": "C",
+     "text": "15"
+    },
+    {
+     "key": "D",
+     "text": "20"
+    }
+   ],
+   "correctKey": "D",
+   "explanation": "Since each desired number is divisible by 5, so we must have 5 at the unit place. So, there is 1 way of doing it. The tens place can now be filled by any of the remaining 5 digits (2, 3, 6, 7, 9). So, there are 5 ways of filling the tens place. The hundreds place can now be filled by any of the remaining 4 digits. So, there are 4 ways of filling it. Required number of numbers = (1 x 5 x 4) = 20.",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/aptitude/permutation-and-combination/discussion-686",
+    "title": "IndiaBix \u2014 Quantitative Aptitude \u00b7 Permutation & Combination"
+   }
+  },
+  {
+   "id": "ib-413",
+   "category": "Quantitative Aptitude \u00b7 Time & Work",
+   "question": "How many workers are required for completing the construction work in 10 days? I. 20% of the work can be completed by 8 workers in 8 days. II. 20 workers can complete the work in 16 days. III. One-eighth of the work can be completed by 8 workers in 5 days.",
+   "options": [
+    {
+     "key": "A",
+     "text": "I only"
+    },
+    {
+     "key": "B",
+     "text": "II and III only"
+    },
+    {
+     "key": "C",
+     "text": "III only"
+    },
+    {
+     "key": "D",
+     "text": "I and III only"
+    },
+    {
+     "key": "E",
+     "text": "Any one of the three"
+    }
+   ],
+   "correctKey": "E",
+   "explanation": "20/100 Whole work can be completed by (8 x 8 x 5) workers in 1 day. 8 x 8 x 5/10 II. (20 x 16) workers can finish it in 1 day. (20 x 16)/10 32 workers can finish it in 10 days. 1/8 Whole work can be completed by (8 x 5 x 8) workers in 1 day. 8 x 5 x 8/10 Any one of the three gives the answer. Correct answer is (E).",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/aptitude/time-and-work/discussion-413",
+    "title": "IndiaBix \u2014 Quantitative Aptitude \u00b7 Time & Work"
+   }
+  },
+  {
+   "id": "ib-324",
+   "category": "Quantitative Aptitude \u00b7 Profit & Loss",
+   "question": "Alfred buys an old scooter for Rs. 4700 and spends Rs. 800 on its repairs. If he sells the scooter for Rs. 5800, his gain percent is:",
+   "options": [
+    {
+     "key": "A",
+     "text": "4/7"
+    },
+    {
+     "key": "B",
+     "text": "5/11"
+    },
+    {
+     "key": "C",
+     "text": "10%"
+    },
+    {
+     "key": "D",
+     "text": "12%"
+    }
+   ],
+   "correctKey": "B",
+   "explanation": "Cost Price (C.P.) = Rs. (4700 + 800) = Rs. 5500. Selling Price (S.P.) = Rs. 5800. Gain = (S.P.) - (C.P.) = Rs.(5800 - 5500) = Rs. 300. Gain % = 300 x 100 % = 5 5 % 5500 11",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/aptitude/profit-and-loss/discussion-324",
+    "title": "IndiaBix \u2014 Quantitative Aptitude \u00b7 Profit & Loss"
+   }
+  },
+  {
+   "id": "ib-694",
+   "category": "Quantitative Aptitude \u00b7 Probability",
+   "question": "One card is drawn at random from a pack of 52 cards. What is the probability that the card drawn is a face card (Jack, Queen and King only)?",
+   "options": [
+    {
+     "key": "A",
+     "text": "1/13"
+    },
+    {
+     "key": "B",
+     "text": "3/13"
+    },
+    {
+     "key": "C",
+     "text": "1/4"
+    },
+    {
+     "key": "D",
+     "text": "9/52"
+    }
+   ],
+   "correctKey": "B",
+   "explanation": "Clearly, there are 52 cards, out of which there are 12 face cards. P (getting a face card) = 12 = 3 . 52 13",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/aptitude/probability/discussion-694",
+    "title": "IndiaBix \u2014 Quantitative Aptitude \u00b7 Probability"
+   }
+  },
+  {
+   "id": "ib-58",
+   "category": "OOP \u00b7 Concepts",
+   "question": "Which of the following type of class allows only one object of it to be created?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Virtual class"
+    },
+    {
+     "key": "B",
+     "text": "Abstract class"
+    },
+    {
+     "key": "C",
+     "text": "Singleton class"
+    },
+    {
+     "key": "D",
+     "text": "Friend class"
+    }
+   ],
+   "correctKey": "C",
+   "explanation": "No answer description is available. Let's discuss.",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/cpp-programming/oops-concepts/discussion-58",
+    "title": "IndiaBix \u2014 OOP \u00b7 Concepts"
+   }
+  },
+  {
+   "id": "ib-86",
+   "category": "Networking \u00b7 Subnetting",
+   "question": "If an Ethernet port on a router were assigned an IP address of 172.16.112.1/25, what would be the valid subnet address of this host?",
+   "options": [
+    {
+     "key": "A",
+     "text": "172.16.112.0"
+    },
+    {
+     "key": "B",
+     "text": "172.16.0.0"
+    },
+    {
+     "key": "C",
+     "text": "172.16.96.0"
+    },
+    {
+     "key": "D",
+     "text": "172.16.255.0"
+    }
+   ],
+   "correctKey": "A",
+   "explanation": "A /25 mask is 255.255.255.128. Used with a Class B network, the third and fourth octets are used for subnetting with a total of 9 subnet bits, 8 bits in the third octet and 1 bit in the fourth octet. Since there is only 1 bit in the fourth octet, the bit is either off or on-which is a value of 0 or 128. The host in the question is in the 0 subnet, which has a broadcast address of 127 since 128 is the next subnet.",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/networking/subnetting/discussion-86",
+    "title": "IndiaBix \u2014 Networking \u00b7 Subnetting"
+   }
+  },
+  {
+   "id": "ib-705",
+   "category": "CS Fundamentals \u00b7 Operating Systems",
+   "question": "An instruction in a programming language that is replaced by a sequence of instructions prior to assembly or compiling is known as",
+   "options": [
+    {
+     "key": "A",
+     "text": "procedure name"
+    },
+    {
+     "key": "B",
+     "text": "macro"
+    },
+    {
+     "key": "C",
+     "text": "label"
+    },
+    {
+     "key": "D",
+     "text": "literal"
+    },
+    {
+     "key": "E",
+     "text": "None of the above"
+    }
+   ],
+   "correctKey": "B",
+   "explanation": "No answer description is available. Let's discuss.",
+   "source": {
+    "site": "IndiaBix",
+    "url": "https://www.indiabix.com/computer-science/operating-systems-concepts/discussion-705",
+    "title": "IndiaBix \u2014 CS Fundamentals \u00b7 Operating Systems"
+   }
+  }
+ ],
+ "count": 12,
+ "fetched_at": 1795117058
+}

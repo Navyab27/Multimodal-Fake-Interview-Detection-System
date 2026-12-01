@@ -1,0 +1,372 @@
+{
+ "round": "dsa",
+ "company": "Uber",
+ "role": "Machine Learning Engineer",
+ "profile": "ML / AI",
+ "search_engine": "none",
+ "problems": [
+  {
+   "id": "lc-squares-of-a-sorted-array",
+   "kind": "function",
+   "title": "Squares of a Sorted Array",
+   "tag": "LeetCode 977 \u00b7 Easy",
+   "difficulty": "Easy",
+   "topics": [
+    "Array",
+    "Two Pointers",
+    "Sorting"
+   ],
+   "statement": "Given an integer array \nnums\n sorted in \nnon-decreasing\n order, return \nan array of \nthe squares of each number\n sorted in non-decreasing order\n.\n\nExample 1:\n\nInput:\n nums = [-4,-1,0,3,10]\n\nOutput:\n [0,1,9,16,100]\n\nExplanation:\n After squaring, the array becomes [16,1,0,9,100].\nAfter sorting, it becomes [0,1,9,16,100].\n\nExample 2:\n\nInput:\n nums = [-7,-3,2,3,11]\n\nOutput:\n [4,9,9,49,121]\n\nConstraints:\n\n\u2022 \n1 <= nums.length <= \n10\n^4\n\n\u2022 \n-10\n^4\n <= nums[i] <= 10\n^4\n\n\u2022 \nnums\n is sorted in \nnon-decreasing\n order.\n\nFollow up:\n Squaring each element and sorting the new array is very trivial, could you find an \nO(n)\n solution using a different approach?",
+   "time_target": "",
+   "space_target": "",
+   "func_name": "sortedSquares",
+   "params": [
+    {
+     "name": "nums",
+     "type": "integer[]"
+    }
+   ],
+   "return_type": "integer[]",
+   "languages": [
+    "python",
+    "javascript",
+    "typescript",
+    "java",
+    "cpp",
+    "go"
+   ],
+   "starter": {
+    "cpp": "class Solution {\npublic:\n    vector<int> sortedSquares(vector<int>& nums) {\n        \n    }\n};",
+    "java": "class Solution {\n    public int[] sortedSquares(int[] nums) {\n        \n    }\n}",
+    "python": "class Solution:\n    def sortedSquares(self, nums: list[int]) -> list[int]:\n        ",
+    "javascript": "/**\n * @param {number[]} nums\n * @return {number[]}\n */\nvar sortedSquares = function(nums) {\n    \n};",
+    "typescript": "function sortedSquares(nums: number[]): number[] {\n    \n};",
+    "go": "func sortedSquares(nums []int) []int {\n    \n}"
+   },
+   "samples": [
+    {
+     "id": 1,
+     "name": "Example 1",
+     "description": "nums = [-4, -1, 0, 3, 10] \u2192 [0, 1, 9, 16, 100]",
+     "args": [
+      [
+       -4,
+       -1,
+       0,
+       3,
+       10
+      ]
+     ],
+     "expected": [
+      0,
+      1,
+      9,
+      16,
+      100
+     ]
+    },
+    {
+     "id": 2,
+     "name": "Example 2",
+     "description": "nums = [-7, -3, 2, 3, 11] \u2192 [4, 9, 9, 49, 121]",
+     "args": [
+      [
+       -7,
+       -3,
+       2,
+       3,
+       11
+      ]
+     ],
+     "expected": [
+      4,
+      9,
+      9,
+      49,
+      121
+     ]
+    }
+   ],
+   "hidden_count": 0,
+   "perf_name": null,
+   "source": {
+    "site": "LeetCode",
+    "url": "https://leetcode.com/problems/squares-of-a-sorted-array/",
+    "title": "LeetCode 977. Squares of a Sorted Array",
+    "found_via": {
+     "kind": "company-list",
+     "url": "https://github.com/liquidslr/leetcode-company-wise-problems/tree/main/Uber",
+     "period": "six months",
+     "frequency": 88.6,
+     "detail": "Tagged Uber on LeetCode (six months, frequency 89)"
+    }
+   }
+  },
+  {
+   "id": "lc-find-the-safest-path-in-a-grid",
+   "kind": "function",
+   "title": "Find the Safest Path in a Grid",
+   "tag": "LeetCode 2812 \u00b7 Medium",
+   "difficulty": "Medium",
+   "topics": [
+    "Array",
+    "Binary Search",
+    "Breadth-First Search",
+    "Union-Find",
+    "Heap (Priority Queue)",
+    "Matrix"
+   ],
+   "statement": "You are given a \n0-indexed\n 2D matrix \ngrid\n of size \nn x n\n, where \n(r, c)\n represents:\n\n\u2022 \nA cell containing a thief if \ngrid[r][c] = 1\n\n\u2022 \nAn empty cell if \ngrid[r][c] = 0\n\nYou are initially positioned at cell \n(0, 0)\n. In one move, you can move to any adjacent cell in the grid, including cells containing thieves.\n\nThe \nsafeness factor\n of a path on the grid is defined as the \nminimum\n manhattan distance from any cell in the path to any thief in the grid.\n\nReturn \nthe \nmaximum safeness factor\n of all paths leading to cell \n(n - 1, n - 1)\n.\n\nAn \nadjacent\n cell of cell \n(r, c)\n, is one of the cells \n(r, c + 1)\n, \n(r, c - 1)\n, \n(r + 1, c)\n and \n(r - 1, c)\n if it exists.\n\nThe \nManhattan distance\n between two cells \n(a, b)\n and \n(x, y)\n is equal to \n|a - x| + |b - y|\n, where \n|val|\n denotes the absolute value of val.\n\nExample 1:\n\n[figure]\n\nInput:\n grid = [[1,0,0],[0,0,0],[0,0,1]]\n\nOutput:\n 0\n\nExplanation:\n All paths from (0, 0) to (n - 1, n - 1) go through the thieves in cells (0, 0) and (n - 1, n - 1).\n\nExample 2:\n\n[figure]\n\nInput:\n grid = [[0,0,1],[0,0,0],[0,0,0]]\n\nOutput:\n 2\n\nExplanation:\n The path depicted in the picture above has a safeness factor of 2 since:\n- The closest cell of the path to the thief at cell (0, 2) is cell (0, 0). The distance between them is | 0 - 0 | + | 0 - 2 | = 2.\nIt can be shown that there are no other paths with a higher safeness factor.\n\nExample 3:\n\n[figure]\n\nInput:\n grid = [[0,0,0,1],[0,0,0,0],[0,0,0,0],[1,0,0,0]]\n\nOutput:\n 2\n\nExplanation:\n The path depicted in the picture above has a safeness factor of 2 since:\n- The closest cell of the path to the thief at cell (0, 3) is cell (1, 2). The distance between them is | 0 - 1 | + | 3 - 2 | = 2.\n- The closest cell of the path to the thief at cell (3, 0) is cell (3, 2). The distance between them is | 3 - 3 | + | 0 - 2 | = 2.\nIt can be shown that there are no other paths with a higher safeness factor.\n\nConstraints:\n\n\u2022 \n1 <= grid.length == n <= 400\n\n\u2022 \ngrid[i].length == n\n\n\u2022 \ngrid[i][j]\n is either \n0\n or \n1\n.\n\n\u2022 \nThere is at least one thief in the \ngrid\n.",
+   "time_target": "",
+   "space_target": "",
+   "func_name": "maximumSafenessFactor",
+   "params": [
+    {
+     "name": "grid",
+     "type": "list<list<integer>>"
+    }
+   ],
+   "return_type": "integer",
+   "languages": [
+    "python",
+    "javascript",
+    "typescript",
+    "java",
+    "cpp",
+    "go"
+   ],
+   "starter": {
+    "cpp": "class Solution {\npublic:\n    int maximumSafenessFactor(vector<vector<int>>& grid) {\n        \n    }\n};",
+    "java": "class Solution {\n    public int maximumSafenessFactor(List<List<Integer>> grid) {\n        \n    }\n}",
+    "python": "class Solution:\n    def maximumSafenessFactor(self, grid: List[List[int]]) -> int:\n        ",
+    "javascript": "/**\n * @param {number[][]} grid\n * @return {number}\n */\nvar maximumSafenessFactor = function(grid) {\n    \n};",
+    "typescript": "function maximumSafenessFactor(grid: number[][]): number {\n\n};",
+    "go": "func maximumSafenessFactor(grid [][]int) int {\n    \n}"
+   },
+   "samples": [
+    {
+     "id": 1,
+     "name": "Example 1",
+     "description": "grid = [[1, 0, 0], [0, 0, 0], [0, 0, 1]] \u2192 0",
+     "args": [
+      [
+       [
+        1,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        1
+       ]
+      ]
+     ],
+     "expected": 0
+    },
+    {
+     "id": 2,
+     "name": "Example 2",
+     "description": "grid = [[0, 0, 1], [0, 0, 0], [0, 0, 0]] \u2192 2",
+     "args": [
+      [
+       [
+        0,
+        0,
+        1
+       ],
+       [
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0
+       ]
+      ]
+     ],
+     "expected": 2
+    },
+    {
+     "id": 3,
+     "name": "Example 3",
+     "description": "grid = [[0, 0, 0, 1], [0, 0, 0, 0], [0, 0, 0, 0], [1, 0, 0, 0]] \u2192 2",
+     "args": [
+      [
+       [
+        0,
+        0,
+        0,
+        1
+       ],
+       [
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        1,
+        0,
+        0,
+        0
+       ]
+      ]
+     ],
+     "expected": 2
+    }
+   ],
+   "hidden_count": 0,
+   "perf_name": null,
+   "source": {
+    "site": "LeetCode",
+    "url": "https://leetcode.com/problems/find-the-safest-path-in-a-grid/",
+    "title": "LeetCode 2812. Find the Safest Path in a Grid",
+    "found_via": {
+     "kind": "company-list",
+     "url": "https://github.com/liquidslr/leetcode-company-wise-problems/tree/main/Uber",
+     "period": "six months",
+     "frequency": 74.6,
+     "detail": "Tagged Uber on LeetCode (six months, frequency 75)"
+    }
+   }
+  },
+  {
+   "id": "lc-maximum-number-of-points-from-grid-queries",
+   "kind": "function",
+   "title": "Maximum Number of Points From Grid Queries",
+   "tag": "LeetCode 2503 \u00b7 Hard",
+   "difficulty": "Hard",
+   "topics": [
+    "Array",
+    "Two Pointers",
+    "Breadth-First Search",
+    "Union-Find",
+    "Sorting",
+    "Heap (Priority Queue)",
+    "Matrix"
+   ],
+   "statement": "You are given an \nm x n\n integer matrix \ngrid\n and an array \nqueries\n of size \nk\n.\n\nFind an array \nanswer\n of size \nk\n such that for each integer \nqueries[i]\n you start in the \ntop left\n cell of the matrix and repeat the following process:\n\n\u2022 \nIf \nqueries[i]\n is \nstrictly\n greater than the value of the current cell that you are in, then you get one point if it is your first time visiting this cell, and you can move to any \nadjacent\n cell in all \n4\n directions: up, down, left, and right.\n\n\u2022 \nOtherwise, you do not get any points, and you end this process.\n\nAfter the process, \nanswer[i]\n is the \nmaximum\n number of points you can get. \nNote\n that for each query you are allowed to visit the same cell \nmultiple\n times.\n\nReturn \nthe resulting array\n\nanswer\n.\n\nExample 1:\n\n[figure]\n\nInput:\n grid = [[1,2,3],[2,5,7],[3,5,1]], queries = [5,6,2]\n\nOutput:\n [5,8,1]\n\nExplanation:\n The diagrams above show which cells we visit to get points for each query.\n\nExample 2:\n\n[figure]\n\nInput:\n grid = [[5,2,1],[1,1,2]], queries = [3]\n\nOutput:\n [0]\n\nExplanation:\n We can not get any points because the value of the top left cell is already greater than or equal to 3.\n\nConstraints:\n\n\u2022 \nm == grid.length\n\n\u2022 \nn == grid[i].length\n\n\u2022 \n2 <= m, n <= 1000\n\n\u2022 \n4 <= m * n <= 10\n^5\n\n\u2022 \nk == queries.length\n\n\u2022 \n1 <= k <= 10\n^4\n\n\u2022 \n1 <= grid[i][j], queries[i] <= 10\n^6",
+   "time_target": "O((m*n + k) log (m*n + k))",
+   "space_target": "O(m*n)",
+   "func_name": "maxPoints",
+   "params": [
+    {
+     "name": "grid",
+     "type": "integer[][]"
+    },
+    {
+     "name": "queries",
+     "type": "integer[]"
+    }
+   ],
+   "return_type": "integer[]",
+   "languages": [
+    "python",
+    "javascript",
+    "typescript",
+    "java",
+    "cpp",
+    "go"
+   ],
+   "starter": {
+    "cpp": "class Solution {\npublic:\n    vector<int> maxPoints(vector<vector<int>>& grid, vector<int>& queries) {\n        \n    }\n};",
+    "java": "class Solution {\n    public int[] maxPoints(int[][] grid, int[] queries) {\n        \n    }\n}",
+    "python": "class Solution:\n    def maxPoints(self, grid: list[list[int]], queries: list[int]) -> list[int]:\n        ",
+    "javascript": "/**\n * @param {number[][]} grid\n * @param {number[]} queries\n * @return {number[]}\n */\nvar maxPoints = function(grid, queries) {\n    \n};",
+    "typescript": "function maxPoints(grid: number[][], queries: number[]): number[] {\n    \n};",
+    "go": "func maxPoints(grid [][]int, queries []int) []int {\n    \n}"
+   },
+   "samples": [
+    {
+     "id": 1,
+     "name": "Example 1",
+     "description": "grid = [[1, 2, 3], [2, 5, 7], [3, 5, 1]], queries = [5, 6, 2] \u2192 [5, 8, 1]",
+     "args": [
+      [
+       [
+        1,
+        2,
+        3
+       ],
+       [
+        2,
+        5,
+        7
+       ],
+       [
+        3,
+        5,
+        1
+       ]
+      ],
+      [
+       5,
+       6,
+       2
+      ]
+     ],
+     "expected": [
+      5,
+      8,
+      1
+     ]
+    },
+    {
+     "id": 2,
+     "name": "Example 2",
+     "description": "grid = [[5, 2, 1], [1, 1, 2]], queries = [3] \u2192 [0]",
+     "args": [
+      [
+       [
+        5,
+        2,
+        1
+       ],
+       [
+        1,
+        1,
+        2
+       ]
+      ],
+      [
+       3
+      ]
+     ],
+     "expected": [
+      0
+     ]
+    }
+   ],
+   "hidden_count": 6,
+   "perf_name": null,
+   "source": {
+    "site": "LeetCode",
+    "url": "https://leetcode.com/problems/maximum-number-of-points-from-grid-queries/",
+    "title": "LeetCode 2503. Maximum Number of Points From Grid Queries",
+    "found_via": {
+     "kind": "company-list",
+     "url": "https://github.com/liquidslr/leetcode-company-wise-problems/tree/main/Uber",
+     "period": "six months",
+     "frequency": 57.2,
+     "detail": "Tagged Uber on LeetCode (six months, frequency 57)"
+    }
+   }
+  }
+ ],
+ "count": 3,
+ "fetched_at": 1795083844
+}
